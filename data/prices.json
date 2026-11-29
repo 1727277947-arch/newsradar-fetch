@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T21:19:32",
+ "updated_at": "2026-11-29T21:47:13",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-11-27",
@@ -4881,60 +4881,6 @@
     "tested": 60
    },
    "reason": "PVC今开5058 vs 昨结5049，+0.18%偏强看多（含夜盘：夜盘开盘5058 vs 昨结5049）；打板分44(一般/观望)：涨0.48%/收高90%/放量0.82x/连涨4日；预测次日开盘≈5078.18，区间[5067.84, 5088.52]"
-  },
-  {
-   "symbol": "nf_CU0",
-   "name": "沪铜",
-   "category": "基本金属",
-   "date": "2026-11-27",
-   "today_open": 92550.0,
-   "prev_close": 91820.0,
-   "gap_pct": 0.8,
-   "session": "night",
-   "has_night": true,
-   "direction": 1,
-   "label": "做多",
-   "strength": 2,
-   "mean_gap": -0.15,
-   "std_gap": 0.66,
-   "today_close": 92600.0,
-   "pred_next_open": 92987.877,
-   "pred_low": 92682.459,
-   "pred_high": 93293.296,
-   "limit_score": 42,
-   "board": "一般/观望",
-   "limit_ru": 0.85,
-   "limit_pos": 0.6,
-   "limit_vol": 1.73,
-   "limit_streak": 1,
-   "day_ma": [
-    90882.0,
-    101016.0,
-    106576.17
-   ],
-   "day_bias": "bear",
-   "atr": 2814.29,
-   "sl_long_pct": 1.22,
-   "sl_short_pct": 1.22,
-   "hit_long": 0.2,
-   "hit_short": 0.167,
-   "stop_detail_long": {
-    "atr": 2814.29,
-    "k": 0.4,
-    "stop": 91424.286,
-    "stop_pct": 1.22,
-    "hit_rate": 0.2,
-    "tested": 60
-   },
-   "stop_detail_short": {
-    "atr": 2814.29,
-    "k": 0.4,
-    "stop": 93675.714,
-    "stop_pct": 1.22,
-    "hit_rate": 0.167,
-    "tested": 60
-   },
-   "reason": "沪铜今开92550 vs 昨结91820，+0.80%偏强看多（含夜盘：夜盘开盘92550 vs 昨结91820）；打板分42(一般/观望)：涨0.85%/收高60%/放量1.73x/连涨1日；预测次日开盘≈92987.9，区间[92682.5, 93293.3]"
   },
   {
    "symbol": "nf_FG0",
