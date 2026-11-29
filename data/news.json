@@ -1,5 +1,24 @@
 [
  {
+  "title": "新疆油田天然气日产突破1700万立方米，创历史新高",
+  "url": "https://news.mysteel.com/a/26112908/03E5AE7C59EF1C5D.html",
+  "summary": "",
+  "pub_time": "2026-11-29T00:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "866cee6e08f1a880278638c515cfba13",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "纽约为海上风电的未来押注 2.28 亿美元",
   "url": "",
   "summary": "纽约计划投资其港口基础设施，作为开发海上风电长期计划的一部分。该地区港口的准备工作将有助于促进未来的海上风电活动。 11 月，纽约州州长 Kathy Hochul 宣布纽约州将投资超过 228 美元",
@@ -23,6 +42,25 @@
    "基本金属"
   ],
   "en_title": "New York Bets $228 Million on the Future of Offshore Wind"
+ },
+ {
+  "title": "Mysteel宏观周报：国常会释放明确稳市信号，美国拟出台新一轮关税",
+  "url": "https://news.mysteel.com/a/26112822/687D04FB14755266.html",
+  "summary": "",
+  "pub_time": "2026-11-28T14:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "95d0ffa5a8f7766a6677482b90cfade6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
  },
  {
   "title": "Mysteel：七日洞见——黑色金属市场一周热点回顾（11.22-11.28）",
@@ -1106,25 +1144,6 @@
   "en_title": "Oil Set For Weekly Gain Amid Gulf Attacks"
  },
  {
-  "title": "Mysteel晚餐：国常会重磅定调",
-  "url": "https://news.mysteel.com/a/26112717/69FB9DC15D349648.html",
-  "summary": "",
-  "pub_time": "2026-11-27T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "8adc1b622723355565b6f7e8c0528a13",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel晚餐：国常会重磅定调，加力发挥“国家队”稳市作用",
   "url": "https://news.mysteel.com/a/26112717/1E72F90EE2E7566A.html",
   "summary": "",
@@ -1662,68 +1681,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "香港10月至内地的黄金净出口量为76.194吨",
-  "url": "https://news.mysteel.com/a/26112708/3A5D1F51559DD8E1.html",
-  "summary": "",
-  "pub_time": "2026-11-27T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "741b74d4ef401b2de2222201782d0198",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "汇丰控股：现在断言金价跌势止步还为时过早",
-  "url": "https://news.mysteel.com/a/26112708/B893920BE43C6CC6.html",
-  "summary": "",
-  "pub_time": "2026-11-27T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d95ad9eac377226d34bed6476d8fb817",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "评论：美国中期选举不会改变采矿政策。它们将改变谁会被传唤",
-  "url": "",
-  "summary": "Jonathan Drimmer 写道，在接下来的两年里，各委员会将加强对该行业面临的几大核心压力的审查。",
-  "pub_time": "2026-11-26T23:51:53Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "058b89f07154015f5f2ee651cb04bc67",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Op-Ed: US midterms won’t change mining policy. They’ll change who gets subpoenaed"
  }
 ]
