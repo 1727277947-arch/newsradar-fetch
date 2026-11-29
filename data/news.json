@@ -756,59 +756,5 @@
    "铜"
   ],
   "en_title": "Ero Copper halts Brazil mine after water overflows"
- },
- {
-  "title": "因能源成本问题，Nyrstar暂停荷兰锌冶炼厂的运营",
-  "url": "",
-  "summary": "由于能源成本上涨，锌和铅生产商 Nyrstar 将于 11 月 30 日停止其位于荷兰 Budel 锌冶炼厂的生产。",
-  "pub_time": "2026-11-27T20:45:44Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "64841343520506a50382d00ed2473f36",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "能源",
-   "锌"
-  ],
-  "en_title": "Nyrstar halts Dutch zinc smelter over energy costs"
- },
- {
-  "title": "土耳其金矿在山体滑坡后恢复开采",
-  "url": "",
-  "summary": "据彭博社报道，土耳其东部的乔普勒金矿在两年多前因堆浸故障导致九名工人死亡后，已恢复加工储存的矿石。",
-  "pub_time": "2026-11-27T20:40:00Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "cff77a5742da9f8510cd77a3be3b805c",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "下滑"
-  ],
-  "en_title": "Turkey gold mine resumes processing after landslide"
  }
 ]
