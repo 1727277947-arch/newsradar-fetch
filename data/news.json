@@ -1,5 +1,83 @@
 [
  {
+  "title": "马岛石油繁荣重新点燃英国和阿根廷之间的紧张关系",
+  "url": "",
+  "summary": "在以色列与英国宣布达成一项协议后，英国和阿根廷重新引发了围绕福克兰群岛的长期争端。冒险在该岛沿海进行石油勘探。阿根廷因与该项目相关的环境问题对该项目发起了法律诉讼",
+  "pub_time": "2026-11-29T20:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "621cf655d4062817e8ddb88f80076bc0",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "锡"
+  ],
+  "en_title": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina"
+ },
+ {
+  "title": "在汽车中失败后，氢在德国农场获得了第二次机会",
+  "url": "",
+  "summary": "农业是全球范围内全球变暖的一个重要因素。根据联合国粮食及农业组织（FAO）的统计数据，大约三分之一的人为温室气体排放总量仅来自农业食品系统。但德国研究机构的一项新创新",
+  "pub_time": "2026-11-29T18:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "ef67dc1cd1218002dbb8f2d29a7bae23",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源"
+  ],
+  "en_title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms"
+ },
+ {
+  "title": "世界能源转型的速度超过了气候外交的速度",
+  "url": "",
+  "summary": "11月9日至22日在土耳其举行的联合国COP31气候峰会陷入僵局，各国领导人未能就气候行动达成一致。这导致气候活动人士和受气候变化影响国家的政府批评全球领导人陷入僵局，因为",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "0dafa8444485ab3bac43b221c7b4e89e",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "能源"
+  ],
+  "en_title": "The World’s Energy Transition Is Outpacing Climate Diplomacy"
+ },
+ {
   "title": "新疆油田天然气日产量突破1700万立方米 创历史新高",
   "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739656.shtml",
   "summary": "胡嘉琛 张兆耕 白祺琪)记者29日从新疆油田获悉，近日，新疆油田天然气日产量突破1700万立方米，创下投产以来历史最高水平",
@@ -67,9 +145,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/3535651685.shtml",
   "summary": "",
   "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油小麦",
+  "source": "粮油豆粕",
   "_cn": true,
-  "dedup_key": "275e9ff03b7fdb656735ed4cf16dc997",
+  "dedup_key": "f31b0f218f81b38445ec7058c702027e",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -77,7 +155,254 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油小麦"
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日天津豆粕价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2312175191.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "e4ff38d4668340ba9384c1b02815582c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日河南安阳新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1630725109.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "4491922549c5b18221725f3be5211f04",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日河北保定玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1615311800.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "23374bc25f377adc4a0351c458b74e2f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日山东泰安新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1547997444.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "abf9b29755037f2e16aafdd405116a1b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日内蒙古通辽新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1600887541.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "54754f9b6995d83ed65e5b6df64f3a87",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日辽宁锦州新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1512338855.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "ea407c11ab8420e06c8ca65543f5dd2a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日吉林长春新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1451735221.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "0d076b2f1090e7d567af1f50669305e4",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日黑龙江佳木斯新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1430553821.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "57a2d7cfb734db86a770d3ad8ca0757d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日江苏省徐州地区新季杂花大豆价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2254412355.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "7782fc17f49f9c0c702a55e137677e92",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日河南省濮阳西田镇新季大豆价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2237944410.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "b1c1af4d9dce6a38be86fa40b0c64c94",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日山东省济宁新季大豆价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2221870298.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "a41eabb89baefb475c4e00d5f4c293e9",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日安徽淮北濉溪临涣新季大豆价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2203887174.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "895a2e2dc769302b161f43bf1b5ca57e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日湖北荆州石首新季大豆价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2147406654.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "a45538c333139a47e53bb1fe17374c49",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
   ],
   "is_elite": false
  },
@@ -177,101 +502,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年11月29日江苏省徐州地区新季杂花大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2254412355.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "a820cff954eb046c9666dae37022de5b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日河南省濮阳西田镇新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2237944410.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "e6b5aa536cfe953d36d1e1c26479a203",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日山东省济宁新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2221870298.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "85d0a67d86d08e9b25631ddf13040910",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日安徽淮北濉溪临涣新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2203887174.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "973714dcc657d9c4de42ba8934ab9447",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日湖北荆州石首新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2147406654.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "0ec7cdf8644b87b11efc0a7d90553664",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年11月29日天津市场豆油价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2551190509.shtml",
   "summary": "",
@@ -279,158 +509,6 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "2b68d2d7075abd342a9c8fe6d21f24d8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日河南安阳新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1630725109.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "b2adf8a8e6ac3ef2b120ef31a06d0320",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日河北保定玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1615311800.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "f0577c5bd048dd4aa7129e05cdd2e4cc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日山东泰安新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1547997444.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "ae6955430bdcd65028f3aea9cee4c373",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日内蒙古通辽新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1600887541.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "46c16cc758ce1a5672ec036b33ecc0b4",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日辽宁锦州新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1512338855.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "48959a8506af8091b2196a6e385a259c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日吉林长春新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1451735221.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "22af1209f9aea76778a8a5bd0dc8f9b0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日黑龙江佳木斯新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1430553821.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "3854fc755e24df4dfbcd718195751c6b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日天津豆粕价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2312175191.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "1a8cf8430fc1aa91f9d6bfd585df3447",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -732,704 +810,5 @@
    "下滑"
   ],
   "en_title": "Turkey gold mine resumes processing after landslide"
- },
- {
-  "title": "巴里克赋予矿山经理更多的目标发言权",
-  "url": "",
-  "summary": "在多年来未能实现预测目标、导致投资者信心受损之后，巴里克已赋予矿场经理更多责任，让他们负责设定和实现生产目标。",
-  "pub_time": "2026-11-27T20:38:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "118e7e6898a723c7164a7d53adf1917c",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Barrick gives mine managers more say on targets"
- },
- {
-  "title": "随着特朗普为通过外交途径解决伊朗危机提供更多时间，原油价格下跌",
-  "url": "",
-  "summary": "（RTTNews）——周五，原油价格走低，原因是美国总统唐纳德·特朗普表示，他更倾向于给伊朗更多机会与美国达成协议，从而缓解了对近期战争的担忧。然而，由于霍尔木兹海峡发生船只袭击事件，市场对供应的担忧情绪有所加剧。",
-  "pub_time": "2026-11-27T19:34:29Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "9b09b77003776712fe6ff27c7ac5bc57",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "下滑"
-  ],
-  "en_title": "Crude Oil Slides As Trump Offers More Time For Diplomacy To Resolve Iran Crisis"
- },
- {
-  "title": "特朗普在伊朗危机上的外交立场令美联储加息担忧蒙上阴影，金价飙升",
-  "url": "",
-  "summary": "(RTTNews) - 金价周五飙升，从近期跌势中反弹，因美国总统唐纳德·特朗普准备为伊朗提供达成协议的机会，同时美国持续加息的预期限制了金价涨幅，因此近期战争担忧有所缓解。",
-  "pub_time": "2026-11-27T18:41:29Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "aa4caf65d6583062bd6050418b7a75c1",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Gold Soars As Trump's Stance On Diplomacy In Iran Crisis Clouds Fed Rate Hike Concerns"
- },
- {
-  "title": "由于卖空者撤退，铜价创一月以来最大涨幅",
-  "url": "",
-  "summary": "随着美国股市反弹提振市场情绪，押注铜价进一步下跌的交易商被迫回购铜。",
-  "pub_time": "2026-11-27T17:48:14Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "01cca111fc9f1c6ba748a34aaed3475c",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "价",
-   "跳涨"
-  ],
-  "en_title": "Copper price jumps most since January as short sellers retreat"
- },
- {
-  "title": "随着伊拉克要求提高配额，OPEC+面临越来越大的压力",
-  "url": "",
-  "summary": "伊拉克石油部长巴西姆·穆罕默德·胡代尔周五表示，伊拉克正在与欧佩克谈判以获得生产更多石油的许可，并认为该国需要更高的生产上限来发展其能源基础设施。该请求是在周日 OPEC+ 2027 年生产政策会议之前提出的。",
-  "pub_time": "2026-11-27T17:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "1c51fa3211a09d591195b43be55d7c08",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源"
-  ],
-  "en_title": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota"
- },
- {
-  "title": "了解凯撒铝业如何跻身分析师首选金属之列",
-  "url": "",
-  "summary": "根据 Metals Channel 的数据，对主要券商分析师推荐的一项研究显示，Kaiser Aluminium Corp.（代码：KALU）在构成 Metals Channel 全球矿业巨头指数的 50 只股票中平均排名第 32 名。金属频道 G",
-  "pub_time": "2026-11-27T17:19:09Z",
-  "source": "Nasdaq商品",
-  "_cat": "基本金属",
-  "dedup_key": "1301c3d197ca01ed85fa13ac9b851fb8",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铝",
-   "金属"
-  ],
-  "en_title": "See How Kaiser Aluminum Ranks Among Analysts' Top Metals Picks"
- },
- {
-  "title": "每个人都预期的石油过剩看起来越来越难以捉摸",
-  "url": "",
-  "summary": "尽管预计供应过剩，但由于胡塞武装袭击和实物供应收紧，布伦特原油价格反弹至 96 美元，这提高了油价 100 美元的前景。 2026 年 11 月 27 日星期五 油价每周小幅上涨，结束连续三周的寒冷，ICE 布伦特原油价格在 2026 年 11 月 27 日周五上涨至每桶 96 美元",
-  "pub_time": "2026-11-27T17:04:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "0d9627638961ce92f9d2ec32e9ad924d",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "过剩"
-  ],
-  "en_title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive"
- },
- {
-  "title": "石油激增促使印度尼西亚考虑多年来首次上调补贴燃油价格",
-  "url": "",
-  "summary": "东南亚最大经济体印度尼西亚自 2022 年以来首次讨论提高补贴燃料价格，原因是当地货币疲软和油价持续高企，给政府补贴资金支出带来压力。印度尼西亚，世界第四人口大国",
-  "pub_time": "2026-11-27T16:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "f68baf532edb8d8f580d8a95d3f34703",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "燃料",
-   "价",
-   "大涨"
-  ],
-  "en_title": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years"
- },
- {
-  "title": "【独家】小麦价格跌跌不休，12月能否好转？",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/4800851557.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "fd19ab86b00cc9c229c46755a9be94be",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日甘肃庆阳小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3648487420.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "9fdc10a190be9117cbc6622e4be46dfc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日河南濮阳小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3634206038.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "7f309b364ca28618fde3f1d48afd8ad8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日河北邯郸小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3620195895.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "bfb6b0fc03b625ccbad62ee7f5a28bbb",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日山东枣庄小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3603383779.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "a8ceb9682250f43618efbb163f643364",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日山东潍坊小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3529663807.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "329ed2d2a5f8915c07df6f0006454d48",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日山东省菏泽牡丹区新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3305419668.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "1f4bc2db49d49fed467632a787753879",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日安徽省阜阳颍上新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3252833265.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "104ca46d7e0efa9fb9e7ec9d581c3789",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日湖北天门多宝新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3238463669.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "d8c78ad2f63f8d86420a2939134232fa",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日内蒙古呼伦贝尔扎兰屯新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3223912984.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "49a3cfe75f003539cb45fc795a1babe7",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日吉林省敦化镇新季大豆价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3211786315.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "5b97a04c315e168780bdc710dfb724ef",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日天津市场豆油价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/2519306568.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "2a920c070edf1bcc87c61f0abbfe1340",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日河南濮阳新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3506116997.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "3c2110a1ae784ff6242f89006b768250",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日河北邯郸新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3451237834.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "0248b4e4ba9bb3c2e1bff8f406f676e9",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日山东潍坊新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3434715011.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "6638688020ad64c5b23eb14696633e7d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日内蒙古通辽新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3415461493.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "7e34893a9fe32d4050d751c2834b75fd",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日辽宁沈阳新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3359759509.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "76baee1761ee51d22c86b6e83ed7d7de",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日黑龙江双鸭山新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3342772804.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "332d7a7b3f654e295c62bf7afe46c2a3",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日黑龙江鹤岗新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/3326207803.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "a307598fd66976369d14d02d4409f864",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月28日天津豆粕价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/28/2311675460.shtml",
-  "summary": "",
-  "pub_time": "2026-11-27T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "35f4ced350b8088a337a26f587a1b9d4",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "铜价飙升 6.5% 后将迎来自 10 月初以来的首次周涨幅",
-  "url": "",
-  "summary": "由于风险情绪改善，周五价格继续上涨，伦敦金属交易所铜有望录得近两个月来的首次周涨幅。 9月份LME铜价创下每吨15000美元以上的历史新高后，随后的几周内大幅回调。",
-  "pub_time": "2026-11-27T15:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "d054a9b58fb992635ba32c4c77ff91d8",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "走强",
-   "大涨",
-   "周"
-  ],
-  "en_title": "Copper Heads for First Weekly Gain Since Early October After 6.5% Surge"
- },
- {
-  "title": "欧洲准备削减美国军事开支，特朗普敦促普京停止侵略",
-  "url": "",
-  "summary": "美国总统唐纳德·特朗普呼吁俄罗斯总统弗拉基米尔·普京停止对欧洲的所有军事侵略，为乌克兰和平协议铺平道路，尽管华盛顿推迟了对其在欧洲大陆军事足迹的重大改革。特朗普在《真相社会》帖子中写道，最近",
-  "pub_time": "2026-11-27T15:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "94d0643b47e276a64425df032265e730",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡"
-  ],
-  "en_title": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts"
- },
- {
-  "title": "消息人士称，美国鼓励伊拉克和委内瑞拉退出欧佩克",
-  "url": "",
-  "summary": "据路透社周五援引多位知情人士的话报道，美国政府今年年初鼓励欧佩克五个创始成员国中的两个——伊拉克和委内瑞拉——退出该卡特尔。到目前为止，伊拉克和委内瑞拉对特朗普政府的这一推动置之不理。时间",
-  "pub_time": "2026-11-27T14:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "86b83d7a346318065dd18cbf3064b0db",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say"
- },
- {
-  "title": "Codelco商务主管据称将加入托克",
-  "url": "",
-  "summary": "据彭博社周五报道，Codelco 首席商务官 Braim Chiple 已辞职，加入大宗商品交易商托克集团 (Trafigura Group)，智利国有铜矿商托克集团 (Trafigura Group) 正在重塑其业务。",
-  "pub_time": "2026-11-27T14:00:00Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "6ec408cb8d46e0390a94a5b5a80de58c",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Codelco commercial chief said to join Trafigura"
  }
 ]
