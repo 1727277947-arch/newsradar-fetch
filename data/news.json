@@ -1,5 +1,60 @@
 [
  {
+  "title": "Grain Central 2026 年 11 月新闻问答",
+  "url": "",
+  "summary": "及时了解 Grain Central 测验的最新进展……",
+  "pub_time": "2026-11-29T22:29:34Z",
+  "source": "GrainCentral",
+  "_cat": "农产品",
+  "dedup_key": "5b946fd14144be306689fa10970d52f5",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "谷物"
+  ],
+  "en_title": "Grain Central November 2026 news quiz"
+ },
+ {
+  "title": "随着冬季天然气需求上升，卡塔尔液化天然气复苏不足",
+  "url": "",
+  "summary": "从波斯湾流出的液化天然气流量仍然受到严重限制，这对亚洲和欧洲的天然气进口国造成了沉重打击。然而，这种紧缩局面不会得到快速缓解，这将导致需求破坏，并在可能的情况下回归煤炭。十月底，",
+  "pub_time": "2026-11-29T22:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "dafe2becf706581b88ad5b8c4c7db33e",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "上涨",
+   "下跌",
+   "需求"
+  ],
+  "en_title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises"
+ },
+ {
   "title": "马岛石油繁荣重新点燃英国和阿根廷之间的紧张关系",
   "url": "",
   "summary": "在以色列与英国宣布达成一项协议后，英国和阿根廷重新引发了围绕福克兰群岛的长期争端。冒险在该岛沿海进行石油勘探。阿根廷因与该项目相关的环境问题对该项目发起了法律诉讼",
