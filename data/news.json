@@ -1,5 +1,86 @@
 [
  {
+  "title": "尽管产量下降，埃及天然气行业仍然具有吸引力",
+  "url": "",
+  "summary": "埃及前石油部长塔里克·埃尔莫拉在周一发表的评论中告诉路透社，尽管近年来天然气产量下降，但投资者仍然对埃及的上游天然气行业感兴趣。近年来埃及的石油和天然气产量一直在下降，尤其是天然气产量",
+  "pub_time": "2026-11-30T13:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "c2aa28627a8187389ec9e1551b208105",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "下跌",
+   "产量"
+  ],
+  "en_title": "Egypt’s Gas Sector Remains Attractive Despite Production Drop"
+ },
+ {
+  "title": "赞助问答视频：嘉能可科技瞄准尾矿中的铜",
+  "url": "",
+  "summary": "粗大的含铜颗粒可能会从浮选厂中逸出并最终形成尾矿。在秘鲁的 Antapaccay 矿，Glencore Technology 测试了是否经过修改... 赞助问答视频：Glencore Technology 针对尾矿中的铜首先出现在《The Northern Miner》上。",
+  "pub_time": "2026-11-30T12:30:56Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "70ccd92b805f22e3b512fe6e484d48ba",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铜"
+  ],
+  "en_title": "Sponsored Q&A video: Glencore Technology targets copper in tailings"
+ },
+ {
+  "title": "伊拉克在 OPEC 协议中寻求 590 万桶/日的石油产能",
+  "url": "",
+  "summary": "路透社援引伊拉克负责能源事务的副总理穆赫森·曼达拉维 (Mohsen al-Mandalawi) 周一的话说，欧佩克第二大产油国伊拉克正在与该卡特尔进行谈判，以将其石油产能提高至 590 万桶/日。 OPEC 和 OPEC+ 集团目前",
+  "pub_time": "2026-11-30T12:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "6d57d612aefb8b0b5f62d7e8a88bddcb",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "产量"
+  ],
+  "en_title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals"
+ },
+ {
   "title": "Mysteel黑色金属例会：本周钢价或震荡运行",
   "url": "https://news.mysteel.com/a/26113018/BA8FB29441677996.html",
   "summary": "",
@@ -64,6 +145,32 @@
    "进口"
   ],
   "en_title": "China Cuts LNG Imports as High Global Gas Prices Bite"
+ },
+ {
+  "title": "欧盟将 MMG-Anglo 镍交易截止日期推迟至 1 月 27 日",
+  "url": "",
+  "summary": "这项价值 5 亿美元的收购因中国控制对欧洲钢铁制造商至关重要的镍铁供应而面临审查。",
+  "pub_time": "2026-11-30T09:30:00Z",
+  "source": "Mining.com",
+  "_cat": "基本金属",
+  "dedup_key": "51272310bf210d5a52d6deb15803d500",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "镍"
+  ],
+  "en_title": "EU pushes MMG-Anglo nickel deal deadline to Jan. 27"
  },
  {
   "title": "Mysteel晚餐：山西煤矿停产48座",
@@ -199,8 +306,27 @@
   "is_elite": false
  },
  {
+  "title": "Mysteel：2026中国企业500强出炉（电力篇）",
+  "url": "https://news.mysteel.com/a/26113017/576FFA6656BDF314.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "0dea80e2367dc6213ef8a38080d804f7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "Mysteel：2026中国企业500强出炉（建筑篇）",
-  "url": "https://news.mysteel.com/a/26113017/FB1CB242A53C8F58.html",
+  "url": "https://news.mysteel.com/a/26113017/4059EA8ADCC5F357.html",
   "summary": "",
   "pub_time": "2026-11-30T09:00:00Z",
   "source": "上海钢联Mysteel",
@@ -219,31 +345,12 @@
  },
  {
   "title": "Mysteel：2026中国企业500强出炉（有色金属篇）",
-  "url": "https://news.mysteel.com/a/26113017/9E1AFC2431FEAD7A.html",
+  "url": "https://news.mysteel.com/a/26113017/C871C5AF0C4F254F.html",
   "summary": "",
   "pub_time": "2026-11-30T09:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "3f463f9f1bd3cc2ac265f56bb50e5756",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：2026中国企业500强出炉（电力篇）",
-  "url": "https://news.mysteel.com/a/26113017/576FFA6656BDF314.html",
-  "summary": "",
-  "pub_time": "2026-11-30T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "0dea80e2367dc6213ef8a38080d804f7",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -1973,31 +2080,6 @@
    "粮油首页"
   ],
   "is_elite": false
- },
- {
-  "title": "纽约为海上风电的未来押注 2.28 亿美元",
-  "url": "",
-  "summary": "纽约计划投资其港口基础设施，作为开发海上风电长期计划的一部分。该地区港口的准备工作将有助于促进未来的海上风电活动。 11 月，纽约州州长 Kathy Hochul 宣布纽约州将投资超过 228 美元",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "4c6d1baa507bc5ed78ad06d9d0d4a7f0",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "New York Bets $228 Million on the Future of Offshore Wind"
  },
  {
   "title": "【独家】12月大豆市场走势如何？",
