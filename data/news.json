@@ -1,12 +1,31 @@
 [
  {
-  "title": "关键矿产日报：全球锂辉石产量预增，中铝国际签约几内亚氧化铝项目",
-  "url": "https://news.mysteel.com/a/26113017/B0A615128A189D77.html",
+  "title": "Mysteel黑色金属例会：本周钢价或震荡运行",
+  "url": "https://news.mysteel.com/a/26113018/BA8FB29441677996.html",
   "summary": "",
-  "pub_time": "2026-11-30T09:00:00Z",
+  "pub_time": "2026-11-30T10:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "8bf5b6392cf331f1028fffae9f443825",
+  "dedup_key": "18a50d977c282d312f5c1b54d0c779d8",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "每日钢市：黑色期货多数飘红，淡季钢价或反弹乏力",
+  "url": "https://news.mysteel.com/a/26113018/75564BF5B469F19E.html",
+  "summary": "",
+  "pub_time": "2026-11-30T10:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "b984e385c5afecea675f25db1f81be40",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -19,18 +38,255 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：2026中国企业500强出炉（汽车篇）",
-  "url": "https://news.mysteel.com/a/26113017/B54E27913599E5F8.html",
+  "title": "受全球天然气价格高企影响，中国削减液化天然气进口量",
+  "url": "",
+  "summary": "尽管即将迎来冬季，但由于天然气库存充足且液化天然气现货价格高企，近几周的采购量有所减少，因此中国11月份的液化天然气进口量预计将有所下降。中国11月份的液化天然气进口量预计约为590万吨，较上月下降15%。",
+  "pub_time": "2026-11-30T09:45:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "76378507c98403ff3abf2236bb79b1c6",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "价",
+   "进口"
+  ],
+  "en_title": "China Cuts LNG Imports as High Global Gas Prices Bite"
+ },
+ {
+  "title": "Mysteel晚餐：山西煤矿停产48座",
+  "url": "https://news.mysteel.com/a/26113017/B8CDA7B2D917B71D.html",
   "summary": "",
   "pub_time": "2026-11-30T09:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "68e30675ec8af44a08db6c57773c21f7",
+  "dedup_key": "4e0c263c0748dd291f910474def3f8a4",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中国企业500强出炉：钢铁篇",
+  "url": "https://news.mysteel.com/a/26113017/035EEBFEC4DFB80A.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "726d1296d0ea23bdd44d5599ff317dde",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（房地产篇）",
+  "url": "https://news.mysteel.com/a/26113017/4EDF110A91B13DE6.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "2b54daf8653f7ee48cc5a744087e4ecf",
   "score": 80,
   "priority": "P1",
   "topic": "国内/产业经济",
   "tags": [
    "产业经济",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（煤炭篇）",
+  "url": "https://news.mysteel.com/a/26113017/9845C85831A38419.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ea51a69de24d7ec0cfa3fbefa99a8520",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel晚餐：山西仍有48座煤矿停产，全球铁矿石发运量减少",
+  "url": "https://news.mysteel.com/a/26113017/4125C4B4BD5909B5.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4566773fdcbd6308a3694a36bcf43491",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（建材篇）",
+  "url": "https://news.mysteel.com/a/26113017/1475E37C9D5DAF4E.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "b21cfc3c5bdb32c9d7ced23e767fb2ba",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（锂电篇）",
+  "url": "https://news.mysteel.com/a/26113017/5ED888232155D5BE.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "9a417664e639f5165740e571ed6743ef",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（建筑篇）",
+  "url": "https://news.mysteel.com/a/26113017/FB1CB242A53C8F58.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "17c1be7b4eeb478ba92df1c427e4cf37",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（有色金属篇）",
+  "url": "https://news.mysteel.com/a/26113017/9E1AFC2431FEAD7A.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3f463f9f1bd3cc2ac265f56bb50e5756",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（电力篇）",
+  "url": "https://news.mysteel.com/a/26113017/576FFA6656BDF314.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "0dea80e2367dc6213ef8a38080d804f7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（钢铁篇）",
+  "url": "https://news.mysteel.com/a/26113017/D0E60DA3834C9DAB.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "626e88d5e77de486b75e07840e2016be",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：全球锂辉石产量预增，中铝国际签约几内亚氧化铝项目",
+  "url": "https://news.mysteel.com/a/26113017/443804494EEE842F.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "8bf5b6392cf331f1028fffae9f443825",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -50,6 +306,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026中国企业500强出炉（汽车篇）",
+  "url": "https://news.mysteel.com/a/26113017/3C8FD3DF21C53B02.html",
+  "summary": "",
+  "pub_time": "2026-11-30T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "68e30675ec8af44a08db6c57773c21f7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -103,27 +378,8 @@
   "en_title": "PetroChina Bets $6.3 Billion on Ethylene Despite Global Supply Glut"
  },
  {
-  "title": "Mysteel：2026中国企业500强出炉（船舶篇）",
-  "url": "https://news.mysteel.com/a/26113016/85CF47A1B13E641B.html",
-  "summary": "",
-  "pub_time": "2026-11-30T08:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "fea8837481a5a35c50876b25e8f31025",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "许昌新增铁矿石量超4100万吨",
-  "url": "https://news.mysteel.com/a/26113016/1F444BFB9746AD4B.html",
+  "url": "https://news.mysteel.com/a/26113016/2ABF356B4C9D8ED9.html",
   "summary": "",
   "pub_time": "2026-11-30T08:00:00Z",
   "source": "上海钢联Mysteel",
@@ -160,13 +416,32 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：图解钢市1130",
-  "url": "https://news.mysteel.com/a/26113015/8C63474956C26FFA.html",
+  "title": "Mysteel：2026中国企业500强出炉（船舶篇）",
+  "url": "https://news.mysteel.com/a/26113016/F5A52EEC4B7264A3.html",
+  "summary": "",
+  "pub_time": "2026-11-30T08:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "fea8837481a5a35c50876b25e8f31025",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色持仓日报：铁矿石涨1.53%，国泰君安减持超7千手空单",
+  "url": "https://news.mysteel.com/a/26113015/997C5648B955A7CE.html",
   "summary": "",
   "pub_time": "2026-11-30T07:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "bd54faf381b2b631770f74c69fcbe7c0",
+  "dedup_key": "c6dbef2fc586859de209de28383f5dcf",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -180,7 +455,7 @@
  },
  {
   "title": "有色持仓日报：沪铜涨0.87%，云晨期货增持超1.5千手多单",
-  "url": "https://news.mysteel.com/a/26113015/99B07E6E8E6479AA.html",
+  "url": "https://news.mysteel.com/a/26113015/0C34F6939565F934.html",
   "summary": "",
   "pub_time": "2026-11-30T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -191,25 +466,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "黑色持仓日报：铁矿石涨1.53%，国泰君安减持超7千手空单",
-  "url": "https://news.mysteel.com/a/26113015/D554C7BAE3197CA4.html",
-  "summary": "",
-  "pub_time": "2026-11-30T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c6dbef2fc586859de209de28383f5dcf",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -292,44 +548,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：11月有色金属行业大事记",
-  "url": "https://news.mysteel.com/a/26113014/B72C3E8BB3AB39A9.html",
-  "summary": "",
-  "pub_time": "2026-11-30T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "7a58e08f87a85341e130cb0ba92ec3bc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：11月钢铁行业大事记",
-  "url": "https://news.mysteel.com/a/26113014/A1F6D805BD1AC541.html",
-  "summary": "",
-  "pub_time": "2026-11-30T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "ba717a9b623cffa45acec4d6124a9179",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel周报：建筑原材料价格监测（11.20-11.27）",
   "url": "https://news.mysteel.com/a/26113014/3BA1976C98435EC7.html",
   "summary": "",
@@ -356,6 +574,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "c108826556ec26e6649a6cbf2e8833a0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：11月钢铁行业大事记",
+  "url": "https://news.mysteel.com/a/26113014/14D66867D4A8147A.html",
+  "summary": "",
+  "pub_time": "2026-11-30T06:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ba717a9b623cffa45acec4d6124a9179",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -484,7 +721,7 @@
  },
  {
   "title": "Mysteel午报：钢价局部上涨，铁矿石期货涨超1%",
-  "url": "https://news.mysteel.com/a/26113011/B67DCB9ADCB1CDA7.html",
+  "url": "https://news.mysteel.com/a/26113011/BF21EAFC9F0C732D.html",
   "summary": "",
   "pub_time": "2026-11-30T03:00:00Z",
   "source": "上海钢联Mysteel",
@@ -495,25 +732,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：五大建筑央企前10月新签合同总额超5.4万亿元",
-  "url": "https://news.mysteel.com/a/26113011/EF73ECB08A40521B.html",
-  "summary": "",
-  "pub_time": "2026-11-30T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "f5ac47afbc2c8743c968aea777854370",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -1282,25 +1500,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年11月30日大连大豆期货行情早报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0118262867.shtml",
-  "summary": "",
-  "pub_time": "2026-11-29T16:00:00Z",
-  "source": "粮油大豆",
-  "_cn": true,
-  "dedup_key": "183111dfe1a8eb9b0629885d6df00d33",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
   "title": "11月30日进口油菜籽到国内港口CF报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/3039259391.shtml",
   "summary": "",
@@ -1316,6 +1515,25 @@
    "中文",
    "国内",
    "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月30日大连大豆期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0118262867.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "b6cf9773923f65f8e9ee1cc46d72059e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1776,25 +1994,6 @@
   "is_elite": false
  },
  {
-  "title": "新疆油田天然气日产突破1700万立方米，创历史新高",
-  "url": "https://news.mysteel.com/a/26112908/55FAE4A73F4D8A37.html",
-  "summary": "",
-  "pub_time": "2026-11-29T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "866cee6e08f1a880278638c515cfba13",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "纽约为海上风电的未来押注 2.28 亿美元",
   "url": "",
   "summary": "纽约计划投资其港口基础设施，作为开发海上风电长期计划的一部分。该地区港口的准备工作将有助于促进未来的海上风电活动。 11 月，纽约州州长 Kathy Hochul 宣布纽约州将投资超过 228 美元",
@@ -1832,25 +2031,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日天津豆粕价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2312175191.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油豆粕",
-  "_cn": true,
-  "dedup_key": "e4ff38d4668340ba9384c1b02815582c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "粮油豆粕"
@@ -2098,6 +2278,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日天津豆粕价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2312175191.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "1a8cf8430fc1aa91f9d6bfd585df3447",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "粮油首页"
