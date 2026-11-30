@@ -1,5 +1,43 @@
 [
  {
+  "title": "美国通胀的火，烧到黄金身上",
+  "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739841.shtml",
+  "summary": "2026年，市场最惊心动魄的投资品种，除了股票，恐怕要数黄金",
+  "pub_time": "2026-11-30T01:46:07Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "8b82e8a68ec6e3676000f8aee5c5b38b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "A股周一开盘：超3200只个股飘红，沪指低开，深指高开",
+  "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739868.shtml",
+  "summary": "A股周一开盘：超3200只个股飘红，沪指低开，深指高开；半导体、通信设备、能源设备上涨；农业、石油天然气、银行下跌",
+  "pub_time": "2026-11-30T01:40:05Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "35f5651b4b75aa8194cbc5fa09f5d7a4",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/金融政策",
+  "tags": [
+   "金融政策",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "每日市场快讯 2026 年 11 月 30 日",
   "url": "",
   "summary": "美国股市周五上涨，但澳大利亚东部的大雨和维多利亚州的选票大幅下跌。",
@@ -165,6 +203,63 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "0faed67b475d46e51edfc393f9c9bb20",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "瑞达期货：焦煤2701合约震荡运行",
+  "url": "https://news.mysteel.com/a/26113009/16964A63E5387191.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "405b4fa281a4691fffddd8fcd3ad730e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中州期货：山西复产偏缓，双焦震荡运行",
+  "url": "https://news.mysteel.com/a/26113009/E42B3FC57FF72B54.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ef08b273006a000f932c7fbf8b11a7e9",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "一德期货：上周五外盘贵金属集体反弹",
+  "url": "https://news.mysteel.com/a/26113009/05A3244C8DCCB46F.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "81d2525cbcf9decddac0122256662d45",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -719,25 +814,6 @@
    "中文",
    "国内",
    "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "新疆油田天然气日产量突破1700万立方米 创历史新高",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739656.shtml",
-  "summary": "胡嘉琛 张兆耕 白祺琪)记者29日从新疆油田获悉，近日，新疆油田天然气日产量突破1700万立方米，创下投产以来历史最高水平",
-  "pub_time": "2026-11-29T11:02:04Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "efd4436ce09787fbe6c0c25bb8c777a3",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
   ],
   "is_elite": false
  },
