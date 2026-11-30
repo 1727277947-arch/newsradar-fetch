@@ -1,5 +1,386 @@
 [
  {
+  "title": "每日市场快讯 2026 年 11 月 30 日",
+  "url": "",
+  "summary": "美国股市周五上涨，但澳大利亚东部的大雨和维多利亚州的选票大幅下跌。",
+  "pub_time": "2026-11-30T01:27:18Z",
+  "source": "GrainCentral",
+  "_cat": "基本金属",
+  "dedup_key": "906b57c07d7b855a1d678bbb7ff23ed7",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "Daily Market Wire 30 November 2026"
+ },
+ {
+  "title": "黑色期货早报：各品种涨跌不一，多机构料螺纹钢震荡运行",
+  "url": "https://news.mysteel.com/a/26113009/02C31EC578CE6182.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "18a107d81240c1106a79b0345c7fa4b6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel周报：家电原材料价格监测（11.20-11.27）",
+  "url": "https://news.mysteel.com/a/26113009/AC98761A9E8AAB31.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ce69e15f43402a986b66e0b64dafbe67",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "解码辽宁丨百年铁矿带焕新生机",
+  "url": "https://news.mysteel.com/a/26113009/6053A3A1307CED87.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "a2eed3a8e57ec9f290a5ac3294d5744c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "期货日报：贵金属短期或延续震荡态",
+  "url": "https://news.mysteel.com/a/26113009/FD2CE5899E56B4AD.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "8a259e9541ff8f55e121e8f98e5bf326",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "11月27日iShares白银持仓量较前一日增加16.84吨",
+  "url": "https://news.mysteel.com/a/26113009/DC0783F3826DF2B6.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "fa4a9028d029e9db5ae6dbbda7e59bd5",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "纽约金价27日上涨",
+  "url": "https://news.mysteel.com/a/26113009/65067FA667AB8638.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "30ec7e3fc12638c58b332c09e46202f2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "机构称算力租赁加速爬坡迎量价齐升，迈入千亿级高景气黄金期",
+  "url": "https://news.mysteel.com/a/26113009/0E3F934E6E5F344C.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "7eaeb3f4f0d6aefed14974cb571f4dbe",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "福建省级工业节能改造项目开始申报，重点推动钢铁水泥玻璃存量能效提升",
+  "url": "https://news.mysteel.com/a/26113009/915241AA9EE4AF93.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "0faed67b475d46e51edfc393f9c9bb20",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "瑞达期货：铂钯短期或维持震荡修复格局",
+  "url": "https://news.mysteel.com/a/26113009/19CD7A66EE1F995D.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "f1142141dce59772120a631cd1509f01",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "瑞达期货：隔夜，沪金主力合约涨0.8%",
+  "url": "https://news.mysteel.com/a/26113009/A3032F1E3D5A744F.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "bb681bede05c42efa9ab6883ef456b14",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "广州期货：贵金属价格反弹",
+  "url": "https://news.mysteel.com/a/26113009/635F0EDF8E95E141.html",
+  "summary": "",
+  "pub_time": "2026-11-30T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "87beee0e13bbf84a7279d505d4a73685",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "阿塞拜疆的石油衰退正在改变欧洲最喜欢的石油桶",
+  "url": "",
+  "summary": "11 月份，从 Ceyhan 运往欧洲的阿塞拜疆 BTC 装载量预计将达到 16 个月以来的最高水平，约为 48 万桶/日，其中意大利预计将装载约 35 万桶/日，占总量的近四分之三。此次上涨是在该等级 10 月份表现强劲之后出现的，当时该等级较即期布伦特原油溢价",
+  "pub_time": "2026-11-30T00:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "10deb466bb0067761c05139319769176",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel"
+ },
+ {
+  "title": "Mysteel钢铁市场月度观察：十二月钢市——宏观回暖底部渐现，成本压顶反弹乏力",
+  "url": "https://news.mysteel.com/a/26113008/3742A723198D2D40.html",
+  "summary": "",
+  "pub_time": "2026-11-30T00:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "5f2a61e87db50409294eb14a16a28eaf",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中阳钢铁进口铁矿石实现全流程清洁低碳运输",
+  "url": "https://news.mysteel.com/a/26113008/595F8B3444BA5993.html",
+  "summary": "",
+  "pub_time": "2026-11-30T00:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ab075439330039ccd0bec6d1e2678093",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作",
+  "url": "https://news.mysteel.com/a/26113008/BA1AE7E33C65FE2A.html",
+  "summary": "",
+  "pub_time": "2026-11-30T00:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "83e1d3d77ed095e4ecfd52f04c4ef3d9",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "航空公司出售自己的飞机以应对燃油冲击",
+  "url": "",
+  "summary": "中期选举后，美国克制了在中东升级的军事行动，缓解了人们对更广泛冲突的担忧，并帮助缓解了一些地缘政治风险溢价，油价已从近期高点大幅回落。下午 2:50 布伦特原油交易价格为每桶 95.00 美元。",
+  "pub_time": "2026-11-29T23:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "14679204c48a8975e12b5f81f4d41abb",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "燃料"
+  ],
+  "en_title": "Airlines Sell Their Own Jets to Survive the Fuel Shock"
+ },
+ {
+  "title": "Mysteel早读：资本市场稳市机制再升级",
+  "url": "https://news.mysteel.com/a/26113007/3BD2E827090928E9.html",
+  "summary": "",
+  "pub_time": "2026-11-29T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "a223d9e91040c50ec1cf204db5242285",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel早读：资本市场稳市机制再升级，河北多地启动重污染应急响应",
+  "url": "https://news.mysteel.com/a/26113007/DEDFA57EF9B92FC7.html",
+  "summary": "",
+  "pub_time": "2026-11-29T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "d099b53546d4e37c338034d0f85d3096",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "Grain Central 2026 年 11 月新闻问答",
   "url": "",
   "summary": "及时了解 Grain Central 测验的最新进展……",
@@ -131,6 +512,215 @@
    "能源"
   ],
   "en_title": "The World’s Energy Transition Is Outpacing Climate Diplomacy"
+ },
+ {
+  "title": "2026年11月30日大连豆粕期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0141185481.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "5f0f154b52037c81f062f6c73978eccf",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月30日大连玉米期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/1113498144.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "50b60e5cea15a20a25e4cb989e14e5d6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "BAGE：截止11月25日，阿根廷2026/27年度玉米播种完成52.7%",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/1739347353.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "b312f45aa476f2a925c68e9ede4967cf",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月30日大连大豆期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0118262867.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "183111dfe1a8eb9b0629885d6df00d33",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "BAGE：截至11月25日，阿根廷大豆播种进度为39.7%",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/1826298690.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "fe50429d9e029a3734b451c8d79cd2e6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月30日大连棕榈油期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0203713537.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "bc1e6ef09c840164f1aa0ee2c31f5591",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月30日郑州菜油期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0129991541.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "9633effca337cdcd5bd04a9c25642dec",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月30日大连豆油期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0036564139.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "62ad1f6999e9a2351b3c390566052d41",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月30日郑州菜粕期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0220949406.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "51c241c70cdb1c9a968447ddf138c938",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "BAGE：阿根廷小麦收获四分之一，北部单产创纪录带来增产希望",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/1706586241.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "66b911642113a190556198af048af0d6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月30日大连粳米期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/30/0005511310.shtml",
+  "summary": "",
+  "pub_time": "2026-11-29T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "c384de0d429c00c89e9328286292aebd",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
  },
  {
   "title": "新疆油田天然气日产量突破1700万立方米 创历史新高",
@@ -462,101 +1052,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年11月29日安徽亳州小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1757545190.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "a9499baf7b922bcd498c96f7dcdff0fe",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日河南安阳小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1736256869.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "af9b1a015f504c45e626837b59eb885d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日河北衡水小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1719437806.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "f59680d4a43c4e37065e0d98709bd5d5",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日河北保定小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1704399766.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "a7477bd53bc36c9a388bcf617c175638",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年11月29日山东泰安小麦价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1648397041.shtml",
-  "summary": "",
-  "pub_time": "2026-11-28T16:00:00Z",
-  "source": "粮油小麦",
-  "_cn": true,
-  "dedup_key": "7004e1105b3cf1ab8f5fe74048fb1c79",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油小麦"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年11月29日天津市场豆油价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/2551190509.shtml",
   "summary": "",
@@ -569,6 +1064,101 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日安徽亳州小麦价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1757545190.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "2eb7a5c3855ea2c2cb11d8853133d920",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日河南安阳小麦价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1736256869.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "dc041aff3f1a3396e5c6b091e8af126b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日河北衡水小麦价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1719437806.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "3efb884e01bbba8e43c355db697b77d4",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日河北保定小麦价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1704399766.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "caccef05eae6f89334105e309b0f1009",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年11月29日山东泰安小麦价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/11/29/1648397041.shtml",
+  "summary": "",
+  "pub_time": "2026-11-28T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "772d773dcf527efb7fd1e7258005fb0f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "粮油首页"
@@ -653,7 +1243,7 @@
  },
  {
   "title": "Mysteel宏观周报：国常会释放明确稳市信号，美国拟出台新一轮关税",
-  "url": "https://news.mysteel.com/a/26112822/687D04FB14755266.html",
+  "url": "https://news.mysteel.com/a/26112822/98685635883B7CC4.html",
   "summary": "",
   "pub_time": "2026-11-28T14:00:00Z",
   "source": "上海钢联Mysteel",
@@ -707,30 +1297,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "浪费的风能和太阳能可以用来运行工厂和数据中心",
-  "url": "",
-  "summary": "随着可变可再生能源的规模和范围在世界范围内扩大，越来越多的清洁能源正在产生。然而，越来越多的清洁能源也将被浪费。为了平衡能源供需，电力公司依赖于一种称为限电的过程，其中",
-  "pub_time": "2026-11-28T00:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "f723871c1a6ffaa8569a21b86c565eef",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Wasted Wind and Solar Power Could Run Factories and Data Centers"
  }
 ]
