@@ -1,5 +1,211 @@
 [
  {
+  "title": "油轮遇袭事件增多，油价反弹",
+  "url": "",
+  "summary": "(RTTNews) - 油价自 6 月以来首次月度下跌后，周二反弹。",
+  "pub_time": "2026-12-01T10:14:49Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "862290ed96fa5710a89bd29508273575",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价"
+  ],
+  "en_title": "Oil Prices Rebound Amid Rising Attacks On Tankers"
+ },
+ {
+  "title": "Rystad 警告 2027 年石油供应将达到 500 万桶/日",
+  "url": "",
+  "summary": "咨询公司 Rystad Energy 表示，明年石油市场将面临如此巨大的供应过剩，以至于 OPEC+ 可能最终会集体削减供应。由于今年的高油价导致需求减少，中东和美洲的供应增加，可能会使石油市场陷入困境。",
+  "pub_time": "2026-12-01T10:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "5c0e7e2308db91710bef292c9546342a",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "过剩"
+  ],
+  "en_title": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027"
+ },
+ {
+  "title": "Mysteel晚餐：沙钢中天最新调价",
+  "url": "https://news.mysteel.com/a/26120117/7A9BB89F1A863886.html",
+  "summary": "",
+  "pub_time": "2026-12-01T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "a131cc120d620ca1db162d3ca9bf1530",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：西芒杜铁矿首发欧洲",
+  "url": "https://news.mysteel.com/a/26120117/75FC2D2405F36AFC.html",
+  "summary": "",
+  "pub_time": "2026-12-01T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3defe3d6bc5a9be801a3cee1466b0afc",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel晚餐：沙钢中天最新调价，近期钢厂检修信息汇总",
+  "url": "https://news.mysteel.com/a/26120117/4711016459C2F08D.html",
+  "summary": "",
+  "pub_time": "2026-12-01T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "06c49947a4e663f682dcb082452b3edf",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：西芒杜铁矿首发欧洲，MMG收购巴西镍业务延期",
+  "url": "https://news.mysteel.com/a/26120117/18057CE2FFFD0A7E.html",
+  "summary": "",
+  "pub_time": "2026-12-01T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "6c392bbd99872b806d8cd81e72053240",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "美国汽油均价降至每加仑3.51美元，创3月以来新低",
+  "url": "https://news.mysteel.com/a/26120117/03C2A9C9A464370D.html",
+  "summary": "",
+  "pub_time": "2026-12-01T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "dcfcd42d262adbd177e651bc5cb1bd0f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月2日12时，铜川启动Ⅱ级应急响应",
+  "url": "https://news.mysteel.com/a/26120117/DCA33AC542D4A579.html",
+  "summary": "",
+  "pub_time": "2026-12-01T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "7cb506fc855ad59e186bda5c529ba49a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "广期所：调整碳酸锂期货指定交割库",
+  "url": "https://news.mysteel.com/a/26120117/4A1A21A7493C0570.html",
+  "summary": "",
+  "pub_time": "2026-12-01T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "b6f40d9391ae316105ed02e41be29075",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel日报：黑色金属期货震荡上涨",
+  "url": "https://news.mysteel.com/a/26120117/780B2C8589E0CF02.html",
+  "summary": "",
+  "pub_time": "2026-12-01T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "acade907b60d231f4f6b43c3b7623222",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "金饰克价重回1100元 抢购潮降温",
   "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740736.shtml",
   "summary": "在跌至7字头数个交易日后，沪金重新触及800元关口。11月30日，受国际金价走高带动，国内多家黄金珠宝品牌陆续上调足金饰品挂牌价，周大福、老凤祥、六福珠宝等品牌金饰克价重回1100元关口。然而，金价急速反弹之下，往日“买涨不买跌”的消费逻辑并未如期上演，消费者“追涨”情绪反而明显收敛",
@@ -66,7 +272,7 @@
  },
  {
   "title": "有色持仓日报：沪锌飘红，中信期货减持超2.1千手多单",
-  "url": "https://news.mysteel.com/a/26120116/D0D7F08E53941C5D.html",
+  "url": "https://news.mysteel.com/a/26120116/46D7A24881687794.html",
   "summary": "",
   "pub_time": "2026-12-01T08:00:00Z",
   "source": "上海钢联Mysteel",
@@ -111,25 +317,6 @@
   "en_title": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas"
  },
  {
-  "title": "黑色持仓日报：中信期货增持近1.1万手螺纹钢多单",
-  "url": "https://news.mysteel.com/a/26120115/F71220CA0A387345.html",
-  "summary": "",
-  "pub_time": "2026-12-01T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "e8ecfc4658f726bea3e27dddad6181c9",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "汪建华展望12月钢铁市场",
   "url": "https://news.mysteel.com/a/26120115/E18AD2E22C117EEC.html",
   "summary": "",
@@ -137,25 +324,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "109ba65246226fa10b5ee7193257c302",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "黑色持仓日报：期螺飘红，中信期货增持近1.1万手多单",
-  "url": "https://news.mysteel.com/a/26120115/D99621B36AF3D1DB.html",
-  "summary": "",
-  "pub_time": "2026-12-01T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "2ec4e64a321bf29970bc297b358d9412",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -194,6 +362,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "8691472bf1774974418df5608d3eb3e6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色持仓日报：期螺飘红，中信期货增持近1.1万手多单",
+  "url": "https://news.mysteel.com/a/26120115/F71220CA0A387345.html",
+  "summary": "",
+  "pub_time": "2026-12-01T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "2ec4e64a321bf29970bc297b358d9412",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -411,44 +598,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel周报：10大城市新房成交环比增长20.3%",
-  "url": "https://news.mysteel.com/a/26120110/A8B678863D232570.html",
-  "summary": "",
-  "pub_time": "2026-12-01T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "4bfe17c8bcbeff6f4b48db98d11a34a3",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：2026年11月汽车行业大事记",
-  "url": "https://news.mysteel.com/a/26120110/703450BC2F6E9482.html",
-  "summary": "",
-  "pub_time": "2026-12-01T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "8f470f6efae15ae0b86626790d98003e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "汪建华：12月钢铁市场仍将在低位震荡运行",
   "url": "https://news.mysteel.com/a/26120110/8C2D1370FC80C21D.html",
   "summary": "",
@@ -480,6 +629,44 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel周报：10大城市新房成交环比增长20.3%",
+  "url": "https://news.mysteel.com/a/26120110/4C177318BBD7B476.html",
+  "summary": "",
+  "pub_time": "2026-12-01T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4bfe17c8bcbeff6f4b48db98d11a34a3",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026年11月汽车行业大事记",
+  "url": "https://news.mysteel.com/a/26120110/82FAE008D668A41E.html",
+  "summary": "",
+  "pub_time": "2026-12-01T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "8f470f6efae15ae0b86626790d98003e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -880,25 +1067,6 @@
    "天然气"
   ],
   "en_title": "El Niño Is Spoiling the Party for Natural Gas Bulls"
- },
- {
-  "title": "云南省钢铁行业产能置换实施细则（征求意见稿）",
-  "url": "https://news.mysteel.com/a/26120108/D7389737C06C8F9A.html",
-  "summary": "",
-  "pub_time": "2026-12-01T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a07a5919a3dfa94aa979e50c2d89c6d2",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  },
  {
   "title": "纽约金价30日下跌",
@@ -3036,25 +3204,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel周报：船舶原材料价格（11.20-11.27）",
-  "url": "https://news.mysteel.com/a/26113009/49258C9691F48912.html",
-  "summary": "",
-  "pub_time": "2026-11-30T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "8bb8144452f74398f010837b3a587246",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "期货日报：贵金属短期或延续震荡态",
   "url": "https://news.mysteel.com/a/26113009/FD2CE5899E56B4AD.html",
   "summary": "",
@@ -3186,32 +3335,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "Grain Central 2026 年 11 月新闻问答",
-  "url": "",
-  "summary": "及时了解 Grain Central 测验的最新进展……",
-  "pub_time": "2026-11-29T22:29:34Z",
-  "source": "GrainCentral",
-  "_cat": "农产品",
-  "dedup_key": "5b946fd14144be306689fa10970d52f5",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "谷物"
-  ],
-  "en_title": "Grain Central November 2026 news quiz"
  },
  {
   "title": "专栏：核能的下一个供应挑战是燃料循环缺口",
