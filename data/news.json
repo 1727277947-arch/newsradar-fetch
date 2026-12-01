@@ -1,5 +1,24 @@
 [
  {
+  "title": "金饰克价重回1100元 抢购潮降温",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740736.shtml",
+  "summary": "在跌至7字头数个交易日后，沪金重新触及800元关口。11月30日，受国际金价走高带动，国内多家黄金珠宝品牌陆续上调足金饰品挂牌价，周大福、老凤祥、六福珠宝等品牌金饰克价重回1100元关口。然而，金价急速反弹之下，往日“买涨不买跌”的消费逻辑并未如期上演，消费者“追涨”情绪反而明显收敛",
+  "pub_time": "2026-12-01T08:59:21Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "3015ecf5cea73184d6a9b4011e49bf91",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "随着中东出货量反弹，亚洲原油进口量创历史新高",
   "url": "",
   "summary": "路透社的克莱德·罗素(Clyde Russell)援引Kpler的数据显示，随着来自中东的发货量反弹，上个月亚洲海运原油进口量创下2840万桶/日的历史新高。 2026 年 11 月的总量高于 10 月份的每日 2684 万桶，也高于此前的最高水平",
@@ -1507,25 +1526,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月1日大连玉米期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/01/5325428613.shtml",
-  "summary": "",
-  "pub_time": "2026-11-30T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "44fb2c532301b81b0e39ed3658114f0d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
   "title": "12月1日进口大豆到国内港口CF及升贴水报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/01/2448846126.shtml",
   "summary": "",
@@ -1989,6 +1989,25 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "45c3c61242c5cbc29c11921861edae42",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月1日大连玉米期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/01/5325428613.shtml",
+  "summary": "",
+  "pub_time": "2026-11-30T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "153bdca756d315fd698e0454a23e08cd",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
