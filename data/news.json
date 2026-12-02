@@ -1,5 +1,140 @@
 [
  {
+  "title": "尽管原油库存增加，油价仍上涨",
+  "url": "",
+  "summary": "美国能源信息署（EIA）周三发布的新数据显示，截至11月27日当周，美国原油库存增加了330万桶。据Go的数据，此次增加使商业库存达到4.222亿桶。",
+  "pub_time": "2026-12-02T15:39:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "af57e123b2533fedfc7979a42725be39",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "走高",
+   "库存"
+  ],
+  "en_title": "Oil Prices Climb Despite Crude Inventory Build"
+ },
+ {
+  "title": "伊朗战争促使海湾出口国扩大海外石油储存",
+  "url": "",
+  "summary": "波斯湾的主要石油出口国正寻求达成协议，将更多原油储存到更靠近主要需求中心的地点，以此部分抵消未来石油供应的中断。沙特阿拉伯的国有石油巨头阿美公司和阿布扎比的国家石油公司ADNOC“很可能会自行承担储存任务”。",
+  "pub_time": "2026-12-02T15:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "9041e7a943e62dc4b715c5c99746df9a",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Iran War Spurs Gulf Exporters to Expand Overseas Oil Storage"
+ },
+ {
+  "title": "Capricorn上调吉布森山地下金矿资源量",
+  "url": "",
+  "summary": "Capricorn Metals（ASX：CMM）将其位于西澳大利亚州的Mt Gibson项目的地下金矿资源增加了一倍多，这进一步证明了……这篇文章《Capricorn提升了Mt Gibson的地下金矿资源》最初发表在《北方矿工报》上。",
+  "pub_time": "2026-12-02T14:42:07Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "97373a4af366e1928cad902567b5d923",
+  "score": 84,
+  "priority": "P1",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "玉米"
+  ],
+  "en_title": "Capricorn lifts Mt Gibson underground gold resource"
+ },
+ {
+  "title": "受液化天然气价格高企影响，日本提高燃煤发电量",
+  "url": "",
+  "summary": "由于液化天然气现货价格飙升，天然气在电力结构中的使用受到限制，日本多年来首次出现燃煤电厂发电量超过燃气电厂的情况。据……称，1月至10月期间，日本公用事业公司燃气发电厂的发电量比去年同期减少了14%。",
+  "pub_time": "2026-12-02T14:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "35022c017bc056bd828d15b7cd4e67c8",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "煤炭",
+   "价",
+   "产量"
+  ],
+  "en_title": "Japan Boosts Coal Power Output Due to High LNG Prices"
+ },
+ {
+  "title": "必和必拓的亨利离职时带走了数百万美元的潜在收益",
+  "url": "",
+  "summary": "必和必拓的前任首席执行官帮助该公司围绕关键矿产重塑了业务组合，提升了股东价值。题为《必和必拓的亨利离职时将获得数百万美元的潜在福利》的文章最初发表在《北方矿工报》上。",
+  "pub_time": "2026-12-02T14:06:00Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "2fc5af8e341690dd255f3876f171a3e3",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "BHP’s Henry departs with millions in potential benefits"
+ },
+ {
   "title": "维托表示，霍尔木兹危机给液化天然气带来了持久的风险溢价",
   "url": "",
   "summary": "全球最大的石油和液化天然气贸易商之一维多集团表示，伊朗战争和霍尔木兹海峡液化天然气流量仍然较低，为未来液化天然气贸易和定价创造了持久的风险溢价。 “今天，供应风险首次被合理定价，我认为风险要素",
@@ -101,6 +236,58 @@
    "锡"
   ],
   "en_title": "Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship Swaps"
+ },
+ {
+  "title": "Gold Fields为Northern Star的收购要约增加了现金",
+  "url": "",
+  "summary": "首席执行官Mike Fraser押注更具吸引力的现金要约将打动投资者，并为这家全球第二大黄金生产商铺平道路。这篇文章《Gold Fields为Northern Star的收购要约增加现金》最初发表在《北方矿工报》上。",
+  "pub_time": "2026-12-02T12:05:00Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "25293194418d9a0c34dce0eefcf584c8",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Gold Fields adds cash to Northern Star proposal"
+ },
+ {
+  "title": "必和必拓的迈克·亨利（Mike Henry）即将离任，或将获得4000万美元的意外收入",
+  "url": "",
+  "summary": "必和必拓的前首席执行官帮助该公司围绕关键矿产重塑了业务组合，提升了股东价值。",
+  "pub_time": "2026-12-02T11:06:00Z",
+  "source": "Mining.com",
+  "_cat": "基本金属",
+  "dedup_key": "ec5d238dbceb8aa1ca743aa6cb169d34",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "下跌"
+  ],
+  "en_title": "BHP’s Mike Henry bows out with potential $40M windfall"
  },
  {
   "title": "印度股市扩大跌幅，因印度央行决定前通胀担忧再度浮现",
@@ -247,6 +434,32 @@
   "en_title": "Oil Extends Gains Amid Renewed Supply Concerns"
  },
  {
+  "title": "Gold Fields以280亿美元的出价对Northern Star施加压力",
+  "url": "",
+  "summary": "首席执行官Mike Fraser押注更高的现金要约将吸引投资者，并为这家全球第二大黄金生产商铺平道路。",
+  "pub_time": "2026-12-02T09:05:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "adbf42a8ba52b31751ec7676a0463079",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Gold Fields turns up heat on Northern Star with $28 billion bid"
+ },
+ {
   "title": "Mysteel晚餐：唐山钢坯亏损大减",
   "url": "https://news.mysteel.com/a/26120217/5940CDB7267DAB9F.html",
   "summary": "",
@@ -389,25 +602,6 @@
   "is_elite": false
  },
  {
-  "title": "有色持仓日报：沪铜涨1.83%，东证期货减持超1.2千手多单",
-  "url": "https://news.mysteel.com/a/26120216/34FD5D22C803C431.html",
-  "summary": "",
-  "pub_time": "2026-12-02T08:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "2ce7e3ee044d2fd0cd2b406462a94b10",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel：2026年11月国内锂电相关项目进展汇总",
   "url": "https://news.mysteel.com/a/26120216/B067E81E2BD15155.html",
   "summary": "",
@@ -434,6 +628,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "9b3da4d8c0d77084eaeaf9017b5ad500",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "有色持仓日报：沪铜涨1.83%，东证期货减持超1.2千手多单",
+  "url": "https://news.mysteel.com/a/26120216/24871FDD98ED7B1D.html",
+  "summary": "",
+  "pub_time": "2026-12-02T08:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "2ce7e3ee044d2fd0cd2b406462a94b10",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1180,33 +1393,6 @@
   "en_title": "Banyan puts $3.3B value on Yukon gold project"
  },
  {
-  "title": "随着产品库存增加，美国原油库存下降",
-  "url": "",
-  "summary": "美国石油协会(API)估计，截至11月27日当周，美国原油库存减少119.1万桶。而此前一周，美国原油库存仅增加12.6万桶。不包括SPR的商业原油库存损失更多",
-  "pub_time": "2026-12-01T21:52:50Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "9a9ae48b2e40ff36eb747d05a7f51e29",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "库存"
-  ],
-  "en_title": "US Crude Oil Inventories Dip As Product Inventories Increase"
- },
- {
   "title": "新的寻宝奖金线索已出",
   "url": "",
   "summary": "《北方矿工》很高兴与大家分享，最新的奖金线索已通过电子邮件发送给所有订阅者！我们的最新一期...新寻宝奖励线索已发布，首先出现在北方矿工上。",
@@ -1258,59 +1444,6 @@
   "en_title": "Gold rebound faces a test of investor faith"
  },
  {
-  "title": "创纪录的柴油价格正在悄悄挤压美国页岩油利润",
-  "url": "",
-  "summary": "创纪录的高柴油价格正在席卷美国石油市场，导致钻探和完井预算增加，引发原油运输附加费，并引发对天然气动力油田设备的激烈争夺。受全球馏分油紧张和中东早期供应中断的推动",
-  "pub_time": "2026-12-01T21:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "f54307ce57a229ab1745c00b8abba443",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "价"
-  ],
-  "en_title": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins"
- },
- {
-  "title": "为什么委内瑞拉的新石油产量目标并不像看起来那么容易实现",
-  "url": "",
-  "summary": "委内瑞拉经济和财政部上周宣布，该国预计在未来 10 年内将石油产量增加至 290 万桶/日，这将是美国总统唐纳德·特朗普 (Donald Trump) 的三集团世界愿景的一个雄心勃勃的开局。",
-  "pub_time": "2026-12-01T20:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "a9e410265f5edbac8891b43899118b40",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "产量"
-  ],
-  "en_title": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks"
- },
- {
   "title": "随着美国与伊朗局势重新升级的担忧加剧，原油弹射",
   "url": "",
   "summary": "(RTTNews) - 原油价格周二飙升，抵消了前两个交易日的跌幅，原因是伊朗加大了对美国的侵略立场，而美国总统唐纳德·特朗普表示，美国不寻求与伊朗达成协议。",
@@ -1335,32 +1468,6 @@
    "原油"
   ],
   "en_title": "Crude Oil Catapults As Concerns Of U.S.-Iran Re-escalation Increase"
- },
- {
-  "title": "俄罗斯失去土耳其主要石油买家",
-  "url": "",
-  "summary": "俄罗斯在土耳其最大的石油客户之一已停止购买俄罗斯原油，而土耳其无需禁止一桶石油即可实现这一目标。欧盟对俄罗斯石油生产的燃料的限制似乎提供了足够的激励。 SOCAR 的 STAR 炼油厂，该公司描述",
-  "pub_time": "2026-12-01T19:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "30194054a730e4796f1498cc5010d5f6",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Russia Loses Major Turkish Oil Buyer"
  },
  {
   "title": "Banyan 对育空黄金项目投资价值 23 亿美元",
