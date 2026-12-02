@@ -1,5 +1,56 @@
 [
  {
+  "title": "社论：让复兴持续下去",
+  "url": "",
+  "summary": "到 2026 年，采矿业将迎来高额黄金收入、新矿山和更多政府支持。正如我们的预测，明年每种金属的价格可能不会上涨……社论：使最后的复兴首先出现在《北方矿工》上。",
+  "pub_time": "2026-12-02T12:30:53Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "8e19f0c70bfb8c60beaf432f39983f4b",
+  "score": 84,
+  "priority": "P1",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属"
+  ],
+  "en_title": "Editorial: Make the revival last"
+ },
+ {
+  "title": "伊朗正在通过卡车、液化石油气和船舶交换来打破美国的封锁",
+  "url": "",
+  "summary": "《华尔街日报》援引船舶跟踪数据和中东官员的话说，虽然美国对阿曼湾的封锁阻止伊朗通过大型油轮出口原油，但伊朗伊斯兰共和国仍在绕过封锁，通过陆地和海上航线运送燃料和石化产品。",
+  "pub_time": "2026-12-02T12:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "80b426cff6e93cd43fe88511ebfd1eca",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "锡"
+  ],
+  "en_title": "Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship Swaps"
+ },
+ {
   "title": "印度股市扩大跌幅，因印度央行决定前通胀担忧再度浮现",
   "url": "",
   "summary": "(RTTNews) - 印度股市周三大幅下跌，延续了前一交易日的跌幅，原因是原油价格上涨和美国国债收益率上升引发了印度储备银行本周货币政策决定之前的不确定性。",
@@ -1338,32 +1389,6 @@
    "走强"
   ],
   "en_title": "Gold Slumps Amid Increasing Fed Rate Hike Bets, Iran's Hard Stance Against U.S."
- },
- {
-  "title": "伊朗威胁海湾地区的石油管道和出口码头",
-  "url": "",
-  "summary": "如果美国继续阻止伊朗原油运输，伊朗威胁将攻击穿过波斯湾的油轮、出口码头和管道运输的石油。显然，绕道霍尔木兹海峡并不能保证安全。",
-  "pub_time": "2026-12-01T18:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "2953ad2394edd97a2a96766ed7fdf2de",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Iran Threatens Oil Pipelines and Export Terminals Across the Gulf"
  },
  {
   "title": "淡水河谷下调铁矿石前景，上调铜目标",
@@ -2934,31 +2959,6 @@
    "展望"
   ],
   "en_title": "BOM weekly rainfall update 1 December 2026 + outlook"
- },
- {
-  "title": "Snowline 将育空地区的足迹扩大了 42%",
-  "url": "",
-  "summary": "开发商 Snowline Gold（多伦多证券交易所代码：SGD；美国场外交易代码：SNWGF）同意购买两个育空地区债权投资组合，加上最近的质押，这将扩大该公司的……Snowline 将育空地区足迹扩大 42% 的消息首先出现在《北方矿工》上。",
-  "pub_time": "2026-11-30T21:05:29Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "4dce8b45bcc2403cda12d962ea8de10c",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属"
-  ],
-  "en_title": "Snowline expands Yukon footprint by 42%"
  },
  {
   "title": "ABARES 上调小麦、大麦、油菜籽产量预估",
