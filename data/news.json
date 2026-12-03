@@ -1,5 +1,164 @@
 [
  {
+  "title": "由于美国库存数据掩盖了对海湾供应中断的担忧，原油暴跌",
+  "url": "",
+  "summary": "(RTTNews) - 周四原油价格暴跌，部分抵消了前两个交易日的涨幅，因为交易员评估了昨天显示美国原油库存增加的报告。由于圣路易斯地区船只面临的威胁日益增加，供应过剩缓解了人们的担忧。",
+  "pub_time": "2026-12-03T19:42:40Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "111df98339ffea3751ec1b07cb781a9f",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "暴跌",
+   "供应",
+   "库存"
+  ],
+  "en_title": "Crude Oil Tumbles As U.S. Inventory Data Overshadows Concerns Of Gulf Supply Disruptions"
+ },
+ {
+  "title": "美国小麦协会与非洲磨坊主分享 2026 年作物质量见解",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-03T19:38:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "19b76762fce3052693bb444b83fc2315",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "小麦"
+  ],
+  "en_title": "U.S. Wheat Associates Shares 2026 Crop Quality Insights With African Millers"
+ },
+ {
+  "title": "平台上升之前：谷物提升机和饲料厂使用前的提升检查",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-03T19:12:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "fffb792140e8d0c8fc7cc2f677b22d5f",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "谷物"
+  ],
+  "en_title": "Before the Platform Goes Up: A Pre-Use Lift Inspection for Grain Elevators and Feed Mills"
+ },
+ {
+  "title": "加密货币暴跌、原油暴跌，黄金飙升",
+  "url": "",
+  "summary": "(RTTNews) - 由于投资者纷纷抛售加密货币，金价周四大幅上涨，进一步增加了昨天的涨幅。此外，昨日数据显示美国原油产量强劲，导致价格下跌，有利于金价上行。",
+  "pub_time": "2026-12-03T18:35:29Z",
+  "source": "Nasdaq商品",
+  "_cat": "贵金属",
+  "dedup_key": "28e2aee73c04f0b0081418a3f982b305",
+  "score": 84,
+  "priority": "P1",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "原油"
+  ],
+  "en_title": "Gold Soars Amid Plunge In Cryptocurrency, Slump In Crude Oil"
+ },
+ {
+  "title": "随着欧洲炼油商撤退，丹格特着眼于第三座大型炼油厂",
+  "url": "",
+  "summary": "尼日利亚丹格特集团 (Dangote Group) 正在探索在埃及建设日产量 70 万桶 (bpd) 炼油和石化综合体的计划，在完成非洲大陆有史以来最大规模的首次公开募股几天后，加速其在非洲的扩张。这家尼日利亚企业集团正处于初步开发阶段",
+  "pub_time": "2026-12-03T18:31:53Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "b43f4e61b5dd80a1e13b0ba41b899e64",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "炼厂"
+  ],
+  "en_title": "Dangote Eyes Third Megarefinery as European Refiners Retreat"
+ },
+ {
+  "title": "捷克炼油厂将税收战带到布鲁塞尔",
+  "url": "",
+  "summary": "捷克共和国唯一的炼油厂已将其暴利税收斗争带到了布鲁塞尔，称拟议的征税将使其支付数百万美元，而在同一市场销售燃料的外国竞争对手无需支付一克朗即可逃脱。波兰 Orlen 公司旗下的 Orlen Unipetrol 周四表示，已提出要求",
+  "pub_time": "2026-12-03T18:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "cc5826edef26f9bdb341da9f697a4080",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源"
+  ],
+  "en_title": "Czech Refiner Takes Its Tax Battle to Brussels"
+ },
+ {
   "title": "BP 为深水地平线预留 61 亿美元",
   "url": "",
   "summary": "英国石油公司(BP)设立了一个价值61亿美元的信托基金来支付其剩余的深水地平线负债，并利用其在伊朗战争中获得的部分石油意外收入从其未来现金流中获得约10亿美元的年度漏油付款。这家英国石油巨头周四表示，该基金将投资约 51 亿美元",
@@ -469,31 +628,6 @@
   "is_elite": false
  },
  {
-  "title": "小行星的财富可能无法与地球的矿产财富相媲美",
-  "url": "",
-  "summary": "国际铜研究组织（ICSG）的一份报告对宇宙财富的估算提出质疑，因为大宗商品价格下跌和开采成本高昂正威胁着商业回报。",
-  "pub_time": "2026-12-03T09:53:00Z",
-  "source": "Mining.com",
-  "_cat": "综合",
-  "dedup_key": "cb3db0d77e6cb7bbc99f740d7e66ce5f",
-  "score": 84,
-  "priority": "P1",
-  "topic": "综合",
-  "tags": [
-   "综合",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "综合"
-  ],
-  "en_title": "Asteroid riches may be no match for Earth’s mineral wealth"
- },
- {
   "title": "油价在连续两天上涨后回落",
   "url": "",
   "summary": "（RTTNews）——周四，在华盛顿与德黑兰之间围绕霍尔木兹海峡的冲突加剧之际，油价在连续两日上涨后出现回落。",
@@ -520,32 +654,6 @@
    "回落"
   ],
   "en_title": "Oil Slips After Two-day Gain"
- },
- {
-  "title": "沙特阿拉伯的非石油经济显现出疲软迹象",
-  "url": "",
-  "summary": "11月份，沙特阿拉伯非石油私营部门的商业状况持续改善，但增长速度创下今年4月以来的新低。今年4月，霍尔木兹海峡危机开始真正冲击海湾石油生产国的经济。沙特阿拉伯非石油私营经济的扩张步伐",
-  "pub_time": "2026-12-03T09:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "e0d341dd160a8a8df246cea9a98d1264",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain"
  },
  {
   "title": "Mysteel晚餐：钢材库存下降",
@@ -622,32 +730,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "欧盟在里程碑式禁令出台前抢购了俄罗斯44%的液化天然气出口量",
-  "url": "",
-  "summary": "据商业日报《生意人报》报道，今年前11个月，欧盟购买了俄罗斯出口液化天然气的44%，并指出同期该国液化天然气出口总量同比增长了12.4%。从绝对值来看，俄罗斯出口了3187万吨液化天然气。",
-  "pub_time": "2026-12-03T08:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "eed40ab85819ed1ed56680953c2b42e1",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "出口"
-  ],
-  "en_title": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban"
  },
  {
   "title": "播客：黄金牛市将是“惨胜”，嘉宾：Don Durrett",
@@ -845,35 +927,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "尽管中东供应风险不断加剧，但油价仍小幅走低",
-  "url": "",
-  "summary": "伊朗对霍尔木兹海峡的油轮和其他船只的袭击在近几天推高了油价，因为交易商开始对预测的供应过剩产生疑虑，尽管周四早盘两地基准油价均小幅走低。截至发稿时，布伦特原油的交易价格为每桶 94.72 美元，",
-  "pub_time": "2026-12-03T05:50:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "22853d74155b8f2a5a1fcefb597241f7",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "锡",
-   "价",
-   "供应"
-  ],
-  "en_title": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks"
  },
  {
   "title": "陕西省加快有色、钢铁、食品、纺织等传统产业优化提升行动方案（2026-2030年）",
@@ -2837,111 +2890,5 @@
    "铝"
   ],
   "en_title": "Cortizo to build $42 million aluminum plant in Georgia"
- },
- {
-  "title": "随着美国与伊朗局势重新升级的担忧加剧，原油弹射",
-  "url": "",
-  "summary": "(RTTNews) - 原油价格周二飙升，抵消了前两个交易日的跌幅，原因是伊朗加大了对美国的侵略立场，而美国总统唐纳德·特朗普表示，美国不寻求与伊朗达成协议。",
-  "pub_time": "2026-12-01T19:36:21Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "14f832d624efcb5aef5086c0e70f4e82",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Crude Oil Catapults As Concerns Of U.S.-Iran Re-escalation Increase"
- },
- {
-  "title": "Banyan 对育空黄金项目投资价值 23 亿美元",
-  "url": "",
-  "summary": "Banyan 计划于 2027 年启动育空地区环境和社会经济评估委员会程序。",
-  "pub_time": "2026-12-01T19:20:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "f52f416ce54b8bc4f0c008f099d18a00",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Banyan puts $2.3 billion value on Yukon gold project"
- },
- {
-  "title": "金价反弹面临投资者信心考验",
-  "url": "",
-  "summary": "CPM Group 管理合伙人杰弗里·克里斯蒂安 (Jeffrey Christian) 表示，等待黄金 10 个月跌势结束的投资者可能会在 2027 年将其年平均价格提高约 5%。",
-  "pub_time": "2026-12-01T19:00:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "ec9a4e91ae06467f5a08c8209335b35d",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "价"
-  ],
-  "en_title": "Gold price rebound faces a test of investor faith"
- },
- {
-  "title": "由于美联储加息押注增加、伊朗对美国采取强硬立场，金价暴跌",
-  "url": "",
-  "summary": "(RTTNews) - 金价周二暴跌，加剧了昨天交易时段的损失，因为交易员加大了对加息四分之一个百分点以及美联储下周加息半个百分点的渺茫押注，因为市场信心不断增强。",
-  "pub_time": "2026-12-01T18:36:31Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "230c84b0a9b3db3412e0c74f448b5e34",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "走强"
-  ],
-  "en_title": "Gold Slumps Amid Increasing Fed Rate Hike Bets, Iran's Hard Stance Against U.S."
  }
 ]
