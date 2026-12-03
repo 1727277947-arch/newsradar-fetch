@@ -1,5 +1,79 @@
 [
  {
+  "title": "美国就业报告发布前，黄金涨势延续",
+  "url": "",
+  "summary": "（RTTNews）-周四，金价上涨，延续了上一交易日的涨势，原因是油价在连续两天上涨后回落，债券收益率从近期高点回落。",
+  "pub_time": "2026-12-03T10:18:17Z",
+  "source": "Nasdaq商品",
+  "_cat": "贵金属",
+  "dedup_key": "7714020e48973f0e5e529e96cf108b0a",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "走强"
+  ],
+  "en_title": "Gold Extends Gains Ahead Of US Jobs Report"
+ },
+ {
+  "title": "每日钢市：螺纹钢亏76元/吨，供需双弱，钢价或低位震荡",
+  "url": "https://news.mysteel.com/a/26120318/4D8930FD527DB661.html",
+  "summary": "",
+  "pub_time": "2026-12-03T10:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "a09b87dd712e7471378d4722f25ea2db",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "油价在连续两天上涨后回落",
+  "url": "",
+  "summary": "（RTTNews）——周四，在华盛顿与德黑兰之间围绕霍尔木兹海峡的冲突加剧之际，油价在连续两日上涨后出现回落。",
+  "pub_time": "2026-12-03T09:46:05Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "c31e5b898808a19802c7e64fa9057242",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "走强",
+   "回落"
+  ],
+  "en_title": "Oil Slips After Two-day Gain"
+ },
+ {
   "title": "沙特阿拉伯的非石油经济显现出疲软迹象",
   "url": "",
   "summary": "11月份，沙特阿拉伯非石油私营部门的商业状况持续改善，但增长速度创下今年4月以来的新低。今年4月，霍尔木兹海峡危机开始真正冲击海湾石油生产国的经济。沙特阿拉伯非石油私营经济的扩张步伐",
@@ -26,6 +100,25 @@
   "en_title": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain"
  },
  {
+  "title": "Mysteel晚餐：钢材库存下降",
+  "url": "https://news.mysteel.com/a/26120317/D0B9D2014A271569.html",
+  "summary": "",
+  "pub_time": "2026-12-03T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "b60971658f9d331cc905028a877682cb",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "关键矿产日报：阿根廷87亿美元铜矿获批",
   "url": "https://news.mysteel.com/a/26120317/2F74AD2CBF9B1322.html",
   "summary": "",
@@ -38,6 +131,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel晚餐：钢材库存下降，炼焦煤矿山产量增加",
+  "url": "https://news.mysteel.com/a/26120317/7595AB2E55588561.html",
+  "summary": "",
+  "pub_time": "2026-12-03T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "04614402b42979b3e234746733627ddb",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -154,6 +266,25 @@
   "is_elite": false
  },
  {
+  "title": "Mysteel日报：黑色金属期货震荡盘整运行",
+  "url": "https://news.mysteel.com/a/26120316/7D2322CE37815B21.html",
+  "summary": "",
+  "pub_time": "2026-12-03T08:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "77d16c1caa1686f3c3763bf7102f71ac",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "黑色持仓日报：期螺飘绿，中信期货增持超1.1万手多单",
   "url": "https://news.mysteel.com/a/26120315/BE99BE9AC4B8028A.html",
   "summary": "",
@@ -185,44 +316,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "必和必拓、伦丁矿业批准阿根廷87亿美元铜矿项目",
-  "url": "https://news.mysteel.com/a/26120315/0F1E682B58D95C90.html",
-  "summary": "",
-  "pub_time": "2026-12-03T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c0ce1f11c5bdf6444baf2ed595146882",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：12月江苏废钢底部确认 上旬偏强、中下旬或有回落风险",
-  "url": "https://news.mysteel.com/a/26120315/FCA234353CDEC000.html",
-  "summary": "",
-  "pub_time": "2026-12-03T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "bb1e6965975445da23ca0e89c88a3034",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -2334,7 +2427,7 @@
  },
  {
   "title": "Mysteel晚餐：唐山钢坯亏损大减，中国钢材出口发运创近5周新高",
-  "url": "https://news.mysteel.com/a/26120217/AF5AD40C358C63B9.html",
+  "url": "https://news.mysteel.com/a/26120217/5940CDB7267DAB9F.html",
   "summary": "",
   "pub_time": "2026-12-02T09:00:00Z",
   "source": "上海钢联Mysteel",
@@ -2383,25 +2476,6 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：2026年11月国内锂电相关项目进展汇总",
-  "url": "https://news.mysteel.com/a/26120216/B83F2BFF4D41B9A3.html",
-  "summary": "",
-  "pub_time": "2026-12-02T08:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "e9f32f589741b4929f66987b3f23c789",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -3602,85 +3676,5 @@
    "基本金属"
   ],
   "en_title": "NexGen reports standout uranium assays"
- },
- {
-  "title": "印度小麦面积将大幅下降",
-  "url": "",
-  "summary": "由于农民重新考虑狂犬病作物的播种意图，干旱天气导致印度小麦面积出现 25 年来最大幅度下降。",
-  "pub_time": "2026-12-01T10:56:42Z",
-  "source": "GrainCentral",
-  "_cat": "农产品",
-  "dedup_key": "884aed07e9c3a1f5f1aaea422f5d4ed7",
-  "score": 84,
-  "priority": "P1",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "小麦",
-   "下跌"
-  ],
-  "en_title": "India’s wheat area set for sizeable fall"
- },
- {
-  "title": "随着美元从近期高点下跌，黄金大放异彩",
-  "url": "",
-  "summary": "(RTTNews) - 周二金价小幅走高，美元在创下 2025 年 7 月以来最强劲的月度涨幅后，在 20 个月高点附近盘整。",
-  "pub_time": "2026-12-01T10:35:04Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "90657df02119025eee4f4f6488af97e1",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Gold Shines As Dollar Dips From Recent Highs"
- },
- {
-  "title": "油轮遇袭事件增多，油价反弹",
-  "url": "",
-  "summary": "(RTTNews) - 油价自 6 月以来首次月度下跌后，周二反弹。",
-  "pub_time": "2026-12-01T10:14:49Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "862290ed96fa5710a89bd29508273575",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价"
-  ],
-  "en_title": "Oil Prices Rebound Amid Rising Attacks On Tankers"
  }
 ]
