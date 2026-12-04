@@ -1,5 +1,50 @@
 [
  {
+  "title": "欧洲正在以十年来最快的速度燃烧其天然气储备",
+  "url": "",
+  "summary": "欧洲天然气缓冲正在以十年来最快的速度耗尽，这给冬季供应带来进一步压力，并且明年当存储进一步耗尽时，价格可能会上涨。根据欧洲天然气基础设施公司的数据，截至 12 月 3 日，欧盟各地的天然气储存设施仅满了 63%",
+  "pub_time": "2026-12-04T10:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "8f1659ef9a1904d39088f9a46fac9b5f",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气"
+  ],
+  "en_title": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade"
+ },
+ {
+  "title": "每日钢市：期钢尾盘下跌，淡季需求走弱，钢价难涨",
+  "url": "https://news.mysteel.com/a/26120418/689159CE86043FBE.html",
+  "summary": "",
+  "pub_time": "2026-12-04T10:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "782ac8582336cc1c025f68d707721974",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "美元在美就业报告公布前走强，黄金价格大跌",
   "url": "",
   "summary": "（RTTNews）——周五，由于美联储加息预期升温，美元徘徊在近21个月高点附近，并有望创下近两年来最长的周连涨纪录，金价应声大跌近3%。",
@@ -1520,34 +1565,6 @@
    "白银"
   ],
   "en_title": "Aya hits high-grade silver at Zgounder in Morocco"
- },
- {
-  "title": "为什么美国汽油价格每加仑暴​​跌近 1 美元",
-  "url": "",
-  "summary": "美国人终于在汽油泵上得到了一些缓解。继 9 月底达到每加仑约 4.48 美元后，截至 11 月 28 日，全国普通汽油平均价格已降至约 3.53 美元。在短短两个多月内，每加仑下跌约 95 美分，其中",
-  "pub_time": "2026-12-03T17:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "231313364f49a90327f42d559267d1a3",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "汽油",
-   "天然气",
-   "价"
-  ],
-  "en_title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon"
  },
  {
   "title": "2026年12月4日大连豆粕期货低开收跌",
@@ -3741,82 +3758,5 @@
    "玉米"
   ],
   "en_title": "Capricorn lifts Mt Gibson underground gold resource"
- },
- {
-  "title": "必和必拓的迈克·亨利（Mike Henry）即将离任，或将获得4000万美元的意外收入",
-  "url": "",
-  "summary": "必和必拓的前首席执行官帮助该公司围绕关键矿产重塑了业务组合，提升了股东价值。",
-  "pub_time": "2026-12-02T11:06:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "ec5d238dbceb8aa1ca743aa6cb169d34",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "下跌"
-  ],
-  "en_title": "BHP’s Mike Henry bows out with potential $40M windfall"
- },
- {
-  "title": "印度股市扩大跌幅，因印度央行决定前通胀担忧再度浮现",
-  "url": "",
-  "summary": "(RTTNews) - 印度股市周三大幅下跌，延续了前一交易日的跌幅，原因是原油价格上涨和美国国债收益率上升引发了印度储备银行本周货币政策决定之前的不确定性。",
-  "pub_time": "2026-12-02T10:35:08Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "4f9445d821b3a4a7ae1f5313facbcc42",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源"
-  ],
-  "en_title": "Indian Shares Extend Losses As Inflation Concerns Resurface Before RBI Decision"
- },
- {
-  "title": "美国 ADP 就业数据公布前黄金小幅走高",
-  "url": "",
-  "summary": "(RTTNews) - 周三欧洲交易中金价走高，此前盘中早些时候下跌了 1%。",
-  "pub_time": "2026-12-02T10:05:51Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "df79ff1fcd4e7097e24163a0df97e6b7",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Gold Edges Higher Ahead Of US ADP Employment Data"
  }
 ]
