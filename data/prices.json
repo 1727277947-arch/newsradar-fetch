@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T21:43:11",
+ "updated_at": "2026-12-06T01:48:54",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-04",
@@ -6790,7 +6790,10 @@
    "fallback_tier": "conflict",
    "note_extra": "全部候选与日线方向相反，已降级为观察级：日线多头排列·逆势做空。按李永强口径应当观望，此条仅作盯盘提示，不建议直接进场。",
    "rank": 1,
-   "is_today": true
+   "is_today": true,
+   "contract_value": 33660.0,
+   "last_settle": 3387.0,
+   "change_pct": -0.62
   }
  ],
  "hf_pool": [
@@ -6802,7 +6805,7 @@
   }
  ],
  "daily_pick": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "session": "morning",
   "ruleset": 3,
   "symbol": "MA0",
@@ -6862,73 +6865,11 @@
   "change_pct": -0.62
  },
  "afternoon_pick": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "session": "afternoon",
   "ruleset": 3,
-  "symbol": "MA0",
-  "name": "甲醇",
-  "category": "化工",
-  "unit": "元/吨",
-  "price": 3366.0,
-  "direct": -1,
-  "dir_label": "做空",
-  "day_range_pct": 2.16,
-  "limit_score": 6,
-  "board": "一般/观望",
-  "dual": {
-   "st": "drop",
-   "ref": null
-  },
-  "plan": {
-   "dir": "short",
-   "dir_label": "做空",
-   "entry": 3345.242,
-   "entry_alt": null,
-   "entry_alt_kind": null,
-   "sl": 3469.786,
-   "tp": 3131.58,
-   "sl_pct": 3.08,
-   "rr": 2.0,
-   "basis": "afternoon_break",
-   "k": 1.0,
-   "hit_rate": 0.2,
-   "note": "午后重算·破位确认才空(条件式); 止损ATR自适应, 2R落袋; 进场后立刻反向即离场"
-  },
-  "real_open": 3322.0,
-  "day_bias": "bull",
-  "day_ma": [
-   3289.0,
-   3171.05,
-   3149.78
-  ],
-  "est_margin": 3366.0,
-  "hands_in_100k": 29,
-  "volume": 773958,
-  "open_interest": 883865,
-  "mode": "追跌做空",
-  "anchor": 3366.0,
-  "tp": 3131.58,
-  "sl": 3469.786,
-  "pullback": null,
-  "src_conflict": false,
-  "board_score": 0.709,
-  "day_conflict": "日线多头排列·逆势做空",
-  "reason": "午后重算 · 方向做空 · 现价3366: 进场≈3345.24, 止损3469.79, 止盈3131.58",
-  "tier": 2,
-  "fallback_tier": "conflict",
-  "note_extra": "全部候选与日线方向相反，已降级为观察级：日线多头排列·逆势做空。按李永强口径应当观望，此条仅作盯盘提示，不建议直接进场。",
-  "rank": 1,
-  "is_today": true,
-  "plan_basis": "afternoon_last",
-  "afternoon_meta": {
-   "basis_price": 3366.0,
-   "atr": 103.79,
-   "k": 1.0,
-   "hit_rate": 0.2
-  },
-  "contract_value": 33660.0,
-  "last_settle": 3387.0,
-  "change_pct": -0.62
+  "name": "",
+  "symbol": ""
  },
  "trading_rules": [
   {
