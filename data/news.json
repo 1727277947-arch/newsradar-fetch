@@ -1,5 +1,31 @@
 [
  {
+  "title": "随着欧洲关闭其市场，俄罗斯接近通往中国的第二条天然气路线",
+  "url": "",
+  "summary": "俄罗斯天然气工业股份公司预计将于 2027 年 1 月开通第二条通往中国的管道路线，同月欧盟对俄罗斯液化天然气的禁令全面生效。 12月1日，俄罗斯天然气工业股份公司官员宣布，全长828公里的别洛戈尔斯克-哈巴罗夫斯克管道已完成98.5%，并已两端连接。一旦投入使用，它",
+  "pub_time": "2026-12-06T00:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "0035388e57c33f6a1482398bafde4bc8",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气"
+  ],
+  "en_title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market"
+ },
+ {
   "title": "特朗普官员声称美国可以从离奇的卢克石油公司交易中获得 3.5B 美元",
   "url": "",
   "summary": "美联社本周援引两名高级政府官员的话说，最近宣布的一项以美国为首的财团拟收购俄罗斯受制裁石油巨头卢克石油公司国际资产的交易，如果该交易成功，可能会给美国带来超过 35 亿美元的收益。海峡",
@@ -78,6 +104,25 @@
   "en_title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?"
  },
  {
+  "title": "Mysteel宏观周报：中国制造业景气水平略有回升，美国非农意外转负",
+  "url": "https://news.mysteel.com/a/26120523/AF42A8A27F9B1DF5.html",
+  "summary": "",
+  "pub_time": "2026-12-05T15:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "c9675c3ee5b97dca4f7612f126ec5e5d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "巴里克巴基斯坦工厂遭到袭击，造成至少 8 人死亡",
   "url": "",
   "summary": "枪手袭击巴里克矿业公司 (Barrick Mining)（多伦多证交所代码：ABX，纽约证券交易所代码：B）位于巴基斯坦西南部的 Reko Diq 铜金矿项目营地，造成至少 8 人死亡……The Northern Miner 率先报道了巴里克巴基斯坦工地袭击造成至少 8 人死亡的帖子。",
@@ -142,7 +187,7 @@
  },
  {
   "title": "Mysteel：11月大宗商品价格指数下跌，后期或低位震荡",
-  "url": "https://news.mysteel.com/a/26120510/39124DD19C3749C6.html",
+  "url": "https://news.mysteel.com/a/26120510/C16B4026AE8B95A8.html",
   "summary": "",
   "pub_time": "2026-12-05T02:00:00Z",
   "source": "上海钢联Mysteel",
@@ -1230,31 +1275,6 @@
   "en_title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence"
  },
  {
-  "title": "英国批准16个电池和抽水蓄能项目",
-  "url": "",
-  "summary": "英国能源监管机构Ofgem和英国政府周五批准了16个电池和抽水蓄能项目，这些项目属于长时电力储存计划，旨在在最需要的时候增加可再生能源供应。该计划将增加7.6吉瓦的发电能力，从而提高能源安全。",
-  "pub_time": "2026-12-04T13:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "95f96d64ffb552c0d8e8390dd5162ece",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "UK Approves 16 Battery and Pumped Hydro Storage Projects"
- },
- {
   "title": "智利恢复35亿美元的Collahuasi扩建项目许可",
   "url": "",
   "summary": "智利已恢复对Collahuasi铜矿35亿美元（50亿加元）扩建项目海水淡化厂的环境审批，消除了恢复该矿场生产的一个主要障碍……这篇文章《智利恢复对35亿美元Collahuasi扩建项目的审批》最初发表在《北方矿工报》上。",
@@ -1787,13 +1807,13 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel午报：钢价涨跌互现，焦炭期货涨超1%",
-  "url": "https://news.mysteel.com/a/26120411/C102D47DBBBFADD0.html",
+  "title": "Mysteel调研：11月钢铁流通商务景气指数降至35.1，降幅收窄但需求仍在走弱",
+  "url": "https://news.mysteel.com/a/26120411/FFB84A8D3343D5FE.html",
   "summary": "",
   "pub_time": "2026-12-04T03:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "a68fc8aaac8fa7c35314d39c06b8ea7d",
+  "dedup_key": "62a06818271a9b89689f41b50449e13f",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1806,13 +1826,13 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel调研：11月钢铁流通商务景气指数降至35.1，降幅收窄但需求仍在走弱",
-  "url": "https://news.mysteel.com/a/26120411/FFB84A8D3343D5FE.html",
+  "title": "Mysteel午报：钢价涨跌互现，焦炭期货涨超1%",
+  "url": "https://news.mysteel.com/a/26120411/6A487A6640C9996F.html",
   "summary": "",
   "pub_time": "2026-12-04T03:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "62a06818271a9b89689f41b50449e13f",
+  "dedup_key": "a68fc8aaac8fa7c35314d39c06b8ea7d",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1900,309 +1920,5 @@
    "棉花"
   ],
   "en_title": "Cotton body, VFF raise concerns about further water buyback"
- },
- {
-  "title": "广发期货：焦炭震荡偏弱运行",
-  "url": "https://news.mysteel.com/a/26120409/595DCD916CBE9893.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "bf46a73288d37bc4660d9523fe014db1",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "广发期货：预计焦煤反弹空间有限",
-  "url": "https://news.mysteel.com/a/26120409/AC63EBAED103E68E.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "913f8a2523cd51453c055ae326fb5f44",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：热卷需求回升提振市场信心",
-  "url": "https://news.mysteel.com/a/26120409/795CFADE44E1A8D8.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "4f42cd80e5295927823e8cfcbbb10b0c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：焦炭主力2701合约震荡上行",
-  "url": "https://news.mysteel.com/a/26120409/F03E1DCE14D518D1.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "f2c3a6f32212427e4a23c2f07ef1534a",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：去库节奏偏慢，对锰硅盘面形成压制",
-  "url": "https://news.mysteel.com/a/26120409/202F14093BFE72F1.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "b5d0b897700df3278efc07b27ab6edac",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "广州期货：不锈钢需求疲软带来上方阻力",
-  "url": "https://news.mysteel.com/a/26120409/9DE88C28117F90DE.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "9884b6c12b2d11e1929199455abc7a16",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：铂钯缺乏持续上行的宏观驱动",
-  "url": "https://news.mysteel.com/a/26120409/C3778234E672B16B.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "23356fe0d3d567e1313e530ce1e3e9dc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：隔夜，沪金主力合约涨2.51%",
-  "url": "https://news.mysteel.com/a/26120409/8A9BB1BC8F82F59A.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "be2b25f5dd278c712acd607590561c84",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "黑色期货早报：各品种多数上涨，多机构料铁矿石震荡运行",
-  "url": "https://news.mysteel.com/a/26120409/5B15B4D1514FAA46.html",
-  "summary": "",
-  "pub_time": "2026-12-04T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "101a24dae64b9a202098cdbd498f6459",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "期货日报：超跌修复后，贵金属和铂族金属反弹的持续性待验证",
-  "url": "https://news.mysteel.com/a/26120408/39E8A7BFF4740453.html",
-  "summary": "",
-  "pub_time": "2026-12-04T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5c6d7aa60498cbbeba722b784502cba2",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "12月3日iShares白银持仓量较前一日减少42.09吨",
-  "url": "https://news.mysteel.com/a/26120408/CCBE055C275450AB.html",
-  "summary": "",
-  "pub_time": "2026-12-04T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "b7e4c17cd1855c807b63365dcba8b958",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "12月3日SPDR黄金持仓量较前一日增加2.850吨",
-  "url": "https://news.mysteel.com/a/26120408/F5AA33FA1324A163.html",
-  "summary": "",
-  "pub_time": "2026-12-04T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "f107f031c1341c2b31d7511c22fef678",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "纽约黄金期价突破每盎司3750美元",
-  "url": "https://news.mysteel.com/a/26120408/744AEB18E1EEB62C.html",
-  "summary": "",
-  "pub_time": "2026-12-04T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a2d0cb1e599ab5005a91ba701f6eb6eb",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "花旗将0-3个月黄金目标价下调",
-  "url": "https://news.mysteel.com/a/26120408/A94AB427FE0C2620.html",
-  "summary": "",
-  "pub_time": "2026-12-04T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "8277ede23396fda8f4eacf73b58d2a3f",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "宝钢股份湛江钢铁迈向“近零碳”的探索",
-  "url": "https://news.mysteel.com/a/26120408/3C84472898A5A568.html",
-  "summary": "",
-  "pub_time": "2026-12-04T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "fe8c8fbdcf47dd7dbaa49022e3ca6dbf",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel早读：黑色期货夜盘飘红，五大钢材品种供降需增",
-  "url": "https://news.mysteel.com/a/26120407/A7EFB14932A158B5.html",
-  "summary": "",
-  "pub_time": "2026-12-03T23:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "7bc5b97e13c4261d3125ae0e75fd141f",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  }
 ]
