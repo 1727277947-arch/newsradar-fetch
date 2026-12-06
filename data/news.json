@@ -1,5 +1,31 @@
 [
  {
+  "title": "由于欧洲被迫购买昂贵的液化天然气，亚洲转向煤炭",
+  "url": "",
+  "summary": "由于中东战争导致价格往往过高，今年两个最大进口地区的液化天然气进口量预计将下降。对于欧洲来说，坏消息是：它将不得不继续购买液化天然气，即使价格更高，因为与亚洲不同，它无法转换",
+  "pub_time": "2026-12-06T22:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "9c478fe04488436a34724f8673aae6eb",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "煤炭"
+  ],
+  "en_title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG"
+ },
+ {
   "title": "欧洲面临 2022 年以来最严峻的冬季能源考验",
   "url": "",
   "summary": "随着天然气价格持续上涨，比正常情况更冷的冬季和存储计划不足可能会导致欧洲今年冬季的能源费用上涨。虽然该地区预计将避免短缺，但许多国家可能会支付更高的天然气价格。欧洲11月进入冬季供暖季",
@@ -23,25 +49,6 @@
    "能源"
   ],
   "en_title": "Europe Faces Its Toughest Winter Energy Test Since 2022"
- },
- {
-  "title": "浙江余姚：工业百强县的“新”气象",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743840.shtml",
-  "summary": "项菁)一件无拉绳窗帘配件，正从智能生产线下线；一截不含铅的铜合金棒材，将走进千家万户的浴室；一根能为算力服务器降温的橡胶管，将从这里走向世界……",
-  "pub_time": "2026-12-06T11:55:50Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "3a4aecbb6c3c50a930e6bb1d77dfc64c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
  },
  {
   "title": "随着欧洲关闭其市场，俄罗斯接近通往中国的第二条天然气路线",
@@ -723,110 +730,5 @@
    "锡"
   ],
   "en_title": "Coaching Continuous Improvemet"
- },
- {
-  "title": "欧柏林电梯，从木材到钢铁",
-  "url": "",
-  "summary": "自 1888 年以来，堪萨斯州的一处粮场已从家族手中移交给迪凯特合作社协会。",
-  "pub_time": "2026-12-04T22:39:00Z",
-  "source": "Grainnet",
-  "_cat": "黑色系",
-  "dedup_key": "fb2de9248cbaea1139c20e46ee606211",
-  "score": 84,
-  "priority": "P2",
-  "topic": "黑色系",
-  "tags": [
-   "黑色系",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "黑色系",
-   "钢材"
-  ],
-  "en_title": "Oberlin’s Elevator, From Wood to Steel"
- },
- {
-  "title": "船舶抵达前：粮食出口商必须确认的事项",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-04T22:30:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "c21ad99b5d1a5698c3a44808e3f8bec8",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "谷物"
-  ],
-  "en_title": "Before the Vessel Arrives: What Grain Exporters Must Confirm"
- },
- {
-  "title": "SDSU 研究人员利用人工智能改进小麦育种",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-04T22:02:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "052a126f20814e6f67e031ce098b6e5d",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "小麦"
-  ],
-  "en_title": "SDSU Researchers Harness AI to Improve Wheat Breeding"
- },
- {
-  "title": "小麦作物在对抗黑森蝇的战斗中得到增援",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-04T21:46:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "f47d1f2f9a3ad6af952b8471b5a44344",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "小麦",
-   "走强"
-  ],
-  "en_title": "Wheat Crops Receive Reinforcements in Battle Against Hessian Fly"
  }
 ]
