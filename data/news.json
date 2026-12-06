@@ -1189,101 +1189,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月5日河南安阳新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0808173426.shtml",
-  "summary": "",
-  "pub_time": "2026-12-04T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "49b80ea2545d6f0ae8e30514ae79829a",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月5日河北保定新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0751938815.shtml",
-  "summary": "",
-  "pub_time": "2026-12-04T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "dbb2610f5c8332f47f4b66324a833573",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月5日山东济宁新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0735701717.shtml",
-  "summary": "",
-  "pub_time": "2026-12-04T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "45eda976d0a3389c7783bf51226651ce",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月5日内蒙古通辽新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0730476197.shtml",
-  "summary": "",
-  "pub_time": "2026-12-04T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "c8f41acb29f3b77897788fc7347b0e60",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月5日吉林长春新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0725541609.shtml",
-  "summary": "",
-  "pub_time": "2026-12-04T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "ec93f46515fb22fba340e5ec2f9a30c7",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月5日江苏省徐州沛县新季杂花大豆价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0024577643.shtml",
   "summary": "",
@@ -1448,6 +1353,101 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月5日河南安阳新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0808173426.shtml",
+  "summary": "",
+  "pub_time": "2026-12-04T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "a06f40a54567bfa2a0cb175c7d0ffcee",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月5日河北保定新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0751938815.shtml",
+  "summary": "",
+  "pub_time": "2026-12-04T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "ec6d9757c4d92bcda759bc5ebb0501d0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月5日山东济宁新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0735701717.shtml",
+  "summary": "",
+  "pub_time": "2026-12-04T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "798d70bcb053f915a0a531f8a75f23eb",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月5日内蒙古通辽新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0730476197.shtml",
+  "summary": "",
+  "pub_time": "2026-12-04T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "00a4bfaf7383ac4969dcf21aa9c8569c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月5日吉林长春新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/05/0725541609.shtml",
+  "summary": "",
+  "pub_time": "2026-12-04T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "37de530468c1d9af88259a2160faebf5",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "粮油首页"
@@ -1691,56 +1691,5 @@
    "供应"
   ],
   "en_title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence"
- },
- {
-  "title": "智利恢复35亿美元的Collahuasi扩建项目许可",
-  "url": "",
-  "summary": "智利已恢复对Collahuasi铜矿35亿美元（50亿加元）扩建项目海水淡化厂的环境审批，消除了恢复该矿场生产的一个主要障碍……这篇文章《智利恢复对35亿美元Collahuasi扩建项目的审批》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-04T13:15:02Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "c7dbf0248c4d9da6d759dc669d40b7ea",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Chile restores permit for $3.5B Collahuasi expansion"
- },
- {
-  "title": "随着加密货币暴跌考验比特币的安全避风港吸引力，黄金价格上涨",
-  "url": "",
-  "summary": "周四，黄金和白银价格上涨，原因是有关新兴网络安全威胁的警告令加密货币市场动荡不安，而疲软的美国就业数据则缓解了对激进货币紧缩的担忧……这篇文章《黄金价格上涨，加密货币暴跌考验比特币的避险吸引力》最初发表在《北方矿业报》上。",
-  "pub_time": "2026-12-04T13:00:03Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "f335d60608482cc6088c9f61ef152f80",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Gold rallies as crypto rout tests Bitcoin’s haven appeal"
  }
 ]
