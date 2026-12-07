@@ -1,8 +1,58 @@
 [
  {
-  "title": "U.S. Diesel Prices Dip Below $5.50 for First Time Since August",
+  "title": "伦敦研讨会：安大略省把握采矿技术蓬勃发展机遇",
   "url": "",
-  "summary": "The average retail diesel price in the United States this weekend fell below the $5.50 per gallon threshold for the first time since August, amid lower international oil prices and record U.S. refinery output. The retail diesel price slipped to $5.4609 a gallon as of Monday, December 7, which is mor",
+  "summary": "伦敦——随着加拿大风险投资公司Evok Innovations即将完成一笔计划中的5亿加元（4亿美元）基金的首轮募资，安大略省正在积极吸引采矿技术投资……这篇文章《伦敦研讨会：安大略省瞄准采矿技术热潮》最初发表在《北方矿工报》上。",
+  "pub_time": "2026-12-07T15:00:04Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "5e0f8a6bbbba96dbccd533995b36c0e1",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "London Symposium: Ontario taps mining tech boom"
+ },
+ {
+  "title": "中央情报局警告称，乌克兰战争将持续到冬季",
+  "url": "",
+  "summary": "美国中央情报局局长约翰·拉特克利夫表示，俄罗斯总统弗拉基米尔·普京不太可能在今年冬天结束对乌克兰的战争，并预测如果莫斯科未能取得预期的战场胜利，那么它可能会在明年春天面临越来越大的压力，不得不考虑谈判。在一次罕见的、内容广泛的采访中",
+  "pub_time": "2026-12-07T15:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "75b15cd4a793a3b9b320a624827679f4",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "CIA Warns Ukraine War Will Drag On Through Winter"
+ },
+ {
+  "title": "美国柴油价格自8月以来首次跌破5.50美元",
+  "url": "",
+  "summary": "受国际油价走低和美国炼油厂产量创纪录的影响，本周末美国柴油平均零售价自8月以来首次跌破每加仑5.50美元的门槛。截至12月7日星期一，柴油零售价格已降至每加仑5.4609美元，这比……",
   "pub_time": "2026-12-07T14:30:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -127,9 +177,9 @@
   "en_title": "Gold Dips From Two-week Highs Ahead Of Fed Meeting"
  },
  {
-  "title": "Latin Metals lands $42.6 million Peru copper deal with Minsur",
+  "title": "Latin Metals与Minsur达成4260万美元的秘鲁铜矿交易",
   "url": "",
-  "summary": "Misur could take full ownership of Lacsha, leaving the Canadian explorer with a permanent production royalty.",
+  "summary": "Misur可以全资控股Lacsha，而加拿大勘探公司则享有永久的生产权益金。",
   "pub_time": "2026-12-07T10:04:00Z",
   "source": "Mining.com",
   "_cat": "基本金属",
@@ -1830,33 +1880,6 @@
   "en_title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal"
  },
  {
-  "title": "伊朗准备迎接停电和天然气短缺的冬天",
-  "url": "",
-  "summary": "在美国对伊朗港口实施半年多的海上封锁并对伊朗能源实施严格制裁之后，伊朗在冬季来临前面临着能源危机。美国的举措严重打击了伊朗经济，使该国面临严重的能源短缺。在美国以色列国防军之前",
-  "pub_time": "2026-12-05T20:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "0d3d45017a0fd4259e15a186e9f72b03",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气",
-   "短缺"
-  ],
-  "en_title": "Iran Braces for a Winter of Blackouts and Gas Shortages"
- },
- {
   "title": "2026年12月6日河南省濮阳西田镇新季大豆价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/06/2342254491.shtml",
   "summary": "",
@@ -2260,24 +2283,5 @@
    "贵金属"
   ],
   "en_title": "Barrick halts Reko Diq after eight workers killed"
- },
- {
-  "title": "Mysteel宏观周报：中国制造业景气水平略有回升，美国非农意外转负",
-  "url": "https://news.mysteel.com/a/26120523/DA51AF7810CB8A82.html",
-  "summary": "",
-  "pub_time": "2026-12-05T15:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c9675c3ee5b97dca4f7612f126ec5e5d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  }
 ]
