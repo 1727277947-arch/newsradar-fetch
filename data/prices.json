@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:18:59",
+ "updated_at": "2026-12-08T20:48:59",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-08",
@@ -14,7 +14,7 @@
    "category": "贵金属",
    "market": "国际",
    "kind": "spot",
-   "spot": 3780.48,
+   "spot": 3769.78,
    "future": null,
    "basis": null,
    "basis_pct": null,
@@ -32,7 +32,7 @@
    "category": "贵金属",
    "market": "国际",
    "kind": "spot",
-   "spot": 45.654,
+   "spot": 45.428,
    "future": null,
    "basis": null,
    "basis_pct": null,
@@ -50,7 +50,7 @@
    "category": "贵金属",
    "market": "国际",
    "kind": "spot",
-   "spot": 1360.23,
+   "spot": 1352.4399,
    "future": null,
    "basis": null,
    "basis_pct": null,
@@ -68,7 +68,7 @@
    "category": "贵金属",
    "market": "国际",
    "kind": "spot",
-   "spot": 938.25,
+   "spot": 934.75,
    "future": null,
    "basis": null,
    "basis_pct": null,
@@ -1328,11 +1328,11 @@
    "market": "国际",
    "kind": "future",
    "spot": null,
-   "future": 82.52,
+   "future": 82.08,
    "basis": null,
    "basis_pct": null,
-   "change": 0.93,
-   "change_pct": 1.14,
+   "change": 0.49,
+   "change_pct": 0.6,
    "trend": "up",
    "source": "oilprice.com(期货)",
    "note": "期货价格(延迟)"
@@ -1346,11 +1346,11 @@
    "market": "国际",
    "kind": "future",
    "spot": null,
-   "future": 90.76,
+   "future": 90.35,
    "basis": null,
    "basis_pct": null,
-   "change": 0.87,
-   "change_pct": 0.97,
+   "change": 0.46,
+   "change_pct": 0.51,
    "trend": "up",
    "source": "oilprice.com(期货)",
    "note": "期货价格(延迟)"
@@ -1364,11 +1364,11 @@
    "market": "国际",
    "kind": "future",
    "spot": null,
-   "future": 3.631,
+   "future": 3.571,
    "basis": null,
    "basis_pct": null,
-   "change": 0.154,
-   "change_pct": 4.43,
+   "change": 0.094,
+   "change_pct": 2.7,
    "trend": "up",
    "source": "oilprice.com(期货)",
    "note": "期货价格(延迟)"
@@ -1382,11 +1382,11 @@
    "market": "国际",
    "kind": "future",
    "spot": null,
-   "future": 2.4614,
+   "future": 2.4533,
    "basis": null,
    "basis_pct": null,
-   "change": 0.023,
-   "change_pct": 0.94,
+   "change": 0.015,
+   "change_pct": 0.61,
    "trend": "up",
    "source": "oilprice.com(期货)",
    "note": "期货价格(延迟)"
@@ -1400,11 +1400,11 @@
    "market": "国际",
    "kind": "future",
    "spot": null,
-   "future": 3.3891,
+   "future": 3.3681,
    "basis": null,
    "basis_pct": null,
-   "change": 0.023,
-   "change_pct": 0.69,
+   "change": 0.002,
+   "change_pct": 0.07,
    "trend": "up",
    "source": "oilprice.com(期货)",
    "note": "期货价格(延迟)"
@@ -2872,13 +2872,7 @@
     "sl": 3339.657,
     "exit_price": 3337.986,
     "rr": 20.0
-   },
-   "cross_source_dev_pct": 0.0,
-   "board_up": 3623.0,
-   "board_down": 3085.0,
-   "real_open": 3361.0,
-   "quote_source": "eastmoney",
-   "quote_contract": "MA2701"
+   }
   },
   {
    "symbol": "EG0",
@@ -6420,14 +6414,14 @@
    "day_ma": [
     3358.8,
     3184.35,
-    3166.17
+    3190.43
    ],
-   "day_bias": "bull",
+   "day_bias": "mix",
    "atr": 102.93,
    "sl_long_pct": 2.45,
    "sl_short_pct": 3.06,
    "hit_long": 0.217,
-   "hit_short": 0.2,
+   "hit_short": 0.233,
    "stop_detail_long": {
     "atr": 102.93,
     "k": 0.8,
@@ -6441,7 +6435,7 @@
     "k": 1.0,
     "stop": 3463.929,
     "stop_pct": 3.06,
-    "hit_rate": 0.2,
+    "hit_rate": 0.233,
     "tested": 60
    },
    "reason": "甲醇今开3361 vs 昨结3354，+0.21%偏弱看空；打板分5(一般/观望)：涨-0.33%/收高16%/放量0.84x/连涨0日；预测次日开盘≈3347.82，区间[3337.16, 3358.49]"
@@ -6717,71 +6711,8 @@
    "reason": "纸浆今开4602 vs 昨结4632，-0.65%偏弱看空；打板分0(一般/观望)：涨-2.81%/收高2%/放量0.79x/连涨0日；预测次日开盘≈4484.77，区间[4481.26, 4488.28]"
   }
  ],
- "hf_picks": [
-  {
-   "symbol": "MA0",
-   "name": "甲醇",
-   "category": "化工",
-   "unit": "元/吨",
-   "price": 3343.0,
-   "direct": -1,
-   "dir_label": "做空",
-   "day_range_pct": 3.01,
-   "limit_score": 5,
-   "board": "一般/观望",
-   "dual": {
-    "st": "break_a",
-    "ref": 3361.0
-   },
-   "plan": {
-    "dir": "short",
-    "dir_label": "做空",
-    "entry": 3322.414,
-    "entry_alt": 3361.0,
-    "entry_alt_kind": "反抽做空",
-    "sl": 3424.08,
-    "tp": 3119.082,
-    "sl_pct": 3.06,
-    "rr": 2.0,
-    "basis": "live_break",
-    "note": "跌破现价确认位才空(条件式); 止损ATR自适应, 2R落袋; 进场后立刻反向即离场"
-   },
-   "real_open": 3361.0,
-   "day_bias": "bull",
-   "day_ma": [
-    3358.8,
-    3184.35,
-    3166.17
-   ],
-   "est_margin": 3343.0,
-   "hands_in_100k": 29,
-   "volume": 713216,
-   "open_interest": 2042355,
-   "mode": "追跌做空",
-   "anchor": 3343.0,
-   "tp": 3119.082,
-   "sl": 3424.08,
-   "pullback": 3361.0,
-   "src_conflict": false,
-   "ruleset": 3,
-   "board_score": 0.703,
-   "day_conflict": "日线多头排列·逆势做空",
-   "reason": "今日打板 · 方向做空 · 实时-0.33% / 波幅3.01% / 打板分5: 二档反抽做空≈3361、进场≈3322.41, 止损3424.08, 止盈3119.08",
-   "tier": 2,
-   "fallback_tier": "conflict",
-   "note_extra": "全部候选与日线方向相反，已降级为观察级：日线多头排列·逆势做空。按李永强口径应当观望，此条仅作盯盘提示，不建议直接进场。",
-   "rank": 1,
-   "is_today": true
-  }
- ],
- "hf_pool": [
-  {
-   "symbol": "MA0",
-   "name": "甲醇",
-   "tier": 2,
-   "conflict": "日线多头排列·逆势做空"
-  }
- ],
+ "hf_picks": [],
+ "hf_pool": [],
  "daily_pick": {
   "date": "2026-12-08",
   "session": "morning",
@@ -6844,70 +6775,8 @@
   "date": "2026-12-08",
   "session": "afternoon",
   "ruleset": 3,
-  "symbol": "MA0",
-  "name": "甲醇",
-  "category": "化工",
-  "unit": "元/吨",
-  "price": 3343.0,
-  "direct": -1,
-  "dir_label": "做空",
-  "day_range_pct": 3.01,
-  "limit_score": 5,
-  "board": "一般/观望",
-  "dual": {
-   "st": "break_a",
-   "ref": 3361.0
-  },
-  "plan": {
-   "dir": "short",
-   "dir_label": "做空",
-   "entry": 3322.414,
-   "entry_alt": null,
-   "entry_alt_kind": null,
-   "sl": 3445.929,
-   "tp": 3100.425,
-   "sl_pct": 3.08,
-   "rr": 2.0,
-   "basis": "afternoon_break",
-   "k": 1.0,
-   "hit_rate": 0.2,
-   "note": "午后重算·破位确认才空(条件式); 止损ATR自适应, 2R落袋; 进场后立刻反向即离场"
-  },
-  "real_open": 3361.0,
-  "day_bias": "bull",
-  "day_ma": [
-   3358.8,
-   3184.35,
-   3166.17
-  ],
-  "est_margin": 3343.0,
-  "hands_in_100k": 29,
-  "volume": 713216,
-  "open_interest": 2042355,
-  "mode": "追跌做空",
-  "anchor": 3343.0,
-  "tp": 3100.425,
-  "sl": 3445.929,
-  "pullback": null,
-  "src_conflict": false,
-  "board_score": 0.703,
-  "day_conflict": "日线多头排列·逆势做空",
-  "reason": "午后重算 · 方向做空 · 现价3343: 进场≈3322.41, 止损3445.93, 止盈3100.43",
-  "tier": 2,
-  "fallback_tier": "conflict",
-  "note_extra": "全部候选与日线方向相反，已降级为观察级：日线多头排列·逆势做空。按李永强口径应当观望，此条仅作盯盘提示，不建议直接进场。",
-  "rank": 1,
-  "is_today": true,
-  "plan_basis": "afternoon_last",
-  "afternoon_meta": {
-   "basis_price": 3343.0,
-   "atr": 102.93,
-   "k": 1.0,
-   "hit_rate": 0.2
-  },
-  "contract_value": 33430.0,
-  "last_settle": 3354.0,
-  "change_pct": -0.33
+  "name": "",
+  "symbol": ""
  },
  "trading_rules": [
   {

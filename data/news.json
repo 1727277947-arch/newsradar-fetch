@@ -1,5 +1,69 @@
 [
  {
+  "title": "巴布亚液化天然气项目与丸红签署15年供应协议",
+  "url": "",
+  "summary": "巴布亚液化天然气项目的合作伙伴周二签署了一项长期供应协议，向日本能源贸易巨头丸红供应液化天然气，使巴布亚新几内亚的项目距离最终投资决定（FID）更近一步。Lakatoi Marketing Pte Ltd是一家液化天然气营销合资企业，",
+  "pub_time": "2026-12-08T12:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "563488cfa8914c9199fa3bfba26cca45",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "供应"
+  ],
+  "en_title": "Papua LNG Signs Marubeni to 15-Year Supply Deal"
+ },
+ {
+  "title": "11月下旬钢材库存1569万吨",
+  "url": "https://news.mysteel.com/a/26120820/D58930329A3D6215.html",
+  "summary": "",
+  "pub_time": "2026-12-08T12:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "c8e013335cdcae47d517989a4ae83996",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中钢协：11月下旬重点钢企钢材库存量1569万吨",
+  "url": "https://news.mysteel.com/a/26120820/9E515B38C5E82DF0.html",
+  "summary": "",
+  "pub_time": "2026-12-08T12:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "9a83c764088c3ab89f90050ccdfd2f0c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "中国即将接收马杜罗被捕以来的首批委内瑞拉石油",
   "url": "",
   "summary": "预计本月中国将接收两艘满载委内瑞拉旗舰原油Merey的油轮，这将是自美国扣押尼古拉斯·马杜罗并掌控委内瑞拉原油出口以来的首次委内瑞拉原油进口。这两艘油轮从海上的一艘超级油轮上接收了原油，",
@@ -268,27 +332,8 @@
   "is_elite": false
  },
  {
-  "title": "黑色持仓日报：铁矿石跌1.15%，东证期货增持超7千手多单",
-  "url": "https://news.mysteel.com/a/26120815/CFD03CA479F0142F.html",
-  "summary": "",
-  "pub_time": "2026-12-08T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "6768eda7c1dcd1237060c153e2a2a636",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel解读：欧盟CBAM扩围下中国钢材间接出口测算",
-  "url": "https://news.mysteel.com/a/26120815/56FC2BFCAA4983CF.html",
+  "url": "https://news.mysteel.com/a/26120815/F2DD93E1609C0168.html",
   "summary": "",
   "pub_time": "2026-12-08T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -299,6 +344,25 @@
   "topic": "国内/贸易外经",
   "tags": [
    "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色持仓日报：铁矿石跌1.15%，东证期货增持超7千手多单",
+  "url": "https://news.mysteel.com/a/26120815/DE63125C4760A5C3.html",
+  "summary": "",
+  "pub_time": "2026-12-08T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "6768eda7c1dcd1237060c153e2a2a636",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -455,44 +519,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "4cd076dfb79f54223f6bc7466c8acdce",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "海关总署：11月中国出口钢材1072.2万吨",
-  "url": "https://news.mysteel.com/a/26120810/6DD366B10EF97433.html",
-  "summary": "",
-  "pub_time": "2026-12-08T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5dfff63760a1c0dbf6bdfe7bf1b72d22",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/贸易外经",
-  "tags": [
-   "贸易外经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "南钢牵头江苏省数字高端钢铁材料重点实验室启动建设",
-  "url": "https://news.mysteel.com/a/26120810/45F546C53A08CEE8.html",
-  "summary": "",
-  "pub_time": "2026-12-08T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "0148178faa96510bab887d50a68b70e3",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1297,32 +1323,6 @@
    "谷物"
   ],
   "en_title": "Farm Bill Agreement Includes E15, Grain Industry Priorities"
- },
- {
-  "title": "为何一个更加疲软的欧佩克可能对美国石油生产商来说是坏消息",
-  "url": "",
-  "summary": "几十年来，美国石油生产商与石油输出国组织（OPEC）的关系一直错综复杂。该组织不时限制产量以支撑原油价格，而在其他时候则允许向市场供应额外原油以捍卫市场",
-  "pub_time": "2026-12-07T17:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "0e54e89b75b15cd2577bad3cf8341d45",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Why a Weaker OPEC Could Be Bad News for American Oil Producers"
  },
  {
   "title": "Goldsky 将 Barsele 的推断黄金盎司数提高了 52%",
