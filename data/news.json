@@ -27,6 +27,44 @@
   "en_title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices"
  },
  {
+  "title": "Mysteel早读：重点钢企粗钢产量下降",
+  "url": "https://news.mysteel.com/a/26120907/33D85A714E507C1F.html",
+  "summary": "",
+  "pub_time": "2026-12-08T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "d60d5bae74a519db2011b09e8ccc42fe",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel早读：重点钢企粗钢产量下降，11月中国钢材出口量创年内新高",
+  "url": "https://news.mysteel.com/a/26120907/426AC9DB7F91C1F0.html",
+  "summary": "",
+  "pub_time": "2026-12-08T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "b8e645bbb53722ab9b2962201d04aebb",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "在创纪录的厄尔尼诺现象使冬季变暖之际，值得关注的5只能源股",
   "url": "",
   "summary": "11月下旬，美国的降雪量仅为平均水平的51%，气象学家本·诺尔（Ben Noll）在谈到纽约哈德逊河谷时建议：“要等到第一场雪，需要耐心。” 原因在于厄尔尼诺现象，世界气象组织称这是自……以来最强的一次。",
@@ -183,6 +221,32 @@
    "能源"
   ],
   "en_title": "Electrified Homes Could Cut Energy Bills by up to 76%, Study Finds"
+ },
+ {
+  "title": "蒙古通往瑞士优质黄金之路",
+  "url": "",
+  "summary": "该合作伙伴关系以成熟的黄金供应链为基础，旨在加强蒙古ASM黄金生产商的负责任采矿实践和市场准入。",
+  "pub_time": "2026-12-08T20:28:59Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "b64166b9a26a5fd0b773b64acd713de0",
+  "score": 84,
+  "priority": "P1",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Mongolia’s road to Swiss Better Gold"
  },
  {
   "title": "2026年美国硬质小麦作物报告显示，尽管存在区域性挑战，但小麦品质依然出色",
@@ -741,25 +805,6 @@
    "铜"
   ],
   "en_title": "US courts Glencore, First Quantum for new copper smelter"
- },
- {
-  "title": "Mysteel晚餐：11月中国出口钢材1072.2万吨",
-  "url": "https://news.mysteel.com/a/26120817/BDCF33E791C3AB02.html",
-  "summary": "",
-  "pub_time": "2026-12-08T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5a9f5ce5c6651a3b9c2e51f6d1638cc6",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/贸易外经",
-  "tags": [
-   "贸易外经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  },
  {
   "title": "一图看懂：11月中国钢材及原燃料进出口数据",
@@ -1503,32 +1548,6 @@
    "供应"
   ],
   "en_title": "Crude Oil Slumps As Excess Supply Concerns Continue To Overshadow Supply Disruption Worries"
- },
- {
-  "title": "Northern Star Resources董事会一致拒绝Gold Fields的收购要约",
-  "url": "",
-  "summary": "尽管遭到董事会的抵制，金田公司上周仍押注对澳大利亚最大金矿商提出更甜蜜的收购要约，以赢得股东的支持。",
-  "pub_time": "2026-12-07T19:08:14Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "7954af2a9c879ce60de3ba98b2dad2b1",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Northern Star Resources board unanimously rejects Gold Fields takeover bid"
  },
  {
   "title": "随着投资者关注美联储即将作出的利率决定，黄金价格小幅走低",
