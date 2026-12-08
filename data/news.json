@@ -1,5 +1,86 @@
 [
  {
+  "title": "中国即将接收马杜罗被捕以来的首批委内瑞拉石油",
+  "url": "",
+  "summary": "预计本月中国将接收两艘满载委内瑞拉旗舰原油Merey的油轮，这将是自美国扣押尼古拉斯·马杜罗并掌控委内瑞拉原油出口以来的首次委内瑞拉原油进口。这两艘油轮从海上的一艘超级油轮上接收了原油，",
+  "pub_time": "2026-12-08T10:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "0f9322a0a5c5113f4ff660c004572cca",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "China Set to Receive First Venezuelan Oil Since Maduro’s Capture"
+ },
+ {
+  "title": "随着美联储开始为期两天的会议，黄金价格保持稳定",
+  "url": "",
+  "summary": "（RTTNews）——周二，黄金价格在上一交易日从超过两周的高点回落后保持稳定。",
+  "pub_time": "2026-12-08T09:59:56Z",
+  "source": "Nasdaq商品",
+  "_cat": "贵金属",
+  "dedup_key": "30b4c1120d0e2cdc7462dd0d662cd88f",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "锡"
+  ],
+  "en_title": "Gold Holds Steady As Fed Begins Two-day Meeting"
+ },
+ {
+  "title": "油价在连续三天下跌后小幅波动",
+  "url": "",
+  "summary": "（RTTNews）——周二，由于市场预期供应过剩和全球需求放缓，油价在连续三天下跌后基本未变。",
+  "pub_time": "2026-12-08T09:40:08Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "254c73f1eddea445c52b9486a4a7df8e",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "下滑"
+  ],
+  "en_title": "Oil Prices Little Changed After Three-day Slide"
+ },
+ {
   "title": "卡塔尔液化天然气运输船在霍尔木兹海峡遭袭后起火",
   "url": "",
   "summary": "据英国海事贸易业务部门的事件报告，周一晚间，一艘液化天然气运输船在霍尔木兹海峡被不明炮弹击中，导致该船起火。报告称，截至报告发布时，船上的大火仍未得到控制。此次袭击是最新一起",
@@ -45,18 +126,18 @@
   "is_elite": false
  },
  {
-  "title": "关键矿产日报：高升水挤压再生铜阳极加工利润",
-  "url": "https://news.mysteel.com/a/26120817/153BAC54B9D77183.html",
+  "title": "一图看懂：11月中国钢材及原燃料进出口数据",
+  "url": "https://news.mysteel.com/a/26120817/2590EC1B4A133B1F.html",
   "summary": "",
   "pub_time": "2026-12-08T09:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "05512c775e4b6e9a83b347925dbf8fcd",
+  "dedup_key": "e82386445278d3d10c3fe9ef2888c749",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/大宗商品",
+  "topic": "国内/贸易外经",
   "tags": [
-   "大宗商品",
+   "贸易外经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -90,6 +171,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "fcc1725d1e129d412397e80948142d61",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel日报：黑色金属期货震荡盘整运行",
+  "url": "https://news.mysteel.com/a/26120817/286AA28C77262077.html",
+  "summary": "",
+  "pub_time": "2026-12-08T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "77d16c1caa1686f3c3763bf7102f71ac",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -188,7 +288,7 @@
  },
  {
   "title": "Mysteel解读：欧盟CBAM扩围下中国钢材间接出口测算",
-  "url": "https://news.mysteel.com/a/26120815/F2DD93E1609C0168.html",
+  "url": "https://news.mysteel.com/a/26120815/56FC2BFCAA4983CF.html",
   "summary": "",
   "pub_time": "2026-12-08T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -235,7 +335,7 @@
  },
  {
   "title": "Mysteel：315家钢企完成超低排放改造公示",
-  "url": "https://news.mysteel.com/a/26120814/DBAEDA365FA98A9F.html",
+  "url": "https://news.mysteel.com/a/26120814/5E2497781855C173.html",
   "summary": "",
   "pub_time": "2026-12-08T06:00:00Z",
   "source": "上海钢联Mysteel",
@@ -348,25 +448,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel周报：10大城市新房成交同比下降20.1%",
-  "url": "https://news.mysteel.com/a/26120810/FDF9A4A862599A08.html",
-  "summary": "",
-  "pub_time": "2026-12-08T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "76b42b11ba9422573a821cf789ae0d10",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "企业风采丨我的钢铁年会联合主办——正大制管集团",
   "url": "https://news.mysteel.com/a/26120810/185188E168220BC9.html",
   "summary": "",
@@ -417,6 +498,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel周报：10大城市新房成交同比下降20.1%",
+  "url": "https://news.mysteel.com/a/26120810/E9C006AF34795A97.html",
+  "summary": "",
+  "pub_time": "2026-12-08T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "76b42b11ba9422573a821cf789ae0d10",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
