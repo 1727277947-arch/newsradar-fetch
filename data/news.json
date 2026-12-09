@@ -1,12 +1,127 @@
 [
  {
-  "title": "关键矿产日报：蒙煤铁路通车在即，力拓29亿美元延长肯尼科特铜矿寿命",
+  "title": "供应过剩担忧令油价变动不大",
+  "url": "",
+  "summary": "（RTTNews）——周三，油价基本持平，此前在周二因有报道称波斯湾油轮遇袭事件升级而首次在四个交易日内上涨。",
+  "pub_time": "2026-12-09T09:50:06Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "536bc11b88324ded7398f4daf3ea0720",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "供应",
+   "过剩"
+  ],
+  "en_title": "Oil Little Changed On Supply Glut Fears"
+ },
+ {
+  "title": "摩根士丹利下调油价预测，因2027年供应过剩迫在眉睫",
+  "url": "",
+  "summary": "2027年全球可能出现约280万桶/天的供应过剩，这促使摩根士丹利将其明年第一季度的布伦特原油价格预期从之前的每桶100美元下调至95美元。该行承认，中东地区石油运输的风险仍然很高，但",
+  "pub_time": "2026-12-09T09:45:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "3b5bc68301c718a68105d99dacac9d5c",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "供应",
+   "过剩",
+   "预测"
+  ],
+  "en_title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms"
+ },
+ {
+  "title": "Mysteel晚餐：山东废钢备库意愿降至低点",
+  "url": "https://news.mysteel.com/a/26120917/A700230E9DE0DDFC.html",
+  "summary": "",
+  "pub_time": "2026-12-09T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "81239007d98e694eb794e943159b4a47",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel晚餐：山东废钢备库意愿降至低点，中国钢材出口发运下降",
+  "url": "https://news.mysteel.com/a/26120917/0B8DB64112476949.html",
+  "summary": "",
+  "pub_time": "2026-12-09T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "774da3e6bc777a2a01f62819246a204a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：蒙煤铁路通车在望，力拓29亿美元延长肯尼科特铜矿寿命",
   "url": "https://news.mysteel.com/a/26120917/37ECECEB0DAFFBE6.html",
   "summary": "",
   "pub_time": "2026-12-09T09:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "0afa546f43199e57d982effb212c844a",
+  "dedup_key": "6d4b55e9c63550cc249091a9067f9c3f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel日报：黑色金属期货价格震荡盘整运行",
+  "url": "https://news.mysteel.com/a/26120917/7E1AEA10F40B44F5.html",
+  "summary": "",
+  "pub_time": "2026-12-09T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "cb5961f8551c8c7e41c4318f4055fd1d",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -205,25 +320,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：焦炭“近强远弱”背后的预期分层与定价逻辑",
-  "url": "https://news.mysteel.com/a/26120915/AC6B9163FE182F76.html",
-  "summary": "",
-  "pub_time": "2026-12-09T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "6829a94fa7973c2a6dc504af579e47e0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "日本3月释放储备后首次回购的原油将于10日抵达",
   "url": "https://news.mysteel.com/a/26120915/6FB8F0C9BF845406.html",
   "summary": "",
@@ -291,7 +387,7 @@
  },
  {
   "title": "包头市吉宇钢铁产能转出方案公告",
-  "url": "https://news.mysteel.com/a/26120914/BCA1C208D1C58945.html",
+  "url": "https://news.mysteel.com/a/26120914/747C4C8DDC66A3C7.html",
   "summary": "",
   "pub_time": "2026-12-09T06:00:00Z",
   "source": "上海钢联Mysteel",
@@ -1559,31 +1655,6 @@
   "en_title": "U.S. Sanctions Oil Smuggling Network With Russian Ties"
  },
  {
-  "title": "伊朗战争正在重塑中国的欧亚贸易路线",
-  "url": "",
-  "summary": "随着海运航线因战争而中断，中国和伊朗正日益转向中亚的铁路和公路，为货物和旅客开辟了新的通道，但也给区域基础设施带来了压力，并因美国对德黑兰的制裁而受到华盛顿的严密监视。伊朗冲突目前正处于",
-  "pub_time": "2026-12-08T17:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "fe2aab33cd5a1b04277932c1261b92be",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "The Iran War Is Reshaping China’s Eurasian Trade Routes"
- },
- {
   "title": "【独家】大豆价格逐步企稳",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/09/2857578456.shtml",
   "summary": "",
@@ -1755,25 +1826,6 @@
   "is_elite": false
  },
  {
-  "title": "美国大豆上涨，因巴西南部强降雨引发减产担忧",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/09/2941208788.shtml",
-  "summary": "",
-  "pub_time": "2026-12-08T16:00:00Z",
-  "source": "粮油大豆",
-  "_cn": true,
-  "dedup_key": "93e4d03c638480e5660cd00e6717f59c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
   "title": "ICE油菜籽收涨，受外部市场走强带动",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/09/0459759529.shtml",
   "summary": "",
@@ -1789,6 +1841,25 @@
    "中文",
    "国内",
    "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "美国大豆上涨，因巴西南部强降雨引发减产担忧",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/09/2941208788.shtml",
+  "summary": "",
+  "pub_time": "2026-12-08T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "dd6d8ddf6fd6341cd23bf0c164e47a46",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -2527,25 +2598,6 @@
   "en_title": "US courts Glencore, First Quantum for new copper smelter"
  },
  {
-  "title": "一图看懂：11月中国钢材及原燃料进出口数据",
-  "url": "https://news.mysteel.com/a/26120817/0F63C1A8340A2A9B.html",
-  "summary": "",
-  "pub_time": "2026-12-08T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "e82386445278d3d10c3fe9ef2888c749",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/贸易外经",
-  "tags": [
-   "贸易外经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel晚餐：11月中国出口钢材1072.2万吨，澳巴铁矿港库下降",
   "url": "https://news.mysteel.com/a/26120817/BDCF33E791C3AB02.html",
   "summary": "",
@@ -3149,25 +3201,6 @@
   "is_elite": false
  },
  {
-  "title": "12月8日26度棕榈油国内各港口交货价格下跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/08/4836684881.shtml",
-  "summary": "",
-  "pub_time": "2026-12-07T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "8e05dfcf8bb37a58f0b0a4c8acff5405",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月8日郑州菜油期货收盘低开收跌",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/08/0124714675.shtml",
   "summary": "",
@@ -3434,6 +3467,25 @@
   "is_elite": false
  },
  {
+  "title": "12月8日26度棕榈油国内各港口交货价格下跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/08/4836684881.shtml",
+  "summary": "",
+  "pub_time": "2026-12-07T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "8e05dfcf8bb37a58f0b0a4c8acff5405",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "CBOT小麦下跌，因基金抛售",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/08/0131942282.shtml",
   "summary": "",
@@ -3667,79 +3719,5 @@
    "锡"
   ],
   "en_title": "Evaluating Safety Culture"
- },
- {
-  "title": "美联储会议前金价从两周高点下跌",
-  "url": "",
-  "summary": "(RTTNews) - 随着美国国债收益率小幅上涨，金价周一从两周高点回落，帮助支撑美元在本周美联储政策会议之前接近年内最高水平。",
-  "pub_time": "2026-12-07T10:12:22Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "91126fb5e654bf9c026275cb681e0794",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "锡",
-   "周"
-  ],
-  "en_title": "Gold Dips From Two-week Highs Ahead Of Fed Meeting"
- },
- {
-  "title": "Mysteel黑色金属例会：本周钢价或震荡偏弱",
-  "url": "https://news.mysteel.com/a/26120718/EAC8E615F5121E72.html",
-  "summary": "",
-  "pub_time": "2026-12-07T10:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "1009e3941a41dfcb579d8c5e0569b697",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "交易商权衡供应风险，油价走高",
-  "url": "",
-  "summary": "(RTTNews) - 继上周大幅波动后，周一油价走高，交易员权衡美国原油库存增加与中东供应相关持续不确定性的影响。",
-  "pub_time": "2026-12-07T09:53:15Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "d2998609880d4c1c8286c72f0ebe3862",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "供应"
-  ],
-  "en_title": "Oil Edges Higher As Traders Weigh Supply Risks"
  }
 ]
