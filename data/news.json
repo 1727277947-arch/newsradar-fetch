@@ -1,41 +1,53 @@
 [
  {
-  "title": "世界黄金协会：2027年全球黄金市场上行潜力大于下行风险",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746459.shtml",
-  "summary": "中新社上海12月10日电 (高志苗)世界黄金协会10日发布的《2027年全球黄金市场展望：曲折前行》报告指出，若经济环境恶化，2027年金价可能反弹10%至20%(基于2026年11月均价)。报告认为，在经历了波动剧烈的2026年之后，黄金未来潜在走势呈现出一定的非对称性",
-  "pub_time": "2026-12-10T13:08:18Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "0548b2dcb6b16c72e9464eb9330ed15b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
+  "title": "油轮船东对霍尔木兹以外的转运越来越谨慎",
+  "url": "",
+  "summary": "至少有六艘油轮原本在霍尔木兹海峡以外的其他船只上装载货物，但现在似乎在海上闲置，并不急于接近阿曼和阿联酋近海的关键区域，这些区域广泛用于从阻塞点进行穿梭贸易。六艘油轮在途中",
+  "pub_time": "2026-12-10T14:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "8d3ad8ea81beaa68d46f204bb3d55c14",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
   "tags": [
+   "能源",
    "大宗商品",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
   ],
-  "is_elite": false
+  "is_elite": false,
+  "keywords": [
+   "能源"
+  ],
+  "en_title": "Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz"
  },
  {
-  "title": "世界黄金协会：2027年全球黄金走势呈现一定非对称性",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746440.shtml",
-  "summary": "记者 宋宇晟)世界黄金协会10日在《2027年全球黄金市场展望：曲折前行》报告中指出，在经历了波动剧烈的2026年之后，黄金未来潜在走势呈现出一定的非对称性",
-  "pub_time": "2026-12-10T12:45:41Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "e65dd0d9491cb79f86fe5835c50a4529",
-  "score": 80,
+  "title": "中国太阳能产能过剩将持续到2027年",
+  "url": "",
+  "summary": "行业高管在中国光伏行业协会年终会议上警告称，2027年中国太阳能行业将继续与过去三年的产能过剩作斗争。 2024年以来，中国蓬勃发展的太阳能设备行业面临着严峻的挑战",
+  "pub_time": "2026-12-10T13:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "6a59f1da16163d0ff9e331fd47ec35cd",
+  "score": 84,
   "priority": "P1",
-  "topic": "国内/大宗商品",
+  "topic": "基本金属",
   "tags": [
+   "基本金属",
    "大宗商品",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
   ],
-  "is_elite": false
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "China’s Solar Overcapacity Set to Persist into 2027"
  },
  {
   "title": "挪威在海底样本中发现品位更高的铜矿",
@@ -167,6 +179,31 @@
    "价"
   ],
   "en_title": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In"
+ },
+ {
+  "title": "AI 初创公司 MINML 融资 900 万美元用于寻找关键矿物",
+  "url": "",
+  "summary": "这家总部位于剑桥的勘探公司正在从商业目标服务转向建立全球勘探组合。",
+  "pub_time": "2026-12-10T11:25:57Z",
+  "source": "Mining.com",
+  "_cat": "基本金属",
+  "dedup_key": "a27e258c7126f085b0170e18a10b7c48",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "AI start-up MINML raises $9 million to hunt for critical minerals"
  },
  {
   "title": "印度寻求成为海湾石油转运的安全港",
@@ -2934,33 +2971,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "力拓投资29亿美元延长Kennecott铜矿的开采寿命",
-  "url": "",
-  "summary": "Kennecott是美国唯一一家完全一体化的铜业公司，占美国精炼铜产量的17%和矿产铜产量的12%。",
-  "pub_time": "2026-12-08T22:04:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "f85a96e2ab383bd465d04a54998235e8",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "锡"
-  ],
-  "en_title": "Rio Tinto invests $2.9B to extend Kennecott copper mine life"
  },
  {
   "title": "2026年美国硬质小麦作物报告显示，尽管存在区域性挑战，但小麦品质依然出色",
