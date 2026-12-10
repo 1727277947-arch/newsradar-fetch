@@ -1,5 +1,180 @@
 [
  {
+  "title": "铜仁市人民政府与国家电投集团贵州金元签订战略合作协议",
+  "url": "https://news.mysteel.com/a/26121014/E11AB7EC4637CC49.html",
+  "summary": "",
+  "pub_time": "2026-12-10T06:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "dce91a6019a710df9df1b2cd087510bc",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "饲料谷物焦点：磨坊主在新南威尔士州的斜坡上找到了最佳位置",
+  "url": "",
+  "summary": "蛋白质小麦一直是新南威尔士州山坡上种植者的热销产品，并吸引了那些追求 ASW 以上等级的种植者的竞争。",
+  "pub_time": "2026-12-10T05:56:26Z",
+  "source": "GrainCentral",
+  "_cat": "基本金属",
+  "dedup_key": "45f33f0c693a6a64f5c001ed2f30207b",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "谷物"
+  ],
+  "en_title": "Feedgrain Focus: Millers find sweet spot on NSW slopes"
+ },
+ {
+  "title": "由于供应过剩的担忧掩盖了中东紧张局势，油价下跌",
+  "url": "",
+  "summary": "对石油过剩的预期继续打压油价，导致早先的上涨走势出现逆转，因为交易商对胡塞武装最近对沙特阿拉伯的袭击以及美国和伊朗之间的谈判没有取得任何进展不以为然。截至撰写本文时，布伦特原油交易价格为 89.8 美元",
+  "pub_time": "2026-12-10T05:40:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "e0a4d84f56114114157caee00b6fbce0",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "过剩"
+  ],
+  "en_title": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions"
+ },
+ {
+  "title": "澳大利亚对华铝型材启动双反期中复审调查",
+  "url": "https://news.mysteel.com/a/26121013/5259F618F899162A.html",
+  "summary": "",
+  "pub_time": "2026-12-10T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "6eb9e01577226a894c3d0fbeae4006b5",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "新船中国造！商船三井和宝武合作西芒杜铁矿石项目",
+  "url": "https://news.mysteel.com/a/26121013/7731A3CC008BAFD0.html",
+  "summary": "",
+  "pub_time": "2026-12-10T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "e5ac3077f89043dc84302106161b5ead",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "搭载国产主机！全球首艘阿芙拉型甲醇双燃料油船交付",
+  "url": "https://news.mysteel.com/a/26121013/19A2F7586569C4DE.html",
+  "summary": "",
+  "pub_time": "2026-12-10T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "e7e0c1b1b8cc73b4b7954b7e68f00d9e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "随着南部加速推进，GrainCorp 摄入量超过 5.9 吨",
+  "url": "",
+  "summary": "GrainCorp 详细公布了本周 1.36 吨的交货量，使其迄今为止的收获量达到 5.95 吨。",
+  "pub_time": "2026-12-10T04:12:38Z",
+  "source": "GrainCentral",
+  "_cat": "农产品",
+  "dedup_key": "677d2eafe56011b315ac42864d0c80ed",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "谷物"
+  ],
+  "en_title": "GrainCorp intake passes 5.9Mt as south accelerates"
+ },
+ {
+  "title": "螺纹钢期货飘绿，钢价延续窄幅调整",
+  "url": "https://news.mysteel.com/a/26121012/D914F77B7E79CAF0.html",
+  "summary": "",
+  "pub_time": "2026-12-10T04:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "7377daa5f883237fcfb829a305e5d7c0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "Mysteel午报：钢价震荡偏弱，黑色期货涨跌互现",
   "url": "https://news.mysteel.com/a/26121011/53CD52915667F889.html",
   "summary": "",
@@ -7,6 +182,44 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "35ff2a67fe65ca1ab19aab34b16c962c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中国钢铁工业协会副秘书长冯超、专务理事朱建国一行莅临上海钢联",
+  "url": "https://news.mysteel.com/a/26121011/25CC6F9E94A3117E.html",
+  "summary": "",
+  "pub_time": "2026-12-10T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4aab46994502434ba9e6b0184af9feb6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel解读：12月USDA大豆供需报告前瞻——南美天气成为定价新锚点",
+  "url": "https://news.mysteel.com/a/26121010/92AE0F283E43A28C.html",
+  "summary": "",
+  "pub_time": "2026-12-10T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ea2dd1243340b6cd2536fb2a25917291",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -57,13 +270,13 @@
   "is_elite": false
  },
  {
-  "title": "瑞达期货：焦煤2701合约震荡运行",
-  "url": "https://news.mysteel.com/a/26121010/4C43B5EDE32D29DA.html",
+  "title": "瑞达期货：热卷2705合约窄幅整理",
+  "url": "https://news.mysteel.com/a/26121010/69F5D12F6C689FF5.html",
   "summary": "",
   "pub_time": "2026-12-10T02:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "405b4fa281a4691fffddd8fcd3ad730e",
+  "dedup_key": "70dc238ba09650d8ea03432b4e66d7aa",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -76,13 +289,13 @@
   "is_elite": false
  },
  {
-  "title": "瑞达期货：热卷2705合约窄幅整理",
-  "url": "https://news.mysteel.com/a/26121010/69F5D12F6C689FF5.html",
+  "title": "瑞达期货：焦煤2701合约震荡运行",
+  "url": "https://news.mysteel.com/a/26121010/4C43B5EDE32D29DA.html",
   "summary": "",
   "pub_time": "2026-12-10T02:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "70dc238ba09650d8ea03432b4e66d7aa",
+  "dedup_key": "405b4fa281a4691fffddd8fcd3ad730e",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -216,25 +429,6 @@
   "is_elite": false
  },
  {
-  "title": "黑色期货早报：各品种涨跌不一，多机构料铁矿石震荡运行",
-  "url": "https://news.mysteel.com/a/26121009/BC04BB634723CF17.html",
-  "summary": "",
-  "pub_time": "2026-12-10T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "0a35dc883ed0b5965c20224d3bb4b7b2",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "企业风采丨我的钢铁年会联合主办——中天钢铁",
   "url": "https://news.mysteel.com/a/26121009/26BECCAFB47C8DD8.html",
   "summary": "",
@@ -280,6 +474,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "589f850adf7435589c737c8cfffab99c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色期货早报：各品种涨跌不一，多机构料铁矿石震荡运行",
+  "url": "https://news.mysteel.com/a/26121009/B515CCA352659551.html",
+  "summary": "",
+  "pub_time": "2026-12-10T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "0a35dc883ed0b5965c20224d3bb4b7b2",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -424,6 +637,25 @@
    "原油"
   ],
   "en_title": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing"
+ },
+ {
+  "title": "Mysteel早读：美联储宣布加息25个基点",
+  "url": "https://news.mysteel.com/a/26121007/290ACE6DC50E36BC.html",
+  "summary": "",
+  "pub_time": "2026-12-09T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "bbb03283da8cf1cba1fdf9f415e9c543",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
  },
  {
   "title": "Mysteel早读：美联储宣布加息25个基点，山东废钢冬储“退潮”",
@@ -1443,32 +1675,6 @@
    "基本金属"
   ],
   "en_title": "France plans eight more nuclear reactors"
- },
- {
-  "title": "美国收紧对伊朗石油收入的限制",
-  "url": "",
-  "summary": "美国表示，其针对伊朗的经济行动正在发挥作用，并承诺将加强这一行动。但随着华盛顿采取行动切断德黑兰的石油收入，俄罗斯与伊朗日益加强的合作引发了人们对经济压力能承受多大程度的疑问。美国高级官员告诉 RFE/RL，特朗普政府",
-  "pub_time": "2026-12-09T15:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "b6d9a24f761867b69fc91c49afed2256",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "U.S. Tightens the Noose on Iran’s Oil Revenues"
  },
  {
   "title": "白银深入研究：布里克斯顿在兰吉斯斩获白银富矿",
