@@ -27,25 +27,6 @@
   "en_title": "China Faces Its Biggest Oil Demand Slump on Record"
  },
  {
-  "title": "中国渤海首个千亿方大气田Ⅱ期全部平台完成海上安装",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746198.shtml",
-  "summary": "中新社天津12月10日电 (记者 周亚强)记者10日从海洋石油工程股份有限公司(简称“海油工程”)获悉，中国渤海首个千亿方大气田——渤中19-6气田Ⅱ期开发项目平台海上安装作业已全部完成，进入调试阶段",
-  "pub_time": "2026-12-10T08:14:26Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "e9196563cc32ca53a431025e1604648b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
   "title": "有色持仓日报：沪铝跌1.65%，国泰君安增持超1万手空单",
   "url": "https://news.mysteel.com/a/26121016/750608A6827F6E96.html",
   "summary": "",
@@ -1301,25 +1282,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月10日大连玉米期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/3144536864.shtml",
-  "summary": "",
-  "pub_time": "2026-12-09T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "07ff189465fcd60e07e9883e4c7b9550",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
   "title": "12月10日进口大豆到国内港口CF及升贴水报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/2337703006.shtml",
   "summary": "",
@@ -1434,25 +1396,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月10日大连大豆期货行情早报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/0126239305.shtml",
-  "summary": "",
-  "pub_time": "2026-12-09T16:00:00Z",
-  "source": "粮油大豆",
-  "_cn": true,
-  "dedup_key": "a07461fc6b15ec6969db9baa1f30657a",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
   "title": "12月10日进口油菜籽到国内港口CF报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/2304309076.shtml",
   "summary": "",
@@ -1487,6 +1430,25 @@
    "中文",
    "国内",
    "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月10日大连大豆期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/0126239305.shtml",
+  "summary": "",
+  "pub_time": "2026-12-09T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "cb57ba00cc675817cd166e7b0266a7a0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1788,6 +1750,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月10日大连玉米期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/3144536864.shtml",
+  "summary": "",
+  "pub_time": "2026-12-09T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "9d7288bec5f065d329ea83ad0d850a3e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "粮油首页"
