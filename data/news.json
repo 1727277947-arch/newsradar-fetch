@@ -1,5 +1,58 @@
 [
  {
+  "title": "随着液化天然气涌入，欧洲天然气价格徘徊在两个月低点附近",
+  "url": "",
+  "summary": "周四阿姆斯特丹早盘交易中，欧洲基准天然气价格小幅上涨，但仍接近两个月低点，因为欧洲继续吸引大部分现货液化天然气供应，减缓了从储存中提取的速度。荷兰产权转让机构 (TTF) 的前月价格，即",
+  "pub_time": "2026-12-10T11:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "6168012138e0a5bb9bca0f51a92e2804",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "价"
+  ],
+  "en_title": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In"
+ },
+ {
+  "title": "印度寻求成为海湾石油转运的安全港",
+  "url": "",
+  "summary": "由于阿曼湾顶级 STS 地点的航行威胁日益增加，印度正在采取行动，将其水域定位为安全离开霍尔木兹海峡货物的船对船 (STS) 转运的替代方案。上周，印度西南部科钦港务局削减了关键港口",
+  "pub_time": "2026-12-10T10:15:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "40b55b84b4ae3a32ea5a27ebd2c98061",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers"
+ },
+ {
   "title": "在美国通胀考验之前，黄金因获利回吐而走低",
   "url": "",
   "summary": "（RTTNews）——周四，金价大幅下跌，原因是投资者对美联储的利率决定做出反应，并等待当天晚些时候公布的美国消费物价指数（CPI）数据，以评估美联储2027年的货币政策前景。",
@@ -167,25 +220,6 @@
   "is_elite": false
  },
  {
-  "title": "山西寿阳推动玉米产业从“卖原粮”向全链条增值转变",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746274.shtml",
-  "summary": "高雨晴)“十五五”时期，山西晋中寿阳县将坚持玉米主导、特色补充，推动玉米产业从卖原粮向全链条增值转变。在10日召开的“启航晋中新征程——晋中市‘十五五’系列主题新闻发布会”上，寿阳县副县长郭丽君就当地特色农业发展进行介绍",
-  "pub_time": "2026-12-10T08:52:00Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "ab6476c879112f6c0c3d1146d537b56a",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
   "title": "中国面临有记录以来最严重的石油需求下滑",
   "url": "",
   "summary": "据国有能源巨头中石化称，今年全球最大进口国的原油需求可能下降 8%。据彭博社今天报道，这将是中国有记录以来最大幅度的需求下降。受疫情影响，今年我国原油需求可能下降至7.16亿吨。",
@@ -213,25 +247,6 @@
   "en_title": "China Faces Its Biggest Oil Demand Slump on Record"
  },
  {
-  "title": "有色持仓日报：沪铝跌1.65%，国泰君安增持超1万手空单",
-  "url": "https://news.mysteel.com/a/26121016/750608A6827F6E96.html",
-  "summary": "",
-  "pub_time": "2026-12-10T08:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a5d2c8be0279a811cb582e81c8a29ac0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel：本周钢材社会库存减少13.64万吨（12月4日-12月10日）",
   "url": "https://news.mysteel.com/a/26121016/9E45349DFEF8DBBB.html",
   "summary": "",
@@ -244,6 +259,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "有色持仓日报：沪铝跌1.65%，国泰君安增持超1万手空单",
+  "url": "https://news.mysteel.com/a/26121016/60BC3C21EC194CEC.html",
+  "summary": "",
+  "pub_time": "2026-12-10T08:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "a5d2c8be0279a811cb582e81c8a29ac0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -643,13 +677,13 @@
   "is_elite": false
  },
  {
-  "title": "瑞达期货：热卷2705合约窄幅整理",
-  "url": "https://news.mysteel.com/a/26121010/69F5D12F6C689FF5.html",
+  "title": "瑞达期货：焦煤2701合约震荡运行",
+  "url": "https://news.mysteel.com/a/26121010/4C43B5EDE32D29DA.html",
   "summary": "",
   "pub_time": "2026-12-10T02:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "70dc238ba09650d8ea03432b4e66d7aa",
+  "dedup_key": "405b4fa281a4691fffddd8fcd3ad730e",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -662,13 +696,13 @@
   "is_elite": false
  },
  {
-  "title": "瑞达期货：焦煤2701合约震荡运行",
-  "url": "https://news.mysteel.com/a/26121010/4C43B5EDE32D29DA.html",
+  "title": "瑞达期货：热卷2705合约窄幅整理",
+  "url": "https://news.mysteel.com/a/26121010/69F5D12F6C689FF5.html",
   "summary": "",
   "pub_time": "2026-12-10T02:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "405b4fa281a4691fffddd8fcd3ad730e",
+  "dedup_key": "70dc238ba09650d8ea03432b4e66d7aa",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1205,31 +1239,6 @@
   "en_title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business"
  },
  {
-  "title": "巴西国家石油公司公布十多年来最大的投资计划",
-  "url": "",
-  "summary": "巴西国家石油公司公布了十多年来最大的一揽子投资计划，为其 2027-2031 年业务计划拨款 1,220 亿美元，其中近 870 亿美元专门用于勘探和生产 (E&P)。该计划强化了公司现有的战略方向，体现了更大的投资",
-  "pub_time": "2026-12-09T17:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "1d267afdc27290483ac54497f02fc5b6",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Petrobras Unveils Its Biggest Investment Plan in More Than a Decade"
- },
- {
   "title": "Minaurum在墨西哥Alamos项目的银资源量接近翻番",
   "url": "",
   "summary": "银当量盎司从5540万盎司增加98%至1.09亿盎司。",
@@ -1254,33 +1263,6 @@
    "白银"
   ],
   "en_title": "Minaurum nearly doubles silver resource at Alamos project in Mexico"
- },
- {
-  "title": "质量问题减少了美国对委内瑞拉石油的需求",
-  "url": "",
-  "summary": "路透社周三援引五位知情人士的话报道称，美国炼油商正在接收含有过量水分和沉积物的委内瑞拉原油货物，随着加拉加斯努力提高产量，质量问题正在削减美国对该国石油的需求。瓦莱罗能源公司已采取措施",
-  "pub_time": "2026-12-09T16:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "6c660aa2a98198f2cec550e37e99480d",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "需求"
-  ],
-  "en_title": "Quality Problems Cut U.S. Demand for Venezuelan Oil"
  },
  {
   "title": "挪威的海底矿产资源日益丰富，而采矿活动却停滞不前",
