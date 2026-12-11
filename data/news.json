@@ -1,5 +1,24 @@
 [
  {
+  "title": "中老铁路开通运营5年成长为互利合作走廊——“黄金大通道”的进阶探索",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746739.shtml",
+  "summary": "云南磨憨从边陲末梢变为要素汇聚的开放前沿，老挝咖啡豆与云南小粒咖啡在同一只杯中交融……5年来，中老铁路客货流量不断转化为发展增量，“黄金大通道”也成长为互利合作的走廊。然而，沿线经营主体偏弱、深加工能力不足、物流服务功能待健全等短板，仍制约着黄金通道效应的充分释放。如何把区位优势转化为产业优势，让更多红利留在沿线、沉淀为产业能力？这条从“畅”到“旺”的路径，铁路沿线各地仍在探索",
+  "pub_time": "2026-12-11T02:56:37Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "5e1652d321def7bb521b672a34126304",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "宁波钢铁烧结余热回收改造项目完成关键节点",
   "url": "https://news.mysteel.com/a/26121110/5EDD75C2600FA65B.html",
   "summary": "",
@@ -343,25 +362,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：政策、需求、利润三箭齐发-316不锈钢供给格局重构",
-  "url": "https://news.mysteel.com/a/26121108/3B709D9089AE59B4.html",
-  "summary": "",
-  "pub_time": "2026-12-11T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "cd00bf9c801d04e69d019fdc127cae1c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -862,6 +862,32 @@
    "天然气"
   ],
   "en_title": "Germany Needs Backup Power. It Does Not Need 15 Years of Gas Lock-In"
+ },
+ {
+  "title": "NCGA 祝贺布朗、曼担任众议院农业委员会领导职务",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-10T17:36:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "4d50fe5c53bc86d8452f8a54cb91760a",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铅"
+  ],
+  "en_title": "NCGA Congratulates Brown, Mann on House Agriculture Committee Leadership Roles"
  },
  {
   "title": "委内瑞拉即将达成协议，将主要油田交给外国运营商",
@@ -2155,6 +2181,32 @@
    "基本金属"
   ],
   "en_title": "London Symposium: Pension funds court Agnico Eagle"
+ },
+ {
+  "title": "伊利诺伊州大豆种植者敦促国会在年底前通过《农业法案》",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-09T21:55:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "b3fcdb8edae116a3792a1b7a87d52afe",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "大豆"
+  ],
+  "en_title": "Illinois Soybean Growers Urges Congress to Pass Farm Bill Before Year-End"
  },
  {
   "title": "美联储加息后，铜价回吐涨幅",
