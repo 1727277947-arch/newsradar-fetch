@@ -2606,25 +2606,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月10日大连豆粕期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/3437580499.shtml",
-  "summary": "",
-  "pub_time": "2026-12-09T16:00:00Z",
-  "source": "粮油豆粕",
-  "_cn": true,
-  "dedup_key": "355e50fc409d71e7c8677f36d672cec7",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
   "title": "12月10日进口大豆到国内港口CF及升贴水报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/2337703006.shtml",
   "summary": "",
@@ -3100,6 +3081,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月10日大连豆粕期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/3437580499.shtml",
+  "summary": "",
+  "pub_time": "2026-12-09T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "47456cd9b3bc254611a4045d48ec24a3",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月10日大连豆粕期货行情早报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/10/0149159213.shtml",
   "summary": "",
@@ -3470,25 +3470,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "哈萨克斯坦11月黄金和外汇净储备为600.10亿美元",
-  "url": "https://news.mysteel.com/a/26120914/8D8CB91ECD5D8381.html",
-  "summary": "",
-  "pub_time": "2026-12-09T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a3c139fec3e53ddc1ceea5010c3d5224",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/金融政策",
-  "tags": [
-   "金融政策",
    "中文",
    "国内",
    "上海钢联Mysteel"
