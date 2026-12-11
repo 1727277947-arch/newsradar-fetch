@@ -1,5 +1,136 @@
 [
  {
+  "title": "中东停战带来新的乐观情绪，原油暴跌",
+  "url": "",
+  "summary": "(RTTNews) - 在美国民主党推动结束美伊战争的决议后，能源市场对中东冲突休战的乐观情绪浮现，周五原油价格直线下跌。此外，以色列换岗引发期待",
+  "pub_time": "2026-12-11T19:39:20Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "4f40c0dc6ca49de46094b868c15a7ebe",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Crude Oil Nosedives Amid Fresh Optimism On Middle East Truce"
+ },
+ {
+  "title": "价格暴跌之际，美国石油钻探规模不断增加",
+  "url": "",
+  "summary": "英国竞争监管机构发现利润增加，而且一些加油站因为可以而更加简单地向驾车者收取费用，因此英国燃料零售商面临着降低汽油和柴油价格的要求。财政大臣约翰·希利周五告诉零售商“降低价格，",
+  "pub_time": "2026-12-11T19:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "7fc82bbd45b8f906a5bf1d06d29fd2eb",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价"
+  ],
+  "en_title": "U.S. Oil Drilling Inches Up Just as Prices Crash"
+ },
+ {
+  "title": "USGBC 强调美国玉米在埃及不断增长的饲料和淀粉工业中的机会",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-11T19:02:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "7daa64518ebdcb3224d1dd71130792e0",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "玉米"
+  ],
+  "en_title": "USGBC Highlights U.S. Corn Opportunities in Egypt’s Growing Feed and Starch Industries"
+ },
+ {
+  "title": "旨在释放美国能源潜力的新法律的内部内容",
+  "url": "",
+  "summary": "多年来，美国一直在努力解决一个几乎影响其能源行业各个领域的问题。公司可以识别具有商业吸引力的项目、获得融资并为其产品建立市场，但在建设之前需要花费数年时间来应对监管流程",
+  "pub_time": "2026-12-11T19:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "ab54964ad1fe36f92f92aeeca28bd2db",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "能源"
+  ],
+  "en_title": "Inside the New Law Designed to Unlock America’s Energy Potential"
+ },
+ {
+  "title": "随着投资者评估美联储加息预测，金价大致持平",
+  "url": "",
+  "summary": "(RTTNews) - 周五黄金价格几乎持平，因为投资者评估美国利率长期保持较高水平的风险以及随之而来的美元价值上涨，而美国面临政府关闭，因为当前资金将于午夜到期。",
+  "pub_time": "2026-12-11T18:35:20Z",
+  "source": "Nasdaq商品",
+  "_cat": "贵金属",
+  "dedup_key": "b41b27873b11968ef738ef2b65a8987c",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Gold Roughly Flat As Investors Assess Fed's Rate Hike Projections"
+ },
+ {
   "title": "油价暴跌之际，美国石油钻井平台数量大幅增加",
   "url": "",
   "summary": "贝克休斯周五发布的新数据显示，在最新报告期内，美国活跃的石油和天然气钻井平台总数有所增加。美国的钻机总数目前为 608 座，比去年同期增加 60 座。活跃石油钻井平台数量增至 472 个",
@@ -534,34 +665,6 @@
   "en_title": "Argentina’s mining fee hike puts pressure on juniors"
  },
  {
-  "title": "高盛预计，尽管遭受袭击，海湾石油出口仍将增长",
-  "url": "",
-  "summary": "高盛表示，尽管霍尔木兹海峡及其附近的油轮遭受袭击加剧，但随着油轮船东和海湾出口商继续适应威胁，预计 12 月波斯湾原油出口量将比 11 月有所增加。 “自从伊朗冲突爆发以来",
-  "pub_time": "2026-12-11T10:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "贵金属",
-  "dedup_key": "e1ecae3130fc7ea288ec3f500f96358c",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "原油",
-   "出口"
-  ],
-  "en_title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks"
- },
- {
   "title": "内塔尼亚胡下台后油价暴跌，金价反弹",
   "url": "",
   "summary": "(RTTNews) - 由于担心美联储进一步收紧政策，金价在经历 9 月份以来的最大单日跌幅后于周五反弹。",
@@ -653,32 +756,6 @@
    "价"
   ],
   "en_title": "Oil Prices Slump Amid Political Shifts In US And Israel"
- },
- {
-  "title": "到2032年，数据中心蓬勃发展可能使德克萨斯州的电力需求增加两倍",
-  "url": "",
-  "summary": "德克萨斯州电力可靠性委员会警告称，到2032年，德克萨斯州的电力需求可能会增长两倍，其原因是该州数据中心的激增。这一警告是在对数据中心的发展及其对能源和用水的影响进行审查后发出的，此外还审查了",
-  "pub_time": "2026-12-11T09:15:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "b631ea84928ea82d1a323d44bb0e6761",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "需求"
-  ],
-  "en_title": "Data Center Boom Could Triple Texas Electricity Demand by 2032"
  },
  {
   "title": "Mysteel晚餐：沙钢中天最新调价",
@@ -2977,34 +3054,5 @@
    "大豆"
   ],
   "en_title": "Illinois Soybean Growers Urges Congress to Pass Farm Bill Before Year-End"
- },
- {
-  "title": "受持续的供应担忧和美国原油库存增加的影响，原油价格基本持平",
-  "url": "",
-  "summary": "（RTTNews）——周三，原油价格在昨日涨幅的基础上进一步上行，原因是投资者正在权衡中东供应担忧与美国原油库存增加的报告。",
-  "pub_time": "2026-12-09T19:39:07Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "0f8e3c36d70d67555a6cc7d6471e7dc2",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "锡",
-   "供应",
-   "库存"
-  ],
-  "en_title": "Crude Oil Roughly Flat Amid Persisting Supply Concerns, Higher U.S. Crude Inventories"
  }
 ]
