@@ -1,5 +1,34 @@
 [
  {
+  "title": "由于供应下降，IEA 调整了 2027 年石油过剩的预测",
+  "url": "",
+  "summary": "国际能源署(IEA)周五在其月度石油市场报告中表示，由于11月份供应和观察到的库存下降，明年全球石油市场的盈余可能会比之前担心的要小。该机构的世界石油余额目前供应过剩约250万桶",
+  "pub_time": "2026-12-11T13:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "f00c5581d8970c71ab651b0a5a353779",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "供应",
+   "过剩",
+   "预测"
+  ],
+  "en_title": "IEA Tempers Forecast of 2027 Oil Glut as Supply Dips"
+ },
+ {
   "title": "挪威在海底样本中发现品位更高的铜矿",
   "url": "",
   "summary": "挪威的最新海底勘探发现，其大陆架的样品中铜品位高于此前的假设，尽管该国第一轮海底勘探……这篇文章《挪威在海底样品中发现更高的铜品位》最初发表在《北方矿工报》上。",
@@ -109,6 +138,32 @@
    "天然气"
   ],
   "en_title": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute"
+ },
+ {
+  "title": "Great Bear 团队带领法国黄金公司进行 1 亿加元 IPO",
+  "url": "",
+  "summary": "随着欧洲寻求更大的矿产独立性，金罗斯支持的阿基坦金属公司旨在复兴历史悠久的矿区。",
+  "pub_time": "2026-12-11T11:06:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "b1138c8d08a3f4d31b4ed8f293236f7b",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Great Bear team takes French gold play public in C$100M IPO"
  },
  {
   "title": "高盛预计，尽管遭受袭击，海湾石油出口仍将增长",
@@ -1269,32 +1324,6 @@
   "en_title": "Crude Oil Slips As Investors Weigh Hormuz Attacks Against U.S. Protection Claims"
  },
  {
-  "title": "阿塞拜疆在成为欧亚中等强国的过程中着眼于石油以外的领域",
-  "url": "",
-  "summary": "12月1日，伊利哈姆·阿利耶夫访问白宫，与特朗普签署全面战略伙伴关系宪章。特朗普还借此机会永久解除了美国对阿塞拜疆援助的907条款限制。同日，两国政府同意建设阿拉",
-  "pub_time": "2026-12-10T19:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "ee2ad3595bfdfcc910f78b6433e9e716",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Azerbaijan Looks Beyond Oil in Its Bid to Become a Eurasian Middle Power"
- },
- {
   "title": "美联储暗示将进一步加息，而美伊僵局加剧，金价暴跌",
   "url": "",
   "summary": "(RTTNews) - 金价周四大幅下跌，抹去了前两个交易日的涨幅，原因是投资者分析了美联储加息后发出的鹰派信号，并预计明年将进一步加息。",
@@ -1319,32 +1348,6 @@
    "黄金"
   ],
   "en_title": "Gold Slumps As Fed Signals More Rate Hikes While U.S.-Iran Standoff Intensifies"
- },
- {
-  "title": "美国声称伊朗石油收入损失350亿美元",
-  "url": "",
-  "summary": "中央司令部司令布拉德·库珀上将周四表示，美国对伊朗的海上封锁使德黑兰失去了超过 350 亿美元的石油收入。他周四表示，进入 2027 年，伊朗几乎没有石油收入。考虑到伊朗一直在想方设法获得",
-  "pub_time": "2026-12-10T18:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "c86321736e4f1fb8ee25a113ef1d6f81",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "U.S. Claims Iran Has Lost $35 Billion in Oil Revenue"
  },
  {
   "title": "NCGA 祝贺布朗、曼担任众议院农业委员会领导职务",
@@ -2953,32 +2956,6 @@
    "黄金"
   ],
   "en_title": "Gold Roughly Flat As Investors Brace Up For Fed Interest Rate Announcement"
- },
- {
-  "title": "Minaurum在墨西哥Alamos项目的银资源量接近翻番",
-  "url": "",
-  "summary": "银当量盎司从5540万盎司增加98%至1.09亿盎司。",
-  "pub_time": "2026-12-09T16:52:15Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "ce788c0a556c7f6acbe3a2ded7068742",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "白银"
-  ],
-  "en_title": "Minaurum nearly doubles silver resource at Alamos project in Mexico"
  },
  {
   "title": "美国原油库存增幅超预期",
