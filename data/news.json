@@ -1,5 +1,90 @@
 [
  {
+  "title": "挪威在海底样本中发现品位更高的铜矿",
+  "url": "",
+  "summary": "挪威的最新海底勘探发现，其大陆架的样品中铜品位高于此前的假设，尽管该国第一轮海底勘探……这篇文章《挪威在海底样品中发现更高的铜品位》最初发表在《北方矿工报》上。",
+  "pub_time": "2026-12-11T12:45:22Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "3c4419a987d67d23fa5e60c66b3dc7dd",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铜"
+  ],
+  "en_title": "Norway finds higher copper grades in seabed samples"
+ },
+ {
+  "title": "海湾出口复苏缓解供应担忧，油价下滑",
+  "url": "",
+  "summary": "1 月 WTI 原油期货本周走低，因为美国库存增加和海湾出口复苏为卖家提供了更多的合作机会。对油轮和能源设施的袭击继续威胁供应，但交易商也在展望 2027 年全球供应过剩的可能性。 00:2",
+  "pub_time": "2026-12-11T12:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "ffb6502d9aadf9973f80eccc1902a66f",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "下滑",
+   "供应",
+   "出口"
+  ],
+  "en_title": "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears"
+ },
+ {
+  "title": "液化天然气进口量接近历史新高，欧洲天然气价格下滑",
+  "url": "",
+  "summary": "周五上午，欧洲基准天然气价格在阿姆斯特丹下跌 2.8%，并有望连续第四周下跌，因为欧洲液化天然气进口飙升至接近历史高位。荷兰产权转让机构 (TTF) 的前月价格是欧洲天然气交易的基准",
+  "pub_time": "2026-12-11T12:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "2bbe250860cace3155ae7f53b8083d9b",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "价",
+   "下滑",
+   "进口"
+  ],
+  "en_title": "Europe’s Gas Prices Slide as LNG Imports Near Record Highs"
+ },
+ {
   "title": "Reliance 将支付 18 亿美元来结束长达十年的印度天然气争端",
   "url": "",
   "summary": "印度信实工业集团周五表示，它已经解决了与印度政府就 KG-D6 海上区块天然气迁移索赔问题的长期争端，并同意向印度支付 18 亿美元（1,637 亿印度卢比），以通过调解解决争端。解决",
@@ -52,25 +137,6 @@
    "出口"
   ],
   "en_title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks"
- },
- {
-  "title": "中国铁矿石现货交易平台第十二届会员大会在北京召开",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747046.shtml",
-  "summary": "记者 刘亮)由北京铁矿石交易中心(简称“北铁中心”)主办的中国铁矿石现货交易平台第十二届会员大会日前在北京召开",
-  "pub_time": "2026-12-11T10:20:59Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "e1cbad3707f3082b8c4ea8c7160f08c0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
  },
  {
   "title": "内塔尼亚胡下台后油价暴跌，金价反弹",
@@ -1281,32 +1347,6 @@
   "en_title": "U.S. Claims Iran Has Lost $35 Billion in Oil Revenue"
  },
  {
-  "title": "德国需要备用电源。它不需要 15 年的气体锁定",
-  "url": "",
-  "summary": "德国已经回答了能源转型中最重要的问题之一：当风和太阳都不合作时，谁来保持灯亮？在第一次备用电力拍卖中，答案是天然气。德国首次长期产能拍卖中的所有 11 个中标项目均为天​​然气项目",
-  "pub_time": "2026-12-10T18:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "89914aee77be62ac6e72e7056e54db89",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气"
-  ],
-  "en_title": "Germany Needs Backup Power. It Does Not Need 15 Years of Gas Lock-In"
- },
- {
   "title": "NCGA 祝贺布朗、曼担任众议院农业委员会领导职务",
   "url": "",
   "summary": "",
@@ -1331,32 +1371,6 @@
    "铅"
   ],
   "en_title": "NCGA Congratulates Brown, Mann on House Agriculture Committee Leadership Roles"
- },
- {
-  "title": "委内瑞拉即将达成协议，将主要油田交给外国运营商",
-  "url": "",
-  "summary": "据彭博社采访的匿名消息人士透露，西班牙雷普索尔公司、印度信实工业公司和 ONGC Videsh 即将签署一项协议，接管委内瑞拉 Petrocarabobo 1 石油项目的运营。该交易可能会在 12 月底之前宣布，但条款尚待确定。",
-  "pub_time": "2026-12-10T17:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "7b266732caa6ccebd850ccd93e870164",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators"
  },
  {
   "title": "仔细审视 Troilus 和日立 3.16 亿美元的交易",
@@ -2830,57 +2844,6 @@
    "锡"
   ],
   "en_title": "Rio Tinto’s $2.9B expansion takes Kennecott to 2041"
- },
- {
-  "title": "Lundin Gold 批准 Fruta del Norte 价值 3 亿美元的扩建计划",
-  "url": "",
-  "summary": "Lundin Gold（多伦多证交所、纳斯达克斯德哥尔摩交易所：LUG；美国场外交易市场：LUGDF）计划斥资3亿美元（4.28亿加元）扩建其位于厄瓜多尔东南部的Fruta del Norte矿……这篇文章《Lundin Gold批准3亿美元用于Fruta del Norte扩建》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-09T22:15:46Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "d6291723016f453042507db895b7a450",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Lundin Gold approves $300M Fruta del Norte expansion"
- },
- {
-  "title": "伦敦研讨会：养老基金起诉Agnico Eagle",
-  "url": "",
-  "summary": "英国伦敦——经过多年的……加拿大养老基金正在与Agnico Eagle Mines（多伦多证券交易所、纽约证券交易所股票代码：AEM）接洽，以期投资其新兴的关键矿产业务。这篇文章《伦敦研讨会：养老基金向Agnico Eagle抛出橄榄枝》最初发表在《北方矿工》上。",
-  "pub_time": "2026-12-09T22:10:52Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "16d70b36c5fb3eb12675d1f382c751e9",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "London Symposium: Pension funds court Agnico Eagle"
  },
  {
   "title": "伊利诺伊州大豆种植者敦促国会在年底前通过《农业法案》",
