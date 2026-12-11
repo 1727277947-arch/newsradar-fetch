@@ -1,5 +1,125 @@
 [
  {
+  "title": "Reliance 将支付 18 亿美元来结束长达十年的印度天然气争端",
+  "url": "",
+  "summary": "印度信实工业集团周五表示，它已经解决了与印度政府就 KG-D6 海上区块天然气迁移索赔问题的长期争端，并同意向印度支付 18 亿美元（1,637 亿印度卢比），以通过调解解决争端。解决",
+  "pub_time": "2026-12-11T11:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "b842fe5ce7f4d276ca38cb384174bacf",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气"
+  ],
+  "en_title": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute"
+ },
+ {
+  "title": "高盛预计，尽管遭受袭击，海湾石油出口仍将增长",
+  "url": "",
+  "summary": "高盛表示，尽管霍尔木兹海峡及其附近的油轮遭受袭击加剧，但随着油轮船东和海湾出口商继续适应威胁，预计 12 月波斯湾原油出口量将比 11 月有所增加。 “自从伊朗冲突爆发以来",
+  "pub_time": "2026-12-11T10:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "贵金属",
+  "dedup_key": "e1ecae3130fc7ea288ec3f500f96358c",
+  "score": 84,
+  "priority": "P1",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "原油",
+   "出口"
+  ],
+  "en_title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks"
+ },
+ {
+  "title": "中国铁矿石现货交易平台第十二届会员大会在北京召开",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747046.shtml",
+  "summary": "记者 刘亮)由北京铁矿石交易中心(简称“北铁中心”)主办的中国铁矿石现货交易平台第十二届会员大会日前在北京召开",
+  "pub_time": "2026-12-11T10:20:59Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "e1cbad3707f3082b8c4ea8c7160f08c0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "内塔尼亚胡下台后油价暴跌，金价反弹",
+  "url": "",
+  "summary": "(RTTNews) - 由于担心美联储进一步收紧政策，金价在经历 9 月份以来的最大单日跌幅后于周五反弹。",
+  "pub_time": "2026-12-11T10:16:27Z",
+  "source": "Nasdaq商品",
+  "_cat": "贵金属",
+  "dedup_key": "21f9f8d55d2a5244de708173c8371f70",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "原油",
+   "价"
+  ],
+  "en_title": "Gold Rebounds As Oil Prices Slump After Netanyahu's Exit"
+ },
+ {
+  "title": "一图看懂：全球新船订单涌向中国，国产钢铁托底高端造船",
+  "url": "https://news.mysteel.com/a/26121118/429515537DCA2081.html",
+  "summary": "",
+  "pub_time": "2026-12-11T10:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "f845c3b7257fb5a9ade5a05d616bc3f8",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "每日钢市：铁矿石主力合约创4年新低，钢价趋弱运行",
   "url": "https://news.mysteel.com/a/26121118/BE7A16E08938F042.html",
   "summary": "",
@@ -19,23 +139,31 @@
   "is_elite": false
  },
  {
-  "title": "《世界和中国能源展望2060（2027年版）》在京发布",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747012.shtml",
-  "summary": "12月10日，由中国石化集团经济技术研究院有限公司主办的“能源展望2060系列报告发布会暨2027能源化工产业发展论坛”在北京举行。论坛以“安全筑基变革赋能”为主题，发布《世界和中国能源展望2060(2027年版)》《2027中国能源化工产业发展报告》等系列研究成果。这是中国石化连续第9年举办能源化工产业发展论坛暨系列报告发布会，已成为促进合作与学术交流、凝聚行业共识的重要平台，为行业把握发展方向、培育新质生产力提供了重要指引。中国石化副总经理、股份公司总裁万涛致欢迎辞，中国石油和化学工业联合会副会长李彬出席并致辞",
-  "pub_time": "2026-12-11T09:38:39Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "1795715634695175f718db33da20094d",
-  "score": 80,
+  "title": "美国和以色列政治转变导致油价暴跌",
+  "url": "",
+  "summary": "(RTTNews) - 周五油价下跌约 5%，强劲的供应前景盖过了对中东油轮袭击事件增多的担忧。美国和以色列的政治事态发展也引发​​了伊朗冲突缓和的希望。",
+  "pub_time": "2026-12-11T09:55:50Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "b7cc50048acd4418065ea20ef41c12d2",
+  "score": 84,
   "priority": "P1",
-  "topic": "国内/大宗商品",
+  "topic": "能源",
   "tags": [
+   "能源",
    "大宗商品",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
   ],
-  "is_elite": false
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价"
+  ],
+  "en_title": "Oil Prices Slump Amid Political Shifts In US And Israel"
  },
  {
   "title": "到2032年，数据中心蓬勃发展可能使德克萨斯州的电力需求增加两倍",
@@ -1284,32 +1412,6 @@
   "en_title": "US backs studies for Congo copper-cobalt refinery"
  },
  {
-  "title": "美国人更担心取暖费而不是圣诞礼物",
-  "url": "",
-  "summary": "由于伊朗战争引发的能源价格冲击继续挤压家庭预算，今年圣诞节，保持灯火通明和房屋温暖已成为美国人比购买礼物更重要的财务问题。根据路透社/益普索 (Reuters/Ipsos) 的一项新民意调查，39% 的美国人表示供暖和电力",
-  "pub_time": "2026-12-10T16:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "3739468c3419ff17322ee86b0fc80e0d",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "锡"
-  ],
-  "en_title": "Americans Are More Worried About Heating Bills Than Christmas Gifts"
- },
- {
   "title": "2026年12月11日大连豆粕期货高开收跌",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/11/0519940466.shtml",
   "summary": "",
@@ -2361,7 +2463,7 @@
  },
  {
   "title": "Mysteel晚餐：宝钢1月出厂价平盘，五大钢材品种供需双降",
-  "url": "https://news.mysteel.com/a/26121017/A80210C45319FE8B.html",
+  "url": "https://news.mysteel.com/a/26121017/F77E0F1A1610D8BA.html",
   "summary": "",
   "pub_time": "2026-12-10T09:00:00Z",
   "source": "上海钢联Mysteel",
@@ -3606,31 +3708,5 @@
    "粮油首页"
   ],
   "is_elite": false
- },
- {
-  "title": "美联储决定前收益率下跌，金价小幅走高",
-  "url": "",
-  "summary": "(RTTNews) - 周三金价走高，因投资者等待美联储今年最后一次会议的结果以及周四的美国消费者物价指数数据，以寻找央行 2027 年政策路径的线索。",
-  "pub_time": "2026-12-09T10:16:27Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "78c5484c8f5761cc0ce78d7a8bdfbf25",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Gold Edges Higher As Yields Dip Ahead Of Fed Decision"
  }
 ]
