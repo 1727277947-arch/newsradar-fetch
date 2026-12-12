@@ -437,6 +437,25 @@
   "en_title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions"
  },
  {
+  "title": "【独家】粮食产量公布，小麦利好不足",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/12/0629663496.shtml",
+  "summary": "",
+  "pub_time": "2026-12-11T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "3ed406223eec32204d46ce925f45d02c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月12日辽宁豆粕价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/12/5137980778.shtml",
   "summary": "",
@@ -2728,25 +2747,6 @@
   "is_elite": false
  },
  {
-  "title": "美国小麦上涨，因俄乌冲突担忧",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/11/1416770770.shtml",
-  "summary": "",
-  "pub_time": "2026-12-10T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "22fbe64a4f418904afcc18ceb64b028b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "CBOT小麦微涨，受空头回补支持",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/11/0103949486.shtml",
   "summary": "",
@@ -2918,6 +2918,25 @@
   "is_elite": false
  },
  {
+  "title": "美国小麦上涨，因俄乌冲突担忧",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/11/1416770770.shtml",
+  "summary": "",
+  "pub_time": "2026-12-10T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "22fbe64a4f418904afcc18ceb64b028b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "必和必拓在智利斯彭斯铜矿获得劳工协议",
   "url": "",
   "summary": "超过 500 名主管将签订一份为期三年的合同，其中包括签约奖金和无息融资。",
@@ -3050,44 +3069,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "5f6ae386349ef4f66177d87d575c5b52",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "有色持仓日报：沪铝跌1.65%，国泰君安增持超1万手空单",
-  "url": "https://news.mysteel.com/a/26121016/60BC3C21EC194CEC.html",
-  "summary": "",
-  "pub_time": "2026-12-10T08:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a5d2c8be0279a811cb582e81c8a29ac0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "黑色持仓日报：期螺跌破3000，高盛期货增持近2.6万手空单",
-  "url": "https://news.mysteel.com/a/26121015/C5E6C51E5D0833ED.html",
-  "summary": "",
-  "pub_time": "2026-12-10T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "78915c45eb02afaadf6c4068ef12cbb8",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
