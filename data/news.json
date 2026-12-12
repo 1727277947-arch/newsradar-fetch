@@ -19,9 +19,9 @@
   "is_elite": false
  },
  {
-  "title": "The Harsh Economics Behind Venezuela’s Oil Comeback",
+  "title": "委内瑞拉石油复苏背后的严峻经济形势",
   "url": "",
-  "summary": "Judging by the number of oil deals signed in Caracas lately and the headlines announcing active appetite for Venezuelan heavy crude on the US Gulf Coast, a much-talked-about return to 2 million b/d production might sound within reach for the Latin American producer. The picture at Venezuela’s ports",
+  "summary": "从最近在加拉加斯签署的石油交易数量，以及有关美国墨西哥湾沿岸对委内瑞拉重质原油需求旺盛的头条新闻来看，备受瞩目的产量恢复至200万桶/日的水平似乎对这家拉美产油国来说近在咫尺。委内瑞拉港口的情况",
   "pub_time": "2026-12-11T23:00:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -45,9 +45,9 @@
   "en_title": "The Harsh Economics Behind Venezuela’s Oil Comeback"
  },
  {
-  "title": "Will America's New Permitting Law Actually Lower Your Power Bill?",
+  "title": "美国的《新许可法》真的能降低您的电费吗？",
   "url": "",
-  "summary": "The United States has just enacted a major permitting reform law designed to cut the red tape and speed up energy project development around the country. The bipartisan bill aims to address problematically long and complex bureaucratic processings, lowering costs and easing the way for much-needed d",
+  "summary": "美国刚刚颁布了一项重大的许可审批改革法案，旨在削减繁文缛节，加快全国各地能源项目的开发。这项两党共同提出的法案旨在解决官僚流程冗长复杂的问题，降低成本，为迫切需要的……铺平道路。",
   "pub_time": "2026-12-11T22:00:00Z",
   "source": "Oilprice.com",
   "_cat": "基本金属",
@@ -176,7 +176,7 @@
  {
   "title": "Iamgold 使 Côté 黄金储备增加近一倍",
   "url": "",
-  "summary": "Proven and probable reserves increased 93% to 13.6 million oz. gold, giving the mine a projected 35-year life.",
+  "summary": "探明和推断储量增加了93%，达到1360万盎司黄金，使该矿山的预计开采寿命达到35年。",
   "pub_time": "2026-12-11T19:38:00Z",
   "source": "Mining.com",
   "_cat": "贵金属",
@@ -229,7 +229,7 @@
  {
   "title": "德克萨斯州动用应急基金购买 5 亿美元黄金",
   "url": "",
-  "summary": "“Texas needs insurance, and this gold will help protect Texans as the currency is debased,” Comptroller said.",
+  "summary": "“德克萨斯州需要保险，随着货币贬值，这批黄金将有助于保护德克萨斯州人民。”审计长表示。",
   "pub_time": "2026-12-11T19:22:00Z",
   "source": "Mining.com",
   "_cat": "贵金属",
@@ -251,6 +251,32 @@
    "黄金"
   ],
   "en_title": "Texas taps rainy-day fund for $500M gold buy"
+ },
+ {
+  "title": "USGBC 强调美国玉米在埃及不断增长的饲料和淀粉工业中的机会",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-11T19:02:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "7daa64518ebdcb3224d1dd71130792e0",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "玉米"
+  ],
+  "en_title": "USGBC Highlights U.S. Corn Opportunities in Egypt’s Growing Feed and Starch Industries"
  },
  {
   "title": "旨在释放美国能源潜力的新法律的内部内容",
@@ -2023,6 +2049,32 @@
   "en_title": "Gold Slumps As Fed Signals More Rate Hikes While U.S.-Iran Standoff Intensifies"
  },
  {
+  "title": "NCGA 祝贺布朗、曼担任众议院农业委员会领导职务",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-10T17:36:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "4d50fe5c53bc86d8452f8a54cb91760a",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铅"
+  ],
+  "en_title": "NCGA Congratulates Brown, Mann on House Agriculture Committee Leadership Roles"
+ },
+ {
   "title": "仔细审视 Troilus 和日立 3.16 亿美元的交易",
   "url": "",
   "summary": "该协议围绕 Troilus 在魁北克的金铜项目，该公司计划于 2027 年开始建设。",
@@ -3036,44 +3088,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "78915c45eb02afaadf6c4068ef12cbb8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "金银深陷“资本争夺战”？法巴：FED转鸽会迅速反弹，黄金长期剑指1万美元！",
-  "url": "https://news.mysteel.com/a/26121014/E2865127663431EC.html",
-  "summary": "",
-  "pub_time": "2026-12-10T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "ab6e22508ef584317c23a5aec02b9931",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "【新华财经】上海钢联厉呈斌：预计2027年铜冶炼加工费仍在负值区间震荡",
-  "url": "https://news.mysteel.com/a/26121014/0061ADB05A6AECC6.html",
-  "summary": "",
-  "pub_time": "2026-12-10T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "1c7f7be005ee94723cc81f3868bb65d7",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
