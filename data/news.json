@@ -1,36 +1,17 @@
 [
  {
-  "title": "全球首艘11.4万吨阿芙拉型甲醇双燃料油船在扬州首航出境",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747486.shtml",
-  "summary": "徐珊珊 杨庆林)12月12日，由我国自主研发建造的全球首艘11.4万吨阿芙拉型甲醇双燃料油船“赋能北京”轮，从扬州中远海运重工有限公司码头启航前往韩国，开启首航之旅",
-  "pub_time": "2026-12-12T09:36:53Z",
+  "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
+  "summary": "记者 王妮娜)12月12日，黑龙江省对俄农业产业协会第二届第四次理事会在哈尔滨召开。记者从会上获悉，该协会成立十三年来，会员企业已发展至122家，与俄方共同种植面积达1000多万亩，累计回运大豆1500多万吨，为保障国家粮食安全、推动黑龙江对俄农业合作高质量发展作出积极贡献",
+  "pub_time": "2026-12-12T14:32:17Z",
   "source": "中国新闻网-财经",
   "_cn": true,
-  "dedup_key": "3cd6764f36193ecd9061d3ccef2f599d",
+  "dedup_key": "5cc6cba02709337866afd01b64fe222f",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/财经",
+  "topic": "国内/大宗商品",
   "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
-  "title": "太锡铁路河北段进入铺轨施工阶段",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747468.shtml",
-  "summary": "艾广德 董策 国为民)12月12日，在太锡铁路塞北管理区站外，随着铺轨机组将首对500米长钢轨平稳精准铺设在道床上，太锡铁路河北段正式进入铺轨施工阶段",
-  "pub_time": "2026-12-12T09:28:23Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "e9180e519ee67c349fef385f6bdb3668",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
+   "大宗商品",
    "中文",
    "国内",
    "中国新闻网-财经"
@@ -2992,58 +2973,5 @@
    "粮油首页"
   ],
   "is_elite": false
- },
- {
-  "title": "必和必拓在智利斯彭斯铜矿获得劳工协议",
-  "url": "",
-  "summary": "超过 500 名主管将签订一份为期三年的合同，其中包括签约奖金和无息融资。",
-  "pub_time": "2026-12-10T12:12:48Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "91a7b5569945f47af50bf894874e8783",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "BHP secures labour deal at Chile’s Spence copper mine"
- },
- {
-  "title": "普京希望将俄罗斯煤矿改造成数据中心，赋予其第二次生命",
-  "url": "",
-  "summary": "西伯利亚丰富的能源供应和寒冷的气候可以让莫斯科在发展人工智能中心方面占据优势。",
-  "pub_time": "2026-12-10T11:53:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "23a065067d6099f7cd50a2d9cf7cd134",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡",
-   "煤炭"
-  ],
-  "en_title": "Putin eyes second life for Russian coal mines as data centres"
  }
 ]
