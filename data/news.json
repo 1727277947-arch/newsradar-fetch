@@ -1161,44 +1161,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月12日河北邯郸新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/12/3138503915.shtml",
-  "summary": "",
-  "pub_time": "2026-12-11T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "d4c438980e7157bca39b494ce6914446",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月12日山东菏泽新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/12/3124431017.shtml",
-  "summary": "",
-  "pub_time": "2026-12-11T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "8a0114d5b47be64be9311d2bd71462d5",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月12日河南省商丘永城新季大豆价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/12/1152991396.shtml",
   "summary": "",
@@ -1408,6 +1370,44 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月12日河北邯郸新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/12/3138503915.shtml",
+  "summary": "",
+  "pub_time": "2026-12-11T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "deefa5569f19d6b6684a44e8552ac9d2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月12日山东菏泽新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/12/3124431017.shtml",
+  "summary": "",
+  "pub_time": "2026-12-11T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "7152cbae4ee66482acccbf71774a08c0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月12日内蒙古通辽新季玉米价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/12/3111769400.shtml",
   "summary": "",
@@ -1536,58 +1536,5 @@
    "黄金"
   ],
   "en_title": "Gold could rebound 20% in 2027: World Gold Council"
- },
- {
-  "title": "铜矿钻探：Pecoy 在秘鲁以 7.27 亿钻探领先",
-  "url": "",
-  "summary": "12 月铜图表上的两个最长截距均为 0.3% 铜品位。 Pecoy Copper (TSXV: PCU) 在南部的同名项目中获得第一名...《Copper Drill Down：Pecoy 在秘鲁以 7.27m 的命中率领先》一文首先出现在《The Northern Miner》上。",
-  "pub_time": "2026-12-11T14:05:14Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "e545c09b13f425f09dcf9df38ba314f1",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "铅"
-  ],
-  "en_title": "Copper Drill Down: Pecoy leads with 727m hit in Peru"
- },
- {
-  "title": "黄金深入研究：一米丰富的米将 Goldsky 放在第一位",
-  "url": "",
-  "summary": "Goldsky Resources (TSXV: GSKR) 凭借其位于芬兰北部的 Rajapalot 金钴项目的填补漏洞，引领 12 月份黄金走势。 PAL0433 洞深达 12.6 米... 黄金钻探：一米丰富的金矿首次出现在《北方矿工》上。",
-  "pub_time": "2026-12-11T13:00:56Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "538e12dc58eb55836a85099113e66538",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Gold Drill Down: One rich metre puts Goldsky first"
  }
 ]
