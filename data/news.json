@@ -1,5 +1,30 @@
 [
  {
+  "title": "埃克森美孚在圭亚那的日产量达到110万桶，但其最新区块的命运尚不明朗",
+  "url": "",
+  "summary": "埃克森美孚已获得其在圭亚那运营的Stabroek区块旁边的海上油田区块的控制权，在该区块，由这家美国超级巨头牵头的财团已将原油产量提高至每天110万桶。然而，邻国委内瑞拉对埃克森美孚和圭亚那在该地区钻井的权利提出异议。",
+  "pub_time": "2026-12-13T22:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "947af6d4b2bd8d2eb6250d3e92c84d81",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源"
+  ],
+  "en_title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo"
+ },
+ {
   "title": "德国可再生能源繁荣进入关键新阶段",
   "url": "",
   "summary": "在经历了二十多年的可再生能源增长和脱碳成功之后，德国为其可再生能源行业制定了雄心勃勃的计划。政府计划继续提供财政激励措施，鼓励私人投资该行业，预计这将有助于加速发展",
@@ -71,25 +96,6 @@
   "source": "中国新闻网-财经",
   "_cn": true,
   "dedup_key": "530ce7b2b5678fcd508f47ce0696d444",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
-  "title": "中国光谷着力培育技术经理人 加速科技成果转化",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747899.shtml",
-  "summary": "卢琪 陈亚菲)《东湖高新区关于加快培育发展技术经理人队伍的若干措施》(下称“专项政策”)13日发布，以“真金白银”“制度松绑”培育技术经理人，加速科技成果转化。当日，光谷(湖北)技术经理人事务所揭牌，“汉链全球·中部技术经理人国际合作”、光谷首期技术经理人培训班同步启动",
-  "pub_time": "2026-12-13T09:54:53Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "42d70afbe44e57ab6b4e0e1791fd6fee",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -710,213 +716,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "委内瑞拉石油复苏背后的严峻经济形势",
-  "url": "",
-  "summary": "从最近在加拉加斯签署的石油交易数量，以及有关美国墨西哥湾沿岸对委内瑞拉重质原油需求旺盛的头条新闻来看，备受瞩目的产量恢复至200万桶/日的水平似乎对这家拉美产油国来说近在咫尺。委内瑞拉港口的情况",
-  "pub_time": "2026-12-11T23:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "ca7f3a916295f3dfb6b50202ce0f4a43",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "The Harsh Economics Behind Venezuela’s Oil Comeback"
- },
- {
-  "title": "美国的《新许可法》真的能降低您的电费吗？",
-  "url": "",
-  "summary": "美国刚刚颁布了一项重大的许可审批改革法案，旨在削减繁文缛节，加快全国各地能源项目的开发。这项两党共同提出的法案旨在解决官僚流程冗长复杂的问题，降低成本，为迫切需要的……铺平道路。",
-  "pub_time": "2026-12-11T22:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "fe6d0763c739127e94b250e3c36462d0",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡"
-  ],
-  "en_title": "Will America's New Permitting Law Actually Lower Your Power Bill?"
- },
- {
-  "title": "Iamgold 使 Côté 黄金储备增加近一倍",
-  "url": "",
-  "summary": "Iamgold（多伦多证券交易所股票代码：IMG，纽约证券交易所股票代码：IAG）已将其位于安大略省北部的 Côté 矿的黄金储量增加了近一倍，并将其预计寿命延长至 2061 年。",
-  "pub_time": "2026-12-11T21:40:00Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "a8840d823f6cbd35c7e6559790bbb907",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Iamgold nearly doubles Côté gold reserves"
- },
- {
-  "title": "伦敦研讨会：敦促渥太华建设 BC 冶炼厂",
-  "url": "",
-  "summary": "伦敦 — — 加拿大应该建立一家公私合营企业，甚至一家国有公司，在不列颠哥伦比亚省建造一座铜冶炼厂，减少对西方的依赖……伦敦后研讨会：渥太华敦促建设不列颠哥伦比亚省冶炼厂，首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-11T21:35:32Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "a6dcf9c58ee9ab6330dd80a2622c9ec3",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "London Symposium: Ottawa urged to build BC smelter"
- },
- {
-  "title": "德克萨斯州动用应急基金购买 5 亿美元黄金",
-  "url": "",
-  "summary": "德克萨斯州已从其应急基金中支出近 5 亿美元（7.19 亿加元）购买金条，以实现投资多元化。购买超过 133,000 枚……《德克萨斯州邮报》利用应急基金购买 5 亿美元黄金的消息首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-11T21:30:20Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "a043477cca72350b9ccc1ee2103d74a9",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Texas taps rainy-day fund for $500M gold buy"
- },
- {
-  "title": "中东停战带来新的乐观情绪，原油暴跌",
-  "url": "",
-  "summary": "(RTTNews) - 在美国民主党推动结束美伊战争的决议后，能源市场对中东冲突休战的乐观情绪浮现，周五原油价格直线下跌。此外，以色列换岗引发期待",
-  "pub_time": "2026-12-11T19:39:20Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "4f40c0dc6ca49de46094b868c15a7ebe",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Crude Oil Nosedives Amid Fresh Optimism On Middle East Truce"
- },
- {
-  "title": "Iamgold 使 Côté 黄金储备增加近一倍",
-  "url": "",
-  "summary": "探明和推断储量增加了93%，达到1360万盎司黄金，使该矿山的预计开采寿命达到35年。",
-  "pub_time": "2026-12-11T19:38:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "543d7858fcc5d24ce954e773e16ea494",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Iamgold nearly doubles Côté gold reserves"
- },
- {
-  "title": "价格暴跌之际，美国石油钻探规模不断增加",
-  "url": "",
-  "summary": "英国竞争监管机构发现利润增加，而且一些加油站因为可以而更加简单地向驾车者收取费用，因此英国燃料零售商面临着降低汽油和柴油价格的要求。财政大臣约翰·希利周五告诉零售商“降低价格，",
-  "pub_time": "2026-12-11T19:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "7fc82bbd45b8f906a5bf1d06d29fd2eb",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价"
-  ],
-  "en_title": "U.S. Oil Drilling Inches Up Just as Prices Crash"
  }
 ]
