@@ -553,6 +553,25 @@
   "is_elite": false
  },
  {
+  "title": "嘉宾预告丨郭君发布大宗商品行业数据和AI生产力双中心",
+  "url": "https://news.mysteel.com/a/26121220/709F6F18D0FDFEA6.html",
+  "summary": "",
+  "pub_time": "2026-12-12T12:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "708f8680bf4f2d5a87ed8eded3f2ec29",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "每日钢市：螺纹钢周跌33元，供需双弱，钢价或偏弱运行",
   "url": "https://news.mysteel.com/a/26121217/297304AC60EEE8C1.html",
   "summary": "",
@@ -823,32 +842,6 @@
    "黄金"
   ],
   "en_title": "Texas taps rainy-day fund for $500M gold buy"
- },
- {
-  "title": "USGBC 强调美国玉米在埃及不断增长的饲料和淀粉工业中的机会",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-11T19:02:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "7daa64518ebdcb3224d1dd71130792e0",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "玉米"
-  ],
-  "en_title": "USGBC Highlights U.S. Corn Opportunities in Egypt’s Growing Feed and Starch Industries"
  },
  {
   "title": "旨在释放美国能源潜力的新法律的内部内容",
@@ -1852,25 +1845,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "f4f8f6eb6ca21af010a5edc35d925ee9",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "高盛：预计原油油轮运费率将继续回落，但2027年仍将保持在历史平均水平两倍以上",
-  "url": "https://news.mysteel.com/a/26121114/4DBFAC7608BEE85C.html",
-  "summary": "",
-  "pub_time": "2026-12-11T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "8228e2908b1c03f68cdc71c61137ae53",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
