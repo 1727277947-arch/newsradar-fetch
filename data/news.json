@@ -1,5 +1,24 @@
 [
  {
+  "title": "中国光谷着力培育技术经理人 加速科技成果转化",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747899.shtml",
+  "summary": "卢琪 陈亚菲)《东湖高新区关于加快培育发展技术经理人队伍的若干措施》(下称“专项政策”)13日发布，以“真金白银”“制度松绑”培育技术经理人，加速科技成果转化。当日，光谷(湖北)技术经理人事务所揭牌，“汉链全球·中部技术经理人国际合作”、光谷首期技术经理人培训班同步启动",
+  "pub_time": "2026-12-13T09:54:53Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "42d70afbe44e57ab6b4e0e1791fd6fee",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "（乡村行·看振兴）福建泰宁建成种子加工共享平台 制种产业补链升级",
   "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747844.shtml",
   "summary": "熊明欢)近日，在福建省泰宁县朱口镇神后垅，县级种子加工共享平台车间机器轰鸣，收购、加工包装、仓储等功能区全线运转。这座共享平台，正为当地水稻制种产业补齐加工仓储短板，推动种业全链条升级",
@@ -863,6 +882,32 @@
   "en_title": "Texas taps rainy-day fund for $500M gold buy"
  },
  {
+  "title": "USGBC 强调美国玉米在埃及不断增长的饲料和淀粉工业中的机会",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-11T19:02:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "7daa64518ebdcb3224d1dd71130792e0",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "玉米"
+  ],
+  "en_title": "USGBC Highlights U.S. Corn Opportunities in Egypt’s Growing Feed and Starch Industries"
+ },
+ {
   "title": "旨在释放美国能源潜力的新法律的内部内容",
   "url": "",
   "summary": "多年来，美国一直在努力解决一个几乎影响其能源行业各个领域的问题。公司可以识别具有商业吸引力的项目、获得融资并为其产品建立市场，但在建设之前需要花费数年时间来应对监管流程",
@@ -1558,264 +1603,5 @@
    "镍"
   ],
   "en_title": "Glencore sells New Caledonia nickel stake for just $1"
- },
- {
-  "title": "Great Bear 团队带领法国黄金公司进行 1 亿加元 IPO",
-  "url": "",
-  "summary": "随着欧洲寻求更大的矿产独立性，金罗斯支持的阿基坦金属公司旨在复兴历史悠久的矿区。",
-  "pub_time": "2026-12-11T11:06:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "b1138c8d08a3f4d31b4ed8f293236f7b",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Great Bear team takes French gold play public in C$100M IPO"
- },
- {
-  "title": "阿根廷采矿费上涨给初级企业带来压力",
-  "url": "",
-  "summary": "更高的土地持有成本可能会挤压该国安第斯山脉新兴铜矿和锂矿区的勘探者的压力。",
-  "pub_time": "2026-12-11T10:58:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "89d17a5e364be0fc2bed8818599caa39",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡"
-  ],
-  "en_title": "Argentina’s mining fee hike puts pressure on juniors"
- },
- {
-  "title": "内塔尼亚胡下台后油价暴跌，金价反弹",
-  "url": "",
-  "summary": "(RTTNews) - 由于担心美联储进一步收紧政策，金价在经历 9 月份以来的最大单日跌幅后于周五反弹。",
-  "pub_time": "2026-12-11T10:16:27Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "21f9f8d55d2a5244de708173c8371f70",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "原油",
-   "价"
-  ],
-  "en_title": "Gold Rebounds As Oil Prices Slump After Netanyahu's Exit"
- },
- {
-  "title": "一图看懂：全球新船订单涌向中国，国产钢铁托底高端造船",
-  "url": "https://news.mysteel.com/a/26121118/50D8B5275151BB6F.html",
-  "summary": "",
-  "pub_time": "2026-12-11T10:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "f845c3b7257fb5a9ade5a05d616bc3f8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "每日钢市：铁矿石主力合约创4年新低，钢价趋弱运行",
-  "url": "https://news.mysteel.com/a/26121118/1CDA01EE072EBBA5.html",
-  "summary": "",
-  "pub_time": "2026-12-11T10:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "982a4dc2490eefc464cb3f84fa201b29",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "美国和以色列政治转变导致油价暴跌",
-  "url": "",
-  "summary": "(RTTNews) - 周五油价下跌约 5%，强劲的供应前景盖过了对中东油轮袭击事件增多的担忧。美国和以色列的政治事态发展也引发​​了伊朗冲突缓和的希望。",
-  "pub_time": "2026-12-11T09:55:50Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "b7cc50048acd4418065ea20ef41c12d2",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价"
-  ],
-  "en_title": "Oil Prices Slump Amid Political Shifts In US And Israel"
- },
- {
-  "title": "钢材下游周报：多省谋划储备“六张网”项目",
-  "url": "https://news.mysteel.com/a/26121117/2337301384AE5E0D.html",
-  "summary": "",
-  "pub_time": "2026-12-11T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "ccaeaba2a4d02383e712ca1bf99a9181",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "钢材下游周报：多省谋划储备“六张网”项目，汽车出口首破千万辆",
-  "url": "https://news.mysteel.com/a/26121117/9ACDA0A5AAE249A5.html",
-  "summary": "",
-  "pub_time": "2026-12-11T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c82ddf66640a951ab7ec04d8ac98679e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel晚餐：沙钢中天最新调价，12月建筑企业钢材采购调研",
-  "url": "https://news.mysteel.com/a/26121117/2DC9F6E3F1F23D52.html",
-  "summary": "",
-  "pub_time": "2026-12-11T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "308ba2d4ceb5c933c1349bc3f244b515",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "关键矿产日报：Copper World铜矿开工，宁巴矿业拟建氧化铝厂",
-  "url": "https://news.mysteel.com/a/26121117/57D603FA9CA67289.html",
-  "summary": "",
-  "pub_time": "2026-12-11T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "002744867667052219c6e0ce0092d13b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：七日洞见——黑色金属市场一周热点回顾（12.7-12.11）",
-  "url": "https://news.mysteel.com/a/26121117/836FFBD0BF5892FA.html",
-  "summary": "",
-  "pub_time": "2026-12-11T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "24adf36cfaeaa9b606945185dda9c29c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "国际油价跌至今年8月以来最低水平",
-  "url": "https://news.mysteel.com/a/26121117/721FFD89B7F76D2F.html",
-  "summary": "",
-  "pub_time": "2026-12-11T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "33477fe1359ef77a77d16299cd607066",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/贸易外经",
-  "tags": [
-   "贸易外经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  }
 ]
