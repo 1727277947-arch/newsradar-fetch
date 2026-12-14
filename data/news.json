@@ -1,5 +1,53 @@
 [
  {
+  "title": "10月份酿酒大麦出口量激增，饲料和高粱出口量下降",
+  "url": "",
+  "summary": "10月份，澳大利亚出口大麦286,638吨，高粱69,151吨，其中酿酒大麦出口量有所增加，但高粱和饲料大麦出口量较9月份总额有所下降。",
+  "pub_time": "2026-12-14T04:11:16Z",
+  "source": "GrainCentral",
+  "_cat": "基本金属",
+  "dedup_key": "927425bee813d0ecb544bea47d743bde",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡",
+   "下跌",
+   "大涨",
+   "出口"
+  ],
+  "en_title": "Malting barley exports surge in Oct, feed, sorghum drop"
+ },
+ {
+  "title": "螺纹钢期货下跌，钢价跟随走弱",
+  "url": "https://news.mysteel.com/a/26121412/5542ACDFF8876CC8.html",
+  "summary": "",
+  "pub_time": "2026-12-14T04:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "d466f8b8bb739fc5a71a6c1aabdfb5f7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "CBH 2026 财年盈余达 2.866 亿澳元，粮食收储量创历史新高",
   "url": "",
   "summary": "西澳州的CBH集团报告称，在谷物收购量创下2420万吨的历史新高、出库量达到2230万吨之后，2026财年的调整后盈余为2.866亿澳元。",
@@ -90,25 +138,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：11月16家重点房企销售额环比下降15.7%",
-  "url": "https://news.mysteel.com/a/26121411/ABB2FB946602512C.html",
-  "summary": "",
-  "pub_time": "2026-12-14T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5134985dcdf4c4c69b8ae9dc960f61ff",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel：2026年钢铁年终盘点（十大话题）",
   "url": "https://news.mysteel.com/a/26121411/AB7296E93F71B7C3.html",
   "summary": "",
@@ -121,6 +150,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：11月16家重点房企销售额环比下降15.7%",
+  "url": "https://news.mysteel.com/a/26121411/641236A9DE2C8002.html",
+  "summary": "",
+  "pub_time": "2026-12-14T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "5134985dcdf4c4c69b8ae9dc960f61ff",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -324,25 +372,6 @@
   "en_title": "Daily Market Wire 14 December 2026"
  },
  {
-  "title": "黑色期货早报：全部下跌，多机构料螺纹钢震荡偏弱",
-  "url": "https://news.mysteel.com/a/26121409/D34321BA4862C9D6.html",
-  "summary": "",
-  "pub_time": "2026-12-14T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5126b58668d61be3db816b24401dedba",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel周报：家电原材料价格监测（12.4-12.11）",
   "url": "https://news.mysteel.com/a/26121409/A4FF2B2DC0CB99A2.html",
   "summary": "",
@@ -464,6 +493,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "629c9837114369fe8f8c7333acb7d389",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色期货早报：全部下跌，多机构料螺纹钢震荡偏弱",
+  "url": "https://news.mysteel.com/a/26121409/970C35E066687C4F.html",
+  "summary": "",
+  "pub_time": "2026-12-14T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "5126b58668d61be3db816b24401dedba",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1125,63 +1173,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月13日山东聊城新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/4225786463.shtml",
-  "summary": "",
-  "pub_time": "2026-12-12T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "03b8d099dde2128f9dd7757d976997dc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月13日内蒙古通辽新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/4201226514.shtml",
-  "summary": "",
-  "pub_time": "2026-12-12T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "80b29e20d714ca7c1918fea25a5e2301",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月13日吉林长春新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/4140335638.shtml",
-  "summary": "",
-  "pub_time": "2026-12-12T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "a8e565179b6b32456a923dd91409ccdd",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月13日江苏省徐州地区新季杂花大豆价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/5308759627.shtml",
   "summary": "",
@@ -1289,6 +1280,63 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月13日山东聊城新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/4225786463.shtml",
+  "summary": "",
+  "pub_time": "2026-12-12T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "573aecb882b02f73793b1d8f4049a444",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月13日内蒙古通辽新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/4201226514.shtml",
+  "summary": "",
+  "pub_time": "2026-12-12T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "2bec71fbd293fae79d1b3fab7acfb8e8",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月13日吉林长春新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/4140335638.shtml",
+  "summary": "",
+  "pub_time": "2026-12-12T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "3b76389b66cc8b2a0a788470776865b3",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "粮油首页"
