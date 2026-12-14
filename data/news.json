@@ -1,5 +1,107 @@
 [
  {
+  "title": "欧洲能源危机迫使人们回归化石燃料",
+  "url": "",
+  "summary": "距离 1 月 1 日所有采购禁令生效之前，欧盟还有不到三周的时间获取俄罗斯天然气。德国正在燃烧煤炭和燃油，因为没有足够的风力来为涡轮机提供动力。储存的天然气处于一年中这个时候的历史最低水平，但排放量却很高",
+  "pub_time": "2026-12-14T00:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "df1faf1f68ddda0d08909ef4de77e5fd",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "燃料",
+   "能源"
+  ],
+  "en_title": "Europe’s Energy Crisis Forces a Return to Fossil Fuels"
+ },
+ {
+  "title": "大商所调整焦煤指定厂库标准仓单最大量等事项",
+  "url": "https://news.mysteel.com/a/26121408/05BBBD6BA570F62A.html",
+  "summary": "",
+  "pub_time": "2026-12-14T00:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "b9f76037b9035ec5be7cae2f09f31ce5",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "宁夏钢铁（集团）有限责任公司曹森副董事长莅临上海钢联",
+  "url": "https://news.mysteel.com/a/26121408/865FDA7FE3787399.html",
+  "summary": "",
+  "pub_time": "2026-12-14T00:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "6964c591df9c2722568ff212e5c40f3c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel早读：多部委密集部署明年工作",
+  "url": "https://news.mysteel.com/a/26121407/195A57B5460D74FE.html",
+  "summary": "",
+  "pub_time": "2026-12-13T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "f0593d093b59aaf7672111d744916c11",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel早读：多部委密集部署明年工作，沙钢、永钢最新调价",
+  "url": "https://news.mysteel.com/a/26121407/16D6D3E700BD47D6.html",
+  "summary": "",
+  "pub_time": "2026-12-13T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "325a196c9f0b1a87d63e936303d8bf49",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "埃克森美孚在圭亚那的日产量达到110万桶，但其最新区块的命运尚不明朗",
   "url": "",
   "summary": "埃克森美孚已获得其在圭亚那运营的Stabroek区块旁边的海上油田区块的控制权，在该区块，由这家美国超级巨头牵头的财团已将原油产量提高至每天110万桶。然而，邻国委内瑞拉对埃克森美孚和圭亚那在该地区钻井的权利提出异议。",
@@ -206,7 +308,7 @@
  },
  {
   "title": "Mysteel宏观周报：中央经济工作会议定调2027，国常会强调要靠前发力",
-  "url": "https://news.mysteel.com/a/26121300/28289A0E89EA2C42.html",
+  "url": "https://news.mysteel.com/a/26121300/485AD50BC51EC144.html",
   "summary": "",
   "pub_time": "2026-12-12T16:00:00Z",
   "source": "上海钢联Mysteel",
