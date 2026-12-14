@@ -1,5 +1,95 @@
 [
  {
+  "title": "云南成立林下经济产业创新联盟 国际研讨会同时在西双版纳召开",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748528.shtml",
+  "summary": "柏顺文)14日，云南省林下经济高质量发展暨橡胶林下可可产业发展国际研讨会在西双版纳傣族自治州举行，云南省林下经济产业创新联盟正式成立",
+  "pub_time": "2026-12-14T11:28:52Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "1225ebcd5117f0c8365782919ec4d253",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "伊朗声称又有三艘油轮在霍尔木兹附近触雷",
+  "url": "",
+  "summary": "伊朗海军表示，周一早些时候，三艘油轮在霍尔木兹海峡以东触雷并起火，并补充说，这些油轮当时正在伊朗指定的阻塞点及其附近水域的“禁区”内航行。黎明时分，三艘油轮正在行驶",
+  "pub_time": "2026-12-14T10:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "65f2bb08e0d70aaf180f66a883d19187",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz"
+ },
+ {
+  "title": "美联储鹰派信号导致黄金走低",
+  "url": "",
+  "summary": "(RTTNews) - 由于美联储上周加息并暗示明年进一步收紧政策后的加息预期，周一金价大幅走低。",
+  "pub_time": "2026-12-14T10:10:17Z",
+  "source": "Nasdaq商品",
+  "_cat": "贵金属",
+  "dedup_key": "a1ec146315dd4d0b622841c95d7a225d",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Gold Drifts Lower On Hawkish Fed Signals"
+ },
+ {
+  "title": "Mysteel黑色金属例会：本周钢价或偏弱运行为主",
+  "url": "https://news.mysteel.com/a/26121418/AEB4B2DA05B50F0E.html",
+  "summary": "",
+  "pub_time": "2026-12-14T10:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "612b1679df96eb605a34a56986fc2e4c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "油价企稳于四个月低点上方",
   "url": "",
   "summary": "（RTTNews）——周一，油价小幅上涨。此前，由于对全球供应过剩的担忧加剧，油价上周大幅下挫，接近四个月低点。",
@@ -72,8 +162,27 @@
   "is_elite": false
  },
  {
+  "title": "Mysteel晚餐：中央财办详解明年经济工作，焦炭首轮提涨开启",
+  "url": "https://news.mysteel.com/a/26121417/12FD6A65371F6D30.html",
+  "summary": "",
+  "pub_time": "2026-12-14T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "80b2b09661b758d81d446a44ca4a67a2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "关键矿产日报：山西炼焦煤矿山停产39座，印尼放开镍矿进口",
-  "url": "https://news.mysteel.com/a/26121417/AAE1DE4988336E7D.html",
+  "url": "https://news.mysteel.com/a/26121417/136C8D8DE78F2398.html",
   "summary": "",
   "pub_time": "2026-12-14T09:00:00Z",
   "source": "上海钢联Mysteel",
@@ -852,25 +961,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel早读：多部委密集部署明年工作，沙钢、永钢最新调价",
-  "url": "https://news.mysteel.com/a/26121407/16D6D3E700BD47D6.html",
-  "summary": "",
-  "pub_time": "2026-12-13T23:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "325a196c9f0b1a87d63e936303d8bf49",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "埃克森美孚在圭亚那的日产量达到110万桶，但其最新区块的命运尚不明朗",
   "url": "",
   "summary": "埃克森美孚已获得其在圭亚那运营的Stabroek区块旁边的海上油田区块的控制权，在该区块，由这家美国超级巨头牵头的财团已将原油产量提高至每天110万桶。然而，邻国委内瑞拉对埃克森美孚和圭亚那在该地区钻井的权利提出异议。",
@@ -975,25 +1065,6 @@
    "中文",
    "国内",
    "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月14日大连玉米期货收盘低开收涨",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/0053797262.shtml",
-  "summary": "",
-  "pub_time": "2026-12-13T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "86b033adc7d933ee2b41197c7c1592cc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
   ],
   "is_elite": false
  },
@@ -1397,6 +1468,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月14日大连玉米期货收盘低开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/0053797262.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "4b1b85db44556465af20b5ed31c756c3",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月14日大连玉米期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/3531623855.shtml",
   "summary": "",
@@ -1644,25 +1734,6 @@
    "能源"
   ],
   "en_title": "Spain’s Shift to the Right Could Transform Its Energy Future"
- },
- {
-  "title": "Mysteel宏观周报：中央经济工作会议定调2027，国常会强调要靠前发力",
-  "url": "https://news.mysteel.com/a/26121300/485AD50BC51EC144.html",
-  "summary": "",
-  "pub_time": "2026-12-12T16:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "cca532c81fc11f16599dee529048ce3b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  },
  {
   "title": "2026年12月13日江苏省徐州地区新季杂花大豆价格行情",
@@ -2098,25 +2169,6 @@
    "中文",
    "国内",
    "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "嘉宾预告丨上海钢联CTO郭君将发布大宗商品行业数据和AI生产力双中心",
-  "url": "https://news.mysteel.com/a/26121220/709F6F18D0FDFEA6.html",
-  "summary": "",
-  "pub_time": "2026-12-12T12:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "b39be3508a1ee5b25ce2e3827f32f098",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
   ],
   "is_elite": false
  }
