@@ -121,25 +121,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：焦炭提涨，但黑色系集体走弱？——基于利润挤压与负反馈逻辑的推演",
-  "url": "https://news.mysteel.com/a/26121415/DC1ADE3381FBDA3B.html",
-  "summary": "",
-  "pub_time": "2026-12-14T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "4525e7817db237f459a21bc251c9bb6c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "金鼎煤焦化碳足迹企业标准正式发布暨首单碳标识焦炭产品发运",
   "url": "https://news.mysteel.com/a/26121415/3FF12EC573071834.html",
   "summary": "",
@@ -945,6 +926,44 @@
   "is_elite": false
  },
  {
+  "title": "12月14日进口大豆到国内港口CF及升贴水报价",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/5036954702.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "3b8e38cb86ba241269ac756084c22616",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月14日进口大豆港口分销价持平",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/4832562470.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "3586730df792649cc332cb28db9fab9d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月14日大连大豆期货收盘平开收跌",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/0326145912.shtml",
   "summary": "",
@@ -1002,25 +1021,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月14日大连大豆期货行情早报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/0119827759.shtml",
-  "summary": "",
-  "pub_time": "2026-12-13T16:00:00Z",
-  "source": "粮油大豆",
-  "_cn": true,
-  "dedup_key": "9a0b5c9ad239f06b81913e6e26cfd138",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
   "title": "BAGE：截止12月9日，阿根廷小麦收获进度达到53.9%",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/0520945616.shtml",
   "summary": "",
@@ -1036,6 +1036,120 @@
    "中文",
    "国内",
    "粮油小麦"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月14日进口油菜籽到国内港口CF报价",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/4948562844.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油菜籽",
+  "_cn": true,
+  "dedup_key": "57522da070eeb9959c836737450fe3e0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月14日大连大豆期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/0119827759.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "9798ec6d8394ec77599bf22d3ef65cf7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月14日进口阿根廷豆油及加拿大菜籽油CF报价",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/5341746705.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "a93f239439621ba207d54bcbace6c3ab",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月14马来西亚棕榈油12月船期FOB报价",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/5311585727.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "6e2be0cff1505dd1f0ef3b217adb605d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月14日26度棕榈油国内各港口交货价格上涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/5241899256.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "058ae7e5d4a6a654bfa6bde7b73ffe93",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月14日进口豆油港口交货价格上涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/5206140090.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "944a1be59e41fc2b6af97c1c7173926e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1464,9 +1578,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/5308759627.shtml",
   "summary": "",
   "pub_time": "2026-12-12T16:00:00Z",
-  "source": "粮油大豆",
+  "source": "粮油首页",
   "_cn": true,
-  "dedup_key": "64dd6c179d5aeec4ce65b0a737ad1dc5",
+  "dedup_key": "15064e3387d4f39192a475288f310838",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1474,7 +1588,7 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油大豆"
+   "粮油首页"
   ],
   "is_elite": false
  },
