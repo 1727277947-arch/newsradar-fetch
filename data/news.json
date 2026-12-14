@@ -1,5 +1,96 @@
 [
  {
+  "title": "油价企稳于四个月低点上方",
+  "url": "",
+  "summary": "（RTTNews）——周一，油价小幅上涨。此前，由于对全球供应过剩的担忧加剧，油价上周大幅下挫，接近四个月低点。",
+  "pub_time": "2026-12-14T09:35:37Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "005a816b9cf65d2ff887274d976a37e7",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Oil Steadies Above Four-month Lows"
+ },
+ {
+  "title": "伊拉克誓言留在欧佩克，同时推动提高石油产量",
+  "url": "",
+  "summary": "伊拉克石油部长上周末表示，尽管该国将致力于增加原油出口，但没有退出欧佩克的计划。据彭博社报道，巴希姆·穆罕默德·胡代尔表示：“该组织符合我们的利益，我们将继续留在其旗下。” 该国将继续与……进行谈判。",
+  "pub_time": "2026-12-14T09:15:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "7d2b1e0f075725e6071c087da1bb1fd5",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "产量"
+  ],
+  "en_title": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production"
+ },
+ {
+  "title": "关键矿产日报：山西炼焦煤矿山停产39座",
+  "url": "https://news.mysteel.com/a/26121417/041BAF21A13E62A3.html",
+  "summary": "",
+  "pub_time": "2026-12-14T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "6d1ce937dc84bd7a7be5bb2128198135",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：山西炼焦煤矿山停产39座，印尼放开镍矿进口",
+  "url": "https://news.mysteel.com/a/26121417/AAE1DE4988336E7D.html",
+  "summary": "",
+  "pub_time": "2026-12-14T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "db19e2ee1669d4af4739c24186e6e1c5",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "随着亚洲液化天然气需求下滑，欧洲获得了一条救生索",
   "url": "",
   "summary": "随着最大消费地区的冬季变得温和，且高昂的价格促使人们寻找更便宜的替代品，亚洲对液化天然气的需求正在下降。亚洲需求下降对迫切需要更多天然气的欧洲来说是个好消息。运往东北亚的液化天然气货运量下降了",
@@ -27,7 +118,7 @@
  },
  {
   "title": "韩国对华镀锡板作出反倾销初裁",
-  "url": "https://news.mysteel.com/a/26121416/24447CF7FB03F847.html",
+  "url": "https://news.mysteel.com/a/26121416/F2D9DABC2FF7877A.html",
   "summary": "",
   "pub_time": "2026-12-14T08:00:00Z",
   "source": "上海钢联Mysteel",
@@ -45,51 +136,13 @@
   "is_elite": false
  },
  {
-  "title": "A股收评：小奇迹日，超3700只个股飘红，三大指数集体收涨",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748318.shtml",
-  "summary": "A股收评：小奇迹日，超3700只个股飘红，三大指数集体收涨；汽车、航空、钢铁、农业上涨；半导体、餐饮旅游、银行下跌",
-  "pub_time": "2026-12-14T07:07:06Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "65a8ba22ec4b2c811e802420491f43d8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/金融政策",
-  "tags": [
-   "金融政策",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
-  "title": "有色持仓日报：沪铜跌1.94%，金瑞期货增持超1.5千手多单",
-  "url": "https://news.mysteel.com/a/26121415/4CB0132E7D1B00EC.html",
+  "title": "Mysteel日报：黑色金属期货震荡下跌运行",
+  "url": "https://news.mysteel.com/a/26121416/F0325E8B97EC867C.html",
   "summary": "",
-  "pub_time": "2026-12-14T07:00:00Z",
+  "pub_time": "2026-12-14T08:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "3b66fe16ec6fa6a4a38ff95ec6b2eb17",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "黑色持仓日报：铁矿石跌3.05%，东证期货增持超6千手空单",
-  "url": "https://news.mysteel.com/a/26121415/B45D776ECE78F909.html",
-  "summary": "",
-  "pub_time": "2026-12-14T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "3201eb7935d5f21a1a84cee60b7945b7",
+  "dedup_key": "35e731dc1bfbf7b43450d8d00de0dc41",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -103,12 +156,31 @@
  },
  {
   "title": "一图看懂：2026年钢铁行业十大话题",
-  "url": "https://news.mysteel.com/a/26121415/5CEC522350730AF3.html",
+  "url": "https://news.mysteel.com/a/26121415/49F090A0BC266A9C.html",
   "summary": "",
   "pub_time": "2026-12-14T07:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "1a404a05c52d9cf0b25ac81f2e1b465f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色持仓日报：铁矿石跌3.05%，东证期货增持超6千手空单",
+  "url": "https://news.mysteel.com/a/26121415/0F2DE3DFF809C2BF.html",
+  "summary": "",
+  "pub_time": "2026-12-14T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3201eb7935d5f21a1a84cee60b7945b7",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -133,6 +205,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "有色持仓日报：沪铜跌1.94%，金瑞期货增持超1.5千手多单",
+  "url": "https://news.mysteel.com/a/26121415/03409BAF094BD823.html",
+  "summary": "",
+  "pub_time": "2026-12-14T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3b66fe16ec6fa6a4a38ff95ec6b2eb17",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -374,25 +465,6 @@
   "en_title": "Tulloona farms head late-year listings"
  },
  {
-  "title": "Mysteel午报：钢价弱势下跌，铁矿石期货跌逾2%",
-  "url": "https://news.mysteel.com/a/26121411/52ECE2EE6704145E.html",
-  "summary": "",
-  "pub_time": "2026-12-14T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c51fff19be3b409272ca864450752b62",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年钢铁行业十大话题",
   "url": "https://news.mysteel.com/a/26121411/6AE59B9CCE6264FF.html",
   "summary": "",
@@ -412,18 +484,18 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：11月16家重点房企销售额环比下降15.7%",
-  "url": "https://news.mysteel.com/a/26121411/ABB2FB946602512C.html",
+  "title": "Mysteel午报：钢价弱势下跌，铁矿石期货跌逾2%",
+  "url": "https://news.mysteel.com/a/26121411/74A4EFB4D39F0B34.html",
   "summary": "",
   "pub_time": "2026-12-14T03:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "5134985dcdf4c4c69b8ae9dc960f61ff",
+  "dedup_key": "c51fff19be3b409272ca864450752b62",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/财经",
+  "topic": "国内/大宗商品",
   "tags": [
-   "财经",
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -443,6 +515,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：11月16家重点房企销售额环比下降15.7%",
+  "url": "https://news.mysteel.com/a/26121411/B04B85EF6E2A4CCF.html",
+  "summary": "",
+  "pub_time": "2026-12-14T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "5134985dcdf4c4c69b8ae9dc960f61ff",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -907,25 +998,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月14日大连玉米期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/3531623855.shtml",
-  "summary": "",
-  "pub_time": "2026-12-13T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "4cf1d5251c8d3d2d83f0c68f8d8ac2f9",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
   "title": "12月14日进口大豆到国内港口CF及升贴水报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/5036954702.shtml",
   "summary": "",
@@ -1313,6 +1385,25 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "82f928bfe002f37e80b43e214b648d4f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月14日大连玉米期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/3531623855.shtml",
+  "summary": "",
+  "pub_time": "2026-12-13T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "fd59999f1cbd614bb67a2ca791582ba9",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -2023,25 +2114,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "每日钢市：螺纹钢周跌33元，供需双弱，钢价或偏弱运行",
-  "url": "https://news.mysteel.com/a/26121217/297304AC60EEE8C1.html",
-  "summary": "",
-  "pub_time": "2026-12-12T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c2367aeebcc9738c697e8106c36d54a0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
