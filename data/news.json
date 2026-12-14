@@ -52,6 +52,25 @@
   "en_title": "Tulloona farms head late-year listings"
  },
  {
+  "title": "Mysteel午报：钢价弱势下跌，铁矿石期货跌逾2%",
+  "url": "https://news.mysteel.com/a/26121411/52ECE2EE6704145E.html",
+  "summary": "",
+  "pub_time": "2026-12-14T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "c51fff19be3b409272ca864450752b62",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年钢铁行业十大话题",
   "url": "https://news.mysteel.com/a/26121411/6AE59B9CCE6264FF.html",
   "summary": "",
@@ -121,6 +140,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "伊拉克石油部长：有关伊拉克打算退出欧佩克的说法“毫无依据”",
+  "url": "https://news.mysteel.com/a/26121411/87DDEADF7F93C870.html",
+  "summary": "",
+  "pub_time": "2026-12-14T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "eda71e0901593d9a7e34b278edcefb1b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -1144,25 +1182,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月13日黑龙江七台河新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/4118614732.shtml",
-  "summary": "",
-  "pub_time": "2026-12-12T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "df9cdf867b27353179aaf24087f3eb6a",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月13日江苏省徐州地区新季杂花大豆价格行情",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/5308759627.shtml",
   "summary": "",
@@ -1270,6 +1289,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月13日黑龙江七台河新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/13/4118614732.shtml",
+  "summary": "",
+  "pub_time": "2026-12-12T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "0254861ced2d03fb674d3e9757086dc4",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "粮油首页"
