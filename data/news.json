@@ -1,5 +1,77 @@
 [
  {
+  "title": "有报道称胡塞武装袭击沙特阿拉伯后，油价反弹",
+  "url": "",
+  "summary": "继有最新报道称也门胡塞武装袭击了沙特目标后，原油价格扭转了上周的跌势，部分收复了此前的跌幅。以色列抗议活动的消息现在可能助推本周的上涨行情。截至撰写本文时，布伦特原油的交易价格为每桶 85.71 美元。",
+  "pub_time": "2026-12-14T05:50:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "e181e152d6eef4cfe78a600dc9566d0b",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价"
+  ],
+  "en_title": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia"
+ },
+ {
+  "title": "ACSA、USDA预计澳大利亚棉花产量将超过350万包",
+  "url": "",
+  "summary": "ACSA已将其对目前正在种植的澳大利亚棉花产量的估算上调至350多万包，而美国农业部上周将其估算上调至370万包。",
+  "pub_time": "2026-12-14T05:19:07Z",
+  "source": "GrainCentral",
+  "_cat": "农产品",
+  "dedup_key": "f16761b8f40f3dcdd54cbe532cdaf493",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "棉花"
+  ],
+  "en_title": "ACSA, USDA peg Australian cotton crop at 3.5Mb plus"
+ },
+ {
+  "title": "事关钢铁用水！四部门联合印发文件",
+  "url": "https://news.mysteel.com/a/26121413/D3B17C2460F4448F.html",
+  "summary": "",
+  "pub_time": "2026-12-14T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "f41f9a94d18425b056ecca795da4ceb5",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "10月份酿酒大麦出口量激增，饲料和高粱出口量下降",
   "url": "",
   "summary": "10月份，澳大利亚出口大麦286,638吨，高粱69,151吨，其中酿酒大麦出口量有所增加，但高粱和饲料大麦出口量较9月份总额有所下降。",
