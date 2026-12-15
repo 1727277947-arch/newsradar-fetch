@@ -1,5 +1,50 @@
 [
  {
+  "title": "沪市中期分红已派发超6380亿元",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749193.shtml",
+  "summary": "中新社上海12月15日电 (高志苗)记者15日从上海证券交易所获悉，最新统计显示，543家沪市上市公司2026年中期分红方案(涵盖一季报、中报、三季报)，分红宣告总额超过7400亿元(人民币，下同)。截至15日，已有超过6380亿元“真金白银”落袋，剩余超千亿元正排队上路",
+  "pub_time": "2026-12-15T11:01:16Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "63c29ef458b592cc81baba3a1e7d0931",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "一周内第二艘卡塔尔液化天然气运输船遇袭，海湾航运风险加剧",
+  "url": "",
+  "summary": "油轮船东周二表示，一艘卡塔尔液化天然气运输船在通过霍尔木兹海峡时遭到不明物体袭击而受损。这是卡塔尔液化天然气运输船一周内第二次遭到袭击。由卡塔尔天然气运输公司共同拥有的“Al Kharsaah”号运输船于周一遭到袭击。",
+  "pub_time": "2026-12-15T11:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "6455762a70bb62aa6f904599448a8a00",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "周"
+  ],
+  "en_title": "Second Qatari LNG Tanker Attacked in a Week as Gulf Shipping Risks Mount"
+ },
+ {
   "title": "每日钢市：部分钢厂接受焦炭首轮提涨，钢价跌幅收窄",
   "url": "https://news.mysteel.com/a/26121518/0E0141E7DB85C099.html",
   "summary": "",
@@ -353,25 +398,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "07bf8c406ed113e61dc277a2bd45ae06",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "中钢国际、重庆钢铁人事变动",
-  "url": "https://news.mysteel.com/a/26121514/85E233928DEA63C5.html",
-  "summary": "",
-  "pub_time": "2026-12-15T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d974f09a0545954bf0678a4c88f9c41e",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1644,33 +1670,6 @@
    "铅"
   ],
   "en_title": "Lead dust fears derail Australia’s biggest silver project"
- },
- {
-  "title": "英国燃料零售商因战时油价而受到批评",
-  "url": "",
-  "summary": "英国竞争监管机构表示，伊朗战争期间，超市从燃料中获得的利润增加，但牺牲了驾车者的利益，而驾车者则在油价飙升中“首当其冲”。竞争与市场管理局 (CMA) 发现，自 2017 年以来，燃料零售商扩大了利润",
-  "pub_time": "2026-12-14T17:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "80c3c5970eccdfdb9b0f829ae0fb57d2",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "燃料",
-   "价"
-  ],
-  "en_title": "UK Fuel Retailers Under Fire Over Wartime Pump Prices"
  },
  {
   "title": "分析师最爱：力拓被列为首选金属",
