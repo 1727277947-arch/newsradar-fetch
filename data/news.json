@@ -1,5 +1,142 @@
 [
  {
+  "title": "艾芬豪电气扩大亚利桑那州铜矿勘探范围",
+  "url": "",
+  "summary": "艾芬豪电气（TSX：IE；NYSE-A：IE）在其最初发现的亚利桑那州格里森以南 400 米处发现了高品位铜和金矿化，这支持了……艾芬豪电气扩展亚利桑那州铜矿发现的报道首先出现在《北方矿工》上。",
+  "pub_time": "2026-12-15T14:32:30Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "d3209dbdaf70ab59e32ee243eb1f0d8b",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "铜"
+  ],
+  "en_title": "Ivanhoe Electric extends Arizona copper discovery"
+ },
+ {
+  "title": "中国石化称全球石油需求将于2030年达到峰值",
+  "url": "",
+  "summary": "中国炼油巨头中石化在其年度能源展望中表示，全球石油需求可能在 2030 年之前达到峰值，约为每天 1.056 亿桶。中国石化表示，全球一次能源消费总量将于 2040 年左右达到峰值。",
+  "pub_time": "2026-12-15T14:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "1612a4b9e90f4a8d3b90b64d75f3d234",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "需求"
+  ],
+  "en_title": "China’s Sinopec Says Global Oil Demand Could Peak by 2030"
+ },
+ {
+  "title": "随着燃料危机加深，俄罗斯禁止液化石油气出口",
+  "url": "",
+  "summary": "俄罗斯禁止非生产商出口液化石油气（LPG）四个多月，因为严重的燃料危机耗尽了该国所有汽车燃料来源。俄罗斯政府周二表示，临时禁令有效期至 2027 年 4 月 30 日。 “这里指的是液化石油气",
+  "pub_time": "2026-12-15T13:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "88600e9474e9f98682fee9e733bf4ff2",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "燃料",
+   "出口"
+  ],
+  "en_title": "Russia Bans LPG Exports as Fuel Crisis Deepens"
+ },
+ {
+  "title": "随着西芒杜产量的增加，铁矿石供应过剩将增加近一倍",
+  "url": "",
+  "summary": "中国钢铁产量下降和几内亚出货量增加已将价格推至四年来的最低水平。",
+  "pub_time": "2026-12-15T13:00:00Z",
+  "source": "Mining.com",
+  "_cat": "黑色系",
+  "dedup_key": "c228c9dc19a2c3399d89ebc49f97b39a",
+  "score": 84,
+  "priority": "P1",
+  "topic": "黑色系",
+  "tags": [
+   "黑色系",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "黑色系",
+   "铁矿石",
+   "生铁",
+   "过剩"
+  ],
+  "en_title": "Iron ore glut set to nearly double as Simandou ramps up"
+ },
+ {
+  "title": "随着炼油价格下滑，中国再次增加石油库存",
+  "url": "",
+  "summary": "中国重新开始建立石油库存，11月份可能会向商业和战略储存供应超过200万桶/日的原油，因为其原油进口量激增至战前水平，而炼油厂价格下降了3%。中国炼油厂年均吞吐量1435万桶/日",
+  "pub_time": "2026-12-15T12:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "28bbee27f07bffb8b54ef58e83fd24c9",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "走强",
+   "下滑",
+   "库存"
+  ],
+  "en_title": "China Builds Oil Stocks Again as Refining Rates Slide"
+ },
+ {
   "title": "一周内第二艘卡塔尔液化天然气运输船遇袭，海湾航运风险加剧",
   "url": "",
   "summary": "油轮船东周二表示，一艘卡塔尔液化天然气运输船在通过霍尔木兹海峡时遭到不明物体袭击而受损。这是卡塔尔液化天然气运输船一周内第二次遭到袭击。由卡塔尔天然气运输公司共同拥有的“Al Kharsaah”号运输船于周一遭到袭击。",
@@ -124,6 +261,32 @@
    "价"
   ],
   "en_title": "Oil Prices Hover Near Four-month Lows On Surplus Concerns"
+ },
+ {
+  "title": "Endeavour Mining 将布基纳法索金矿的黄金资源量提升了 50%",
+  "url": "",
+  "summary": "Vindaloo Deeps 可以提高产量并延长矿山寿命，首次储量估计将于 2027 年第一季度发布。",
+  "pub_time": "2026-12-15T09:30:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "32ba839f8d813866da1474d4fe8d1c6a",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Endeavour Mining lifts gold resources 50% at Burkina Faso mine"
  },
  {
   "title": "Mysteel晚餐：7家钢厂发布冬储政策",
@@ -1365,6 +1528,32 @@
   "en_title": "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?"
  },
  {
+  "title": "Dave Walton当选为2027年美国大豆协会主席",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T20:54:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "c2d9bab3004f792175edeacdd3c58638",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "大豆"
+  ],
+  "en_title": "Dave Walton Elected 2027 American Soybean Association President"
+ },
+ {
   "title": "OceanaGold 的目标是从南卡罗来纳州矿井水中回收稀土",
   "url": "",
   "summary": "黄金生产商的目标是将水处理责任转变为可能的关键矿物特许权使用费。",
@@ -1389,6 +1578,33 @@
    "黄金"
   ],
   "en_title": "OceanaGold targets rare earth recovery from South Carolina mine water"
+ },
+ {
+  "title": "研究发现，在免耕大豆田中种植绿肥有助于杂草防治",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T20:01:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "1f1408481e546bcbfd48321e6e8e93c2",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡",
+   "大豆"
+  ],
+  "en_title": "Study Finds Planting Green Can Improve Weed Control in No-Till Soybeans"
  },
  {
   "title": "随着美国与伊朗之间可能出现的地缘政治风险溢价回归，原油价格上涨",
@@ -1442,6 +1658,32 @@
   "en_title": "Iraq’s Kirkuk-Ceyhan Pipeline Faces Fresh Disruption"
  },
  {
+  "title": "USGBC开放2027年国际营销大会的报名通道",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T19:27:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "83e477cb3d29ea09d836b475d71a7cf2",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡"
+  ],
+  "en_title": "USGBC Opens Registration for 2027 International Marketing Conference"
+ },
+ {
   "title": "铜博士发出全球衰退警告",
   "url": "",
   "summary": "投资者经常将铜称为“铜博士”，这种金属拥有博士学位。在经济学中。这是因为其价格变动通常密切跟踪整体经济活动。而且，这是因为金属在我们的基础设施中无处不在，例如建筑、电子和电气领域",
@@ -1468,32 +1710,6 @@
   "en_title": "Dr. Copper Is Flashing a Global Recession Warning"
  },
  {
-  "title": "特朗普希望中国提炼美国石油",
-  "url": "",
-  "summary": "美国总统特朗普周一表示，他希望与中国国家主席习近平达成协议，将美国石油运往中国进行炼制。 “他们建造了一些令人难以置信的炼油厂，我们希望与习主席达成协议，将石油运往中国进行炼油厂和精炼，”T",
-  "pub_time": "2026-12-14T18:54:43Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "fa642683dc9c5c63d11215324b892d36",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Trump Wants China to Refine American Oil"
- },
- {
   "title": "由于担心美国和伊朗可能再次发动袭击引发通胀担忧，金价暴跌",
   "url": "",
   "summary": "(RTTNews) - 金价周一暴跌，因对美国可能重启对伊朗袭击的新担忧引发原油价格大幅上涨，这再次引发了与石油相关的通胀担忧以及美元价值的上涨，从而对金价产生了影响。",
@@ -1518,33 +1734,6 @@
    "黄金"
   ],
   "en_title": "Gold Slumps As Worries Of Possible Renewal Of U.S.-Iran Attacks Spark Inflation Fears"
- },
- {
-  "title": "美国真的停止伊朗石油供应了吗，还是只是重蹈2018年的覆辙？",
-  "url": "",
-  "summary": "对于那些认为自己在圣诞节前夕喝了过量马提尼酒或者可能有一种超生动似曾相识的感觉的人来说，OilPrice.com 可以正式向您保证，您正确地阅读了美国财政部长斯科特·贝森特上周关于伊朗石油出口的评论。他确实做到了",
-  "pub_time": "2026-12-14T18:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "0743b2badb1e428651ec47363ad81627",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "锡"
-  ],
-  "en_title": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018?"
  },
  {
   "title": "铅尘担忧使澳大利亚最大的白银项目脱轨",
