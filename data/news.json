@@ -1,5 +1,219 @@
 [
  {
+  "title": "每日钢市：部分钢厂接受焦炭首轮提涨，钢价跌幅收窄",
+  "url": "https://news.mysteel.com/a/26121518/0E0141E7DB85C099.html",
+  "summary": "",
+  "pub_time": "2026-12-15T10:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "36d71cec926627cbf097ab5bb7122cd1",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "随着整个收益率曲线的收益率下降，黄金价格反弹",
+  "url": "",
+  "summary": "（RTTNews）——周二，金价在上一交易日大幅下跌后小幅走高。",
+  "pub_time": "2026-12-15T09:54:44Z",
+  "source": "Nasdaq商品",
+  "_cat": "贵金属",
+  "dedup_key": "df570c5f4a28388a00a1a408fa229ddf",
+  "score": 84,
+  "priority": "P1",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "下跌"
+  ],
+  "en_title": "Gold Rebounds As Yields Fall Across The Curve"
+ },
+ {
+  "title": "尽管风险日益增加，但油轮仍返回霍尔木兹转运枢纽",
+  "url": "",
+  "summary": "彭博社周二监测的航运数据显示，上周在富查伊拉附近发生袭击事件后停泊在阿拉伯海的油轮已恢复航行，前往位于霍尔木兹海峡外阿曼和阿联酋近海的穿梭运输接驳点。至少有四艘油轮在驶往富查伊拉的途中折返。",
+  "pub_time": "2026-12-15T09:45:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "e2e7eb41883d9bfa9d2c7fa03e71a6f0",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "锡"
+  ],
+  "en_title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks"
+ },
+ {
+  "title": "受供应过剩担忧影响，油价徘徊在四个月低点附近",
+  "url": "",
+  "summary": "（RTTNews）——周二，在波动较大的交易时段，油价下跌，原因是市场关注的焦点转向了全球供应可能增加的局面，此前投资银行和国际能源署预测将出现供应过剩。",
+  "pub_time": "2026-12-15T09:34:25Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "b57b9698b10881e8d324fa0582bff458",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价"
+  ],
+  "en_title": "Oil Prices Hover Near Four-month Lows On Surplus Concerns"
+ },
+ {
+  "title": "Mysteel晚餐：7家钢厂发布冬储政策",
+  "url": "https://news.mysteel.com/a/26121517/7BB53AB68B3BE69A.html",
+  "summary": "",
+  "pub_time": "2026-12-15T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "f2d6ad0a0fabc4f1807724eaaac2e21e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：刚果（金）今年铜产量或超380万吨",
+  "url": "https://news.mysteel.com/a/26121517/619F6301C1EFD2F2.html",
+  "summary": "",
+  "pub_time": "2026-12-15T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "81a5d5c109f8e5a561f47c0656b10c21",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：刚果（金）今年铜产量或超380万吨，LME下调铝借出溢价50%",
+  "url": "https://news.mysteel.com/a/26121517/75BEA5D5F49F6610.html",
+  "summary": "",
+  "pub_time": "2026-12-15T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "c237989ab08e0bda18436da22241edab",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel晚餐：7家钢厂发布冬储政策，11月粗钢日均产量创年内新低",
+  "url": "https://news.mysteel.com/a/26121517/67364662B28A89A1.html",
+  "summary": "",
+  "pub_time": "2026-12-15T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "b28bdaf571226f98f91d6d31dd33afcf",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "唐山：51家碳市场纳入企业完成履约，开展钢铁碳足迹标识认证试点",
+  "url": "https://news.mysteel.com/a/26121517/67A38CA5CD80864B.html",
+  "summary": "",
+  "pub_time": "2026-12-15T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ea5e72321a896106ef9968beba5e3e42",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel日报：黑色金属期货震荡上涨运行",
+  "url": "https://news.mysteel.com/a/26121517/D04661BC6E8B3270.html",
+  "summary": "",
+  "pub_time": "2026-12-15T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "d89484a3a42740ff8b8ff0df79437318",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "冬季需求激增，中国煤炭产量创六个月新高",
   "url": "",
   "summary": "11月份，中国煤炭产量创六个月新高，天然气产量同比增长2.6%，原因是燃煤和燃气发电厂发电量增加以满足冬季需求。上月中国煤矿产量3.96亿吨，环比增长3%，但",
@@ -29,13 +243,51 @@
   "en_title": "China’s Coal Output Hits Six-Month High as Winter Demand Surges"
  },
  {
-  "title": "黑色持仓日报：东证期货增持超5千手焦煤多单",
+  "title": "Mysteel：31个省级电网工商业用户全面入市进度全览（一）",
+  "url": "https://news.mysteel.com/a/26121516/F1641AFAA4387411.html",
+  "summary": "",
+  "pub_time": "2026-12-15T08:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "38181675f12adc5815ff18f0039dbf5d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "巴西对日本等国镀锡镀铬板卷作出反倾销终裁",
+  "url": "https://news.mysteel.com/a/26121516/6766389C72C173EE.html",
+  "summary": "",
+  "pub_time": "2026-12-15T08:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4977173b0434f4a5da1c142ca77ee42e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色持仓日报：焦煤涨2.69%，东证期货增持超5千手多单",
   "url": "https://news.mysteel.com/a/26121516/B6575FB3CD06F063.html",
   "summary": "",
   "pub_time": "2026-12-15T08:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "67f286ffc59dc853bb54a1ef0f41d990",
+  "dedup_key": "5fce2dadcb146bcebd1411f8b52ac794",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -49,31 +301,12 @@
  },
  {
   "title": "有色持仓日报：沪铜跌1.79%，东证期货减持超1.6千手空单",
-  "url": "https://news.mysteel.com/a/26121516/75EA325F5037687F.html",
+  "url": "https://news.mysteel.com/a/26121516/DC985864D30B0DFE.html",
   "summary": "",
   "pub_time": "2026-12-15T08:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "2eb613e6d1da1ca091d71493054507a8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "黑色持仓日报：焦煤涨2.69%，东证期货增持超5千手多单",
-  "url": "https://news.mysteel.com/a/26121516/B04A458184334F00.html",
-  "summary": "",
-  "pub_time": "2026-12-15T08:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5fce2dadcb146bcebd1411f8b52ac794",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -139,25 +372,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "d974f09a0545954bf0678a4c88f9c41e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "河北省冶金行业协会六届三次理事会指出——凝聚建设钢铁强省的磅礴力量",
-  "url": "https://news.mysteel.com/a/26121514/95BB55614D511199.html",
-  "summary": "",
-  "pub_time": "2026-12-15T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "443f1bfeb5b74d78a81f4f405e3575ca",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -335,25 +549,6 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "李向宇当选河南钢铁集团工会主席",
-  "url": "https://news.mysteel.com/a/26121510/C6FE1A551960B584.html",
-  "summary": "",
-  "pub_time": "2026-12-15T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "70a1d927d5efa1b038d36195638879d6",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -726,7 +921,7 @@
  },
  {
   "title": "Mysteel早读：唐山钢坯跌破2800元，山西炼焦煤矿山停产39座",
-  "url": "https://news.mysteel.com/a/26121507/71F5CDDBD12A761F.html",
+  "url": "https://news.mysteel.com/a/26121507/95DDBAF58AD9A98B.html",
   "summary": "",
   "pub_time": "2026-12-14T23:00:00Z",
   "source": "上海钢联Mysteel",
@@ -1163,6 +1358,32 @@
   "en_title": "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?"
  },
  {
+  "title": "Dave Walton当选为2027年美国大豆协会主席",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T20:54:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "c2d9bab3004f792175edeacdd3c58638",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "大豆"
+  ],
+  "en_title": "Dave Walton Elected 2027 American Soybean Association President"
+ },
+ {
   "title": "OceanaGold 的目标是从南卡罗来纳州矿井水中回收稀土",
   "url": "",
   "summary": "黄金生产商的目标是将水处理责任转变为可能的关键矿物特许权使用费。",
@@ -1187,6 +1408,33 @@
    "黄金"
   ],
   "en_title": "OceanaGold targets rare earth recovery from South Carolina mine water"
+ },
+ {
+  "title": "研究发现，在免耕大豆田中种植绿肥有助于杂草防治",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T20:01:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "1f1408481e546bcbfd48321e6e8e93c2",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡",
+   "大豆"
+  ],
+  "en_title": "Study Finds Planting Green Can Improve Weed Control in No-Till Soybeans"
  },
  {
   "title": "随着美国与伊朗之间可能出现的地缘政治风险溢价回归，原油价格上涨",
@@ -1238,6 +1486,32 @@
    "能源"
   ],
   "en_title": "Iraq’s Kirkuk-Ceyhan Pipeline Faces Fresh Disruption"
+ },
+ {
+  "title": "USGBC开放2027年国际营销大会的报名通道",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T19:27:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "83e477cb3d29ea09d836b475d71a7cf2",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡"
+  ],
+  "en_title": "USGBC Opens Registration for 2027 International Marketing Conference"
  },
  {
   "title": "铜博士发出全球衰退警告",
@@ -1426,32 +1700,6 @@
   "en_title": "Analyst Favorites: Rio Tinto Ranks As a Top Metals Pick"
  },
  {
-  "title": "英国称俄罗斯六月针对其能源部门进行网络攻击",
-  "url": "",
-  "summary": "英国周一对俄罗斯联邦安全局 (FSB) Center 16 进行了制裁，英国称该分会“几乎肯定是 6 月份针对英国能源部门的攻击性网络攻击的幕后黑手，这是俄罗斯政府首次针对英国发起此类攻击”。英国与波兰一起，",
-  "pub_time": "2026-12-14T16:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "67b3e650e676db7ea3daa8ea9d0a7942",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "能源"
-  ],
-  "en_title": "UK Says Russia Targeted Its Energy Sector in Cyber Attack in June"
- },
- {
   "title": "2026年12月15日大连豆粕期货低开收跌",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/0409915906.shtml",
   "summary": "",
@@ -1535,25 +1783,6 @@
   "source": "粮油玉米",
   "_cn": true,
   "dedup_key": "927550b2d4ee40d879826fb254552537",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月15日大连玉米期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/2951615113.shtml",
-  "summary": "",
-  "pub_time": "2026-12-14T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "72d06ec4e9d10327e3d5b94f030f12b6",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -2034,6 +2263,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月15日大连玉米期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/2951615113.shtml",
+  "summary": "",
+  "pub_time": "2026-12-14T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "da90c0fb3bbeb24a76e136ad7119b25b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "粮油首页"
@@ -3018,25 +3266,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "12月14马来西亚棕榈油12月船期FOB报价",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/14/5311585727.shtml",
-  "summary": "",
-  "pub_time": "2026-12-13T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "6e2be0cff1505dd1f0ef3b217adb605d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "粮油首页"
