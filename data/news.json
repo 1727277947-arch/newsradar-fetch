@@ -209,25 +209,6 @@
   "is_elite": false
  },
  {
-  "title": "驰援甘肃会宁，拼多多首批防寒安置物资已紧急发往灾区",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749460.shtml",
-  "summary": "12月14日，甘肃省白银市会宁县发生5.8级地震，造成人员伤亡和部分房屋倒损。当地天气寒冷，降雪持续，受灾群众临时安置和防寒保暖面临紧迫压力",
-  "pub_time": "2026-12-16T01:55:31Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "de8295c454cab9cba5f8a3e1b600f236",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
   "title": "中粮集团将就澳大利亚证券交易所小麦期货操纵案支付 1500 万美元",
   "url": "",
   "summary": "中粮集团的两家实体将因故意影响澳大利亚证券交易所交易的小麦期货合约的每日结算价格而支付总计 1500 万美元的罚款。",
@@ -2533,32 +2514,6 @@
   "en_title": "Argentina raises mining fees 33% for 2027"
  },
  {
-  "title": "Dave Walton当选为2027年美国大豆协会主席",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-14T20:54:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "c2d9bab3004f792175edeacdd3c58638",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "大豆"
-  ],
-  "en_title": "Dave Walton Elected 2027 American Soybean Association President"
- },
- {
   "title": "OceanaGold 的目标是从南卡罗来纳州矿井水中回收稀土",
   "url": "",
   "summary": "黄金生产商的目标是将水处理责任转变为可能的关键矿物特许权使用费。",
@@ -2585,33 +2540,6 @@
   "en_title": "OceanaGold targets rare earth recovery from South Carolina mine water"
  },
  {
-  "title": "研究发现，在免耕大豆田中种植绿肥有助于杂草防治",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-14T20:01:00Z",
-  "source": "Grainnet",
-  "_cat": "基本金属",
-  "dedup_key": "1f1408481e546bcbfd48321e6e8e93c2",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡",
-   "大豆"
-  ],
-  "en_title": "Study Finds Planting Green Can Improve Weed Control in No-Till Soybeans"
- },
- {
   "title": "随着美国与伊朗之间可能出现的地缘政治风险溢价回归，原油价格上涨",
   "url": "",
   "summary": "（RTTNews）——周一，原油价格上涨，部分抵消了周五交易日的跌幅，原因是投资者正在权衡美国和伊朗之间可能激烈交火的可能性，以及表明需求前景低迷的报告。",
@@ -2636,32 +2564,6 @@
    "原油"
   ],
   "en_title": "Crude Oil Advances As Geopolitical Risk Premium Returns Amid Possible U.S.-Iran Re-escalation"
- },
- {
-  "title": "USGBC开放2027年国际营销大会的报名通道",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-14T19:27:00Z",
-  "source": "Grainnet",
-  "_cat": "基本金属",
-  "dedup_key": "83e477cb3d29ea09d836b475d71a7cf2",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡"
-  ],
-  "en_title": "USGBC Opens Registration for 2027 International Marketing Conference"
  },
  {
   "title": "由于担心美国和伊朗可能再次发动袭击引发通胀担忧，金价暴跌",
