@@ -1,5 +1,30 @@
 [
  {
+  "title": "英国石油公司创纪录的盈利揭示了其能源转型赌注的代价",
+  "url": "",
+  "summary": "五年前，在能源转型计划方面，英国石油公司（BP）是野心最大的大型石油公司。由于这些计划未能带来承诺的回报，BP开始转向其传统的石油和天然气生产、炼制和销售业务。如今，随着新任首席执行官的就任和第三季度创纪录的归属利润，B",
+  "pub_time": "2026-12-16T00:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "ad65cca0f0ae79d41890815fc10da5ea",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源"
+  ],
+  "en_title": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble"
+ },
+ {
   "title": "潜在的天然气数据错误可能使美国天然气市场看起来更加紧张",
   "url": "",
   "summary": "美国能源信息署 (EIA) 已向 Oilprice 证实，其 12 月天然气需求预测纳入了历史消费数据，目前正在调查可能存在的报告错误，涉及路易斯安那州每天约 10 亿立方英尺的天然气。锅",
@@ -476,6 +501,158 @@
   "en_title": "Brent Buckles Under the Weight of 2027 Oversupply Fears"
  },
  {
+  "title": "CBOT豆粕收盘互有涨跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/5953292851.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "1e274b179a24119c98e9e836633e0105",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT玉米跌至合约新低，因利好消息匮乏",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/0101850589.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "84c60f689ad520665a3be98d609882ee",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT大豆下跌，因压榨担忧，巴西大豆产量前景良好",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/5920110784.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "7e1614959bfb2d7636a75660ee1a9af7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT小麦上涨，因技术超卖",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/0141541629.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油小麦",
+  "_cn": true,
+  "dedup_key": "d6fb18721f560fbe8ca935a32d159d52",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油小麦"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "ICE油菜籽跌至八个月低点，因基金抛售",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/0250878916.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油菜籽",
+  "_cn": true,
+  "dedup_key": "2326e7e5d06bd401e985e7fa03e659ec",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/金融政策",
+  "tags": [
+   "金融政策",
+   "中文",
+   "国内",
+   "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "马来西亚棕榈油日评：受产量下降预期支撑，棕榈油五连涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/0329630017.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "cbb7cab1cfe40f4a6d5b37ce43968656",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT豆油跌至22个月低点，因库存高于预期",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/0027660126.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "f7c87dfb6380557121427b514021f2bb",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "油价跌至四个月低点,需求担忧盖过航运威胁",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/0842718644.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "86485f43a50fbac3dd1dd1e812a13205",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "能源和科技交易推动迈阿密 G20 峰会欧亚投资",
   "url": "",
   "summary": "亚美尼亚、阿塞拜疆、哈萨克斯坦和乌兹别克斯坦的领导人充分利用在迈阿密的时间，在参加 12 月 14 日开幕的为期两天的 G20 峰会之前，重点关注达成协议。四位领导人在 G20 峰会上的一大亮点预计将是 12 月 15 日的签字仪式",
@@ -580,33 +757,6 @@
   "en_title": "Europe bets on recycling to cut reliance on China"
  },
  {
-  "title": "随着燃料危机加深，俄罗斯禁止液化石油气出口",
-  "url": "",
-  "summary": "俄罗斯禁止非生产商出口液化石油气（LPG）四个多月，因为严重的燃料危机耗尽了该国所有汽车燃料来源。俄罗斯政府周二表示，临时禁令有效期至 2027 年 4 月 30 日。 “这里指的是液化石油气",
-  "pub_time": "2026-12-15T13:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "88600e9474e9f98682fee9e733bf4ff2",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "燃料",
-   "出口"
-  ],
-  "en_title": "Russia Bans LPG Exports as Fuel Crisis Deepens"
- },
- {
   "title": "随着西芒杜产量的增加，铁矿石供应过剩将增加近一倍",
   "url": "",
   "summary": "中国钢铁产量下降和几内亚出货量增加已将价格推至四年来的最低水平。",
@@ -661,7 +811,7 @@
  },
  {
   "title": "每日钢市：部分钢厂接受焦炭首轮提涨，钢价跌幅收窄",
-  "url": "https://news.mysteel.com/a/26121518/0E0141E7DB85C099.html",
+  "url": "https://news.mysteel.com/a/26121518/171538E78C878087.html",
   "summary": "",
   "pub_time": "2026-12-15T10:00:00Z",
   "source": "上海钢联Mysteel",
@@ -797,25 +947,6 @@
   "is_elite": false
  },
  {
-  "title": "关键矿产日报：刚果（金）今年铜产量或超380万吨，LME下调铝借出溢价50%",
-  "url": "https://news.mysteel.com/a/26121517/75BEA5D5F49F6610.html",
-  "summary": "",
-  "pub_time": "2026-12-15T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c237989ab08e0bda18436da22241edab",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel晚餐：7家钢厂发布冬储政策，11月粗钢日均产量创年内新低",
   "url": "https://news.mysteel.com/a/26121517/67364662B28A89A1.html",
   "summary": "",
@@ -828,6 +959,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：刚果（金）今年铜产量或超380万吨，LME下调铝借出溢价50%",
+  "url": "https://news.mysteel.com/a/26121517/9B20BCAF64C980EC.html",
+  "summary": "",
+  "pub_time": "2026-12-15T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "c237989ab08e0bda18436da22241edab",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -874,7 +1024,7 @@
  },
  {
   "title": "Mysteel：31个省级电网工商业用户全面入市进度全览（一）",
-  "url": "https://news.mysteel.com/a/26121516/F1641AFAA4387411.html",
+  "url": "https://news.mysteel.com/a/26121516/DC59713BBB7A9FDF.html",
   "summary": "",
   "pub_time": "2026-12-15T08:00:00Z",
   "source": "上海钢联Mysteel",
@@ -2426,25 +2576,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月15日大连豆油期货行情早报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/5810848216.shtml",
-  "summary": "",
-  "pub_time": "2026-12-14T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "7da3126cccd4d89399c6b9236c84053e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "国际油价上涨带动棕榈油现货走高",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/4137716541.shtml",
   "summary": "",
@@ -2457,25 +2588,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "马来西亚棕榈油日评：棕榈油连续第四个交易日上涨",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/0307576038.shtml",
-  "summary": "",
-  "pub_time": "2026-12-14T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "72f2a6f1cf7d1ac2f0b6c299114d02f2",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "粮油首页"
@@ -2711,13 +2823,32 @@
   "is_elite": false
  },
  {
-  "title": "CBOT豆油跌至十个月低点",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/0002507632.shtml",
+  "title": "2026年12月15日大连豆油期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/5810848216.shtml",
   "summary": "",
   "pub_time": "2026-12-14T16:00:00Z",
   "source": "粮油首页",
   "_cn": true,
-  "dedup_key": "9ffaec1434bf6ebaafcfabe4924e5c35",
+  "dedup_key": "7da3126cccd4d89399c6b9236c84053e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "马来西亚棕榈油日评：棕榈油连续第四个交易日上涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/15/0307576038.shtml",
+  "summary": "",
+  "pub_time": "2026-12-14T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "72f2a6f1cf7d1ac2f0b6c299114d02f2",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -3244,25 +3375,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "5126b58668d61be3db816b24401dedba",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "宁夏钢铁（集团）有限责任公司曹森副董事长莅临上海钢联",
-  "url": "https://news.mysteel.com/a/26121408/865FDA7FE3787399.html",
-  "summary": "",
-  "pub_time": "2026-12-14T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "6964c591df9c2722568ff212e5c40f3c",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
