@@ -1,5 +1,53 @@
 [
  {
+  "title": "美国原油库存意外减少后油价回升",
+  "url": "",
+  "summary": "美国石油学会每周库存报告显示，上周库存减少约 143 万桶，而上周预期增加 50 万桶，今天原油价格收复部分失地。因此，截至撰写本文时，布伦特原油交易价格为 83 美元。",
+  "pub_time": "2026-12-16T05:45:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "f6b7e025a5508293e6c45147ace0a7c9",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "上涨",
+   "库存"
+  ],
+  "en_title": "Oil Prices Recover After Surprise U.S. Crude Inventory Draw"
+ },
+ {
+  "title": "华北工业重镇布局氢能新赛道 “钢城”长出“氢”链条",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749620.shtml",
+  "summary": "陈林 艾广德 孟潮)因煤而建、因钢而兴的华北工业重镇唐山，曾有“中国近代工业的摇篮”之称。如今，这座“钢城”正依托钢铁焦化产业产生的焦炉煤气，提纯回收工业副产氢，初步形成覆盖制氢、储运、装备制造、示范应用的氢能全产业链",
+  "pub_time": "2026-12-16T05:41:47Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "90ce67e4f36db9cc27cf8585fff09ebe",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "第三届国联投资人大会举行",
   "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749527.shtml",
   "summary": "12月15日，第三届国联投资人大会在无锡国际会议中心举行。国联集团党委书记、董事局主席许可致欢迎辞，集团党委副书记、总裁顾伟推介无锡市首批新质生产力专项母基金，来自投资界、金融界、产业界和科研机构的千余名代表参加会议",
@@ -190,25 +238,6 @@
   "is_elite": false
  },
  {
-  "title": "谷雨紧急采购保暖物资驰援甘肃会宁震区",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749454.shtml",
-  "summary": "12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，造成重大人员伤亡和财产损失。受灾地区正值寒冬，持续降雪、道路结冰，给救援安置工作带来较大影响",
-  "pub_time": "2026-12-16T01:59:37Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "1599b3af4e23cb98caef045ab4d46e09",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
   "title": "中粮集团将就澳大利亚证券交易所小麦期货操纵案支付 1500 万美元",
   "url": "",
   "summary": "中粮集团的两家实体将因故意影响澳大利亚证券交易所交易的小麦期货合约的每日结算价格而支付总计 1500 万美元的罚款。",
@@ -255,7 +284,7 @@
  },
  {
   "title": "Mysteel：31个省级电网工商业用户全面入市进度全览（二）",
-  "url": "https://news.mysteel.com/a/26121609/8CE4F13BA29554DE.html",
+  "url": "https://news.mysteel.com/a/26121609/D03F08A0D00EBE23.html",
   "summary": "",
   "pub_time": "2026-12-16T01:00:00Z",
   "source": "上海钢联Mysteel",
@@ -273,27 +302,8 @@
   "is_elite": false
  },
  {
-  "title": "黑色期货早报：全部上涨，多机构料螺纹钢震荡运行",
-  "url": "https://news.mysteel.com/a/26121609/74A0C2D281F9DC57.html",
-  "summary": "",
-  "pub_time": "2026-12-16T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "0ce2b64e32fae2f2f2fdb3f1a4c506c1",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "日照钢铁控股集团产能承接升级改造三期绿色低碳短流程炼钢项目产能置换方案公告",
-  "url": "https://news.mysteel.com/a/26121609/C21CDF19B638053F.html",
+  "url": "https://news.mysteel.com/a/26121609/A876205E4858C342.html",
   "summary": "",
   "pub_time": "2026-12-16T01:00:00Z",
   "source": "上海钢联Mysteel",
@@ -387,6 +397,25 @@
   "is_elite": false
  },
  {
+  "title": "黑色期货早报：全部上涨，多机构料螺纹钢震荡运行",
+  "url": "https://news.mysteel.com/a/26121609/F264879C64CA3E23.html",
+  "summary": "",
+  "pub_time": "2026-12-16T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "0ce2b64e32fae2f2f2fdb3f1a4c506c1",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "英国石油公司创纪录的盈利揭示了其能源转型赌注的代价",
   "url": "",
   "summary": "五年前，在能源转型计划方面，英国石油公司（BP）是野心最大的大型石油公司。由于这些计划未能带来承诺的回报，BP开始转向其传统的石油和天然气生产、炼制和销售业务。如今，随着新任首席执行官的就任和第三季度创纪录的归属利润，B",
@@ -438,25 +467,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "31582d27d7c85fa7a60a1664366779f8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "今年钢材冬储逻辑悄然变化",
-  "url": "https://news.mysteel.com/a/26121608/96211864AD1E0FF8.html",
-  "summary": "",
-  "pub_time": "2026-12-16T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "b07c6540edcb8a2361807626e30c3a1c",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -1524,32 +1534,6 @@
   "is_elite": false
  },
  {
-  "title": "能源和科技交易推动迈阿密 G20 峰会欧亚投资",
-  "url": "",
-  "summary": "亚美尼亚、阿塞拜疆、哈萨克斯坦和乌兹别克斯坦的领导人充分利用在迈阿密的时间，在参加 12 月 14 日开幕的为期两天的 G20 峰会之前，重点关注达成协议。四位领导人在 G20 峰会上的一大亮点预计将是 12 月 15 日的签字仪式",
-  "pub_time": "2026-12-15T15:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "c429307d79ad8fdd71831c27c0060040",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "能源"
-  ],
-  "en_title": "Energy and Tech Deals Drive Eurasian Investment Push at Miami G20"
- },
- {
   "title": "艾芬豪电气扩大亚利桑那州铜矿勘探范围",
   "url": "",
   "summary": "艾芬豪电气（TSX：IE；NYSE-A：IE）在其最初发现的亚利桑那州格里森以南 400 米处发现了高品位铜和金矿化，这支持了……艾芬豪电气扩展亚利桑那州铜矿发现的报道首先出现在《北方矿工》上。",
@@ -2514,6 +2498,32 @@
   "en_title": "Argentina raises mining fees 33% for 2027"
  },
  {
+  "title": "Dave Walton当选为2027年美国大豆协会主席",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T20:54:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "c2d9bab3004f792175edeacdd3c58638",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "大豆"
+  ],
+  "en_title": "Dave Walton Elected 2027 American Soybean Association President"
+ },
+ {
   "title": "OceanaGold 的目标是从南卡罗来纳州矿井水中回收稀土",
   "url": "",
   "summary": "黄金生产商的目标是将水处理责任转变为可能的关键矿物特许权使用费。",
@@ -2540,6 +2550,33 @@
   "en_title": "OceanaGold targets rare earth recovery from South Carolina mine water"
  },
  {
+  "title": "研究发现，在免耕大豆田中种植绿肥有助于杂草防治",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T20:01:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "1f1408481e546bcbfd48321e6e8e93c2",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡",
+   "大豆"
+  ],
+  "en_title": "Study Finds Planting Green Can Improve Weed Control in No-Till Soybeans"
+ },
+ {
   "title": "随着美国与伊朗之间可能出现的地缘政治风险溢价回归，原油价格上涨",
   "url": "",
   "summary": "（RTTNews）——周一，原油价格上涨，部分抵消了周五交易日的跌幅，原因是投资者正在权衡美国和伊朗之间可能激烈交火的可能性，以及表明需求前景低迷的报告。",
@@ -2564,6 +2601,32 @@
    "原油"
   ],
   "en_title": "Crude Oil Advances As Geopolitical Risk Premium Returns Amid Possible U.S.-Iran Re-escalation"
+ },
+ {
+  "title": "USGBC开放2027年国际营销大会的报名通道",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-14T19:27:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "83e477cb3d29ea09d836b475d71a7cf2",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡"
+  ],
+  "en_title": "USGBC Opens Registration for 2027 International Marketing Conference"
  },
  {
   "title": "由于担心美国和伊朗可能再次发动袭击引发通胀担忧，金价暴跌",
@@ -3607,50 +3670,5 @@
    "基本金属"
   ],
   "en_title": "Pulse Update: Weak dollar bolsters markets"
- },
- {
-  "title": "Mysteel解读：远期供应松预期叠加多重利空共振，沪铝加速下行",
-  "url": "https://news.mysteel.com/a/26121414/A73C4357FBE728C6.html",
-  "summary": "",
-  "pub_time": "2026-12-14T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "f69aad361ccf909ff04bee0b636a5a0b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "ACSA、USDA预计澳大利亚棉花产量将超过350万包",
-  "url": "",
-  "summary": "ACSA已将其对目前正在种植的澳大利亚棉花产量的估算上调至350多万包，而美国农业部上周将其估算上调至370万包。",
-  "pub_time": "2026-12-14T05:19:07Z",
-  "source": "GrainCentral",
-  "_cat": "农产品",
-  "dedup_key": "f16761b8f40f3dcdd54cbe532cdaf493",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "棉花"
-  ],
-  "en_title": "ACSA, USDA peg Australian cotton crop at 3.5Mb plus"
  }
 ]
