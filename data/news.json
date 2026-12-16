@@ -1,5 +1,32 @@
 [
  {
+  "title": "GrafTech International 股票严重超卖",
+  "url": "",
+  "summary": "在周三的交易中，GrafTech International Ltd（代码：EAF）的股票进入超卖区域，换手价低至每股 6.635 美元。我们使用相对强度指数 (RSI) 定义超卖区域，这是一种用于衡量超卖区域的技术分析指标。",
+  "pub_time": "2026-12-16T21:15:20Z",
+  "source": "Nasdaq商品",
+  "_cat": "基本金属",
+  "dedup_key": "87bf41d34d80014ca8432964c681262a",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡",
+   "库存"
+  ],
+  "en_title": "GrafTech International Stock Getting Very Oversold"
+ },
+ {
   "title": "阿曼向人工智能投资者推销霍尔木兹以外的廉价电力",
   "url": "",
   "summary": "阿曼认为，阳光、风和霍尔木兹海峡以外的海岸线对其经济的影响就像石油一样。阿曼电信周一宣布在塞拉莱耗资 15 亿美元建设数据中心，该数据中心将带动该苏丹国的人工智能管道建设约 1.65 吉瓦的项目，价值超过 58 亿美元。阿曼电信 (Omantel) 处于领先地位",
@@ -1859,33 +1886,6 @@
   "en_title": "Romania presses Russia to return 91.5 tonnes of gold"
  },
  {
-  "title": "分析师最爱：金罗斯黄金 (Kinross Gold) 成为首选金属",
-  "url": "",
-  "summary": "根据 Metals Channel 的数据，对主要经纪公司的分析师推荐进行的研究显示，Kinross Gold Corp.（代码：KGC）在组成 Metals Channel 全球矿业巨头指数的 50 只股票中平均排名第 10。全球金属频道",
-  "pub_time": "2026-12-15T17:12:38Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "c57ee216f78d3a4e20f5bddc2cc5e076",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "金属"
-  ],
-  "en_title": "Analyst Favorites: Kinross Gold Ranks As a Top Metals Pick"
- },
- {
   "title": "2026年12月16日大连豆粕期货低开收跌",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/0315818192.shtml",
   "summary": "",
@@ -2758,60 +2758,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "随着整个收益率曲线的收益率下降，黄金价格反弹",
-  "url": "",
-  "summary": "（RTTNews）——周二，金价在上一交易日大幅下跌后小幅走高。",
-  "pub_time": "2026-12-15T09:54:44Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "df570c5f4a28388a00a1a408fa229ddf",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "下跌"
-  ],
-  "en_title": "Gold Rebounds As Yields Fall Across The Curve"
- },
- {
-  "title": "受供应过剩担忧影响，油价徘徊在四个月低点附近",
-  "url": "",
-  "summary": "（RTTNews）——周二，在波动较大的交易时段，油价下跌，原因是市场关注的焦点转向了全球供应可能增加的局面，此前投资银行和国际能源署预测将出现供应过剩。",
-  "pub_time": "2026-12-15T09:34:25Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "b57b9698b10881e8d324fa0582bff458",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价"
-  ],
-  "en_title": "Oil Prices Hover Near Four-month Lows On Surplus Concerns"
  },
  {
   "title": "Mysteel晚餐：7家钢厂发布冬储政策，11月粗钢日均产量创年内新低",
