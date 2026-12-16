@@ -1,5 +1,33 @@
 [
  {
+  "title": "Europe's Gas Price Drops Below €70 for First Time Since September",
+  "url": "",
+  "summary": "Amid record LNG flows into European terminals, Europe’s benchmark natural gas tumbled by 3.6% early on Wednesday in Amsterdam, extending a week-long decline and sending prices to the lowest level in nearly three months. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark",
+  "pub_time": "2026-12-16T14:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "f80ffc20653e39c47b4adf4f75c45a3c",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "价",
+   "下跌"
+  ],
+  "en_title": "Europe's Gas Price Drops Below €70 for First Time Since September"
+ },
+ {
   "title": "寒潮来袭 长庆油田全力保障冬季民生用气",
   "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750013.shtml",
   "summary": "记者 阿琳娜)记者16日从长庆油田获悉，近日新一轮强寒潮影响中国北方大部，多地大幅降温并出现雨雪冰冻天气，采暖用气需求集中释放。作为中国最大天然气生产基地，长庆油田主动承压而上，精准统筹稳产增产、储气调峰等各项工作，较供暖之初日增供天然气超1700万立方米以上，全力保障京津冀、陕甘宁等地区50多座大中城市民生用气",
@@ -305,6 +333,33 @@
    "原油"
   ],
   "en_title": "Oil Hovers Near Four-month Low"
+ },
+ {
+  "title": "Rio Tinto, Hindalco tie up for Indian aluminum smelter expansion",
+  "url": "",
+  "summary": "The proposed joint venture would more than double the annual capacity at Mahan in central India to about 746,000 tonnes.",
+  "pub_time": "2026-12-16T09:33:00Z",
+  "source": "Mining.com",
+  "_cat": "基本金属",
+  "dedup_key": "529f4bb708acca078e061144f1c7bd21",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铝",
+   "锡"
+  ],
+  "en_title": "Rio Tinto, Hindalco tie up for Indian aluminum smelter expansion"
  },
  {
   "title": "Mysteel晚餐：唐山钢坯亏损增加",
@@ -1324,32 +1379,6 @@
    "库存"
   ],
   "en_title": "Crude Oil Slumps As Excess Inventory Concerns Overshadow Supply Disruption Worries"
- },
- {
-  "title": "俄罗斯在塔吉克斯坦的燃料主导地位开始瓦解",
-  "url": "",
-  "summary": "塔吉克斯坦是中亚最依赖俄罗斯的经济体之一，近几个月来大幅减少了对俄罗斯燃料进口的依赖，转而转向地区供应商，因为克里姆林宫对乌克兰的战争暴露了其90%以上的石油来自莫斯科的风险。冲突于",
-  "pub_time": "2026-12-15T19:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "47a6e41dbfa5637354428503945ebaa5",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "燃料"
-  ],
-  "en_title": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack"
  },
  {
   "title": "由于供应过剩担忧导致油价下跌，黄金价格飙升，减轻了通胀担忧",
@@ -3029,34 +3058,6 @@
    "贵金属"
   ],
   "en_title": "Santacruz lifts Bolivian reserve tonnage by 65%"
- },
- {
-  "title": "中国冶炼厂提议削减10%铜产量",
-  "url": "",
-  "summary": "由于矿产铜短缺，中国最大的铜冶炼厂提议削减其设计产能10%以上的产量，并且持续...中国冶炼厂提议削减10%铜产量的消息首先出现在《北方矿业报》上。",
-  "pub_time": "2026-12-14T21:25:31Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "47107cb83b8c22bbadbbb8c7fd62bee2",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "产量",
-   "减产"
-  ],
-  "en_title": "China smelters propose 10% copper output cuts"
  },
  {
   "title": "麦格纳矿业股票变得严重超卖",
