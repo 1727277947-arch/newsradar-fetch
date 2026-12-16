@@ -1,12 +1,67 @@
 [
  {
-  "title": "1. 高盛预测霍尔木兹危机后全球能源投资将繁荣",
+  "title": "中国寒流提振需求，亚洲煤炭价格创三年新高",
+  "url": "",
+  "summary": "寒潮期间中国煤炭需求增加，推动亚洲基准煤炭价格本周升至三年多来的最高水平。亚洲区域基准纽卡斯尔煤炭期货周二突破每吨 160 美元，收于每吨 160.65 美元，为 2023 年 9 月以来的最高价格。",
+  "pub_time": "2026-12-16T11:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "综合",
+  "dedup_key": "8d32044dcc5b47f259957a607ebbef41",
+  "score": 84,
+  "priority": "P1",
+  "topic": "综合",
+  "tags": [
+   "综合",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "综合",
+   "煤炭",
+   "价",
+   "需求",
+   "年内新高"
+  ],
+  "en_title": "Asian Coal Prices Hit Three-Year High as China’s Cold Snap Boosts Demand"
+ },
+ {
+  "title": "伦敦研讨会视频：谁获得了金矿开采者的现金？",
+  "url": "",
+  "summary": "黄金从每盎司近 5,600 美元（8,089.21 加元）回落。到 11 月下旬，生产商仍拥有足够的现金来提高股息……伦敦研讨会后视频：谁获得了金矿商的现金？首先出现在《北方矿工》上。",
+  "pub_time": "2026-12-16T11:00:15Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "ba920d49354cd257cb0b0c09c6446e26",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "London Symposium video: Who gets gold miners’ cash?"
+ },
+ {
+  "title": "高盛预测霍尔木兹危机后全球能源投资将繁荣",
   "url": "",
   "summary": "高盛表示，随着出口商和进口商寻求减轻霍尔木兹海峡中断后的供应风险，全球对石油和天然气供应和基础设施的能源投资将大幅增加。随着生产商和买家寻求出口渠道多元化和更大的能源安全",
   "pub_time": "2026-12-16T10:20:00Z",
   "source": "Oilprice.com",
   "_cat": "贵金属",
-  "dedup_key": "64f4f10a6581aceeeca7808d9f5f4dff",
+  "dedup_key": "d1c097d3c0dbbc7989a42e959814d8fc",
   "score": 84,
   "priority": "P1",
   "topic": "贵金属",
@@ -24,7 +79,7 @@
    "黄金",
    "能源"
   ],
-  "en_title": "1. Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis"
+  "en_title": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis"
  },
  {
   "title": "黄金因加息押注而暴跌",
@@ -52,6 +107,25 @@
    "暴跌"
   ],
   "en_title": "Gold Tumbles On Rate-hike Bets"
+ },
+ {
+  "title": "面向华尔街，Mysteel讲述中国大宗商品的那一吨",
+  "url": "https://news.mysteel.com/a/26121618/A56AF1F1B8532113.html",
+  "summary": "",
+  "pub_time": "2026-12-16T10:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "af52c87cfb09ad276eb8b9d024e83f5d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
  },
  {
   "title": "油价徘徊在四个月低点附近",
@@ -1205,32 +1279,6 @@
    "金属"
   ],
   "en_title": "Analyst Favorites: Kinross Gold Ranks As a Top Metals Pick"
- },
- {
-  "title": "英国因能源网络攻击对俄罗斯实施新制裁",
-  "url": "",
-  "summary": "安迪·伯纳姆 (Andy Burnham) 表示，“几乎可以肯定”俄罗斯是 6 月份针对英国能源行业的网络攻击的幕后黑手。英国首相表示，英国将对俄罗斯联邦安全局下属信号情报部门 FSB Center 16 实施制裁，原因是其试图针对",
-  "pub_time": "2026-12-15T17:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "812c6374c443a59f40ba39065ff02dfb",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "能源"
-  ],
-  "en_title": "UK Hits Russia With New Sanctions Over Energy Cyberattack"
  },
  {
   "title": "2026年12月16日大连豆粕期货低开收跌",
@@ -2986,32 +3034,6 @@
    "价"
   ],
   "en_title": "Copper miners on course for worst quarter since 2022 as price touches year low"
- },
- {
-  "title": "阿根廷2027年采矿费上调33%",
-  "url": "",
-  "summary": "阿根廷明年将采矿特许权和勘探许可费提高 33%，这将增加获取和维护矿权的成本，因为……《北方矿工》首先发表了阿根廷将 2027 年采矿费提高 33% 的消息。",
-  "pub_time": "2026-12-14T21:10:00Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "ce3193af82612968fb42e6f73c761f5b",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡"
-  ],
-  "en_title": "Argentina raises mining fees 33% for 2027"
  },
  {
   "title": "Dave Walton当选为2027年美国大豆协会主席",
