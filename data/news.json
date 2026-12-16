@@ -1,8 +1,33 @@
 [
  {
-  "title": "Europe's Gas Price Drops Below €70 for First Time Since September",
+  "title": "随着新任首席执行官宣布重大战略调整，BP股价下挫",
   "url": "",
-  "summary": "Amid record LNG flows into European terminals, Europe’s benchmark natural gas tumbled by 3.6% early on Wednesday in Amsterdam, extending a week-long decline and sending prices to the lowest level in nearly three months. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark",
+  "summary": "周二，在能源巨头英国石油公司（BP）宣布计划在新一轮战略调整中加倍实施削减成本的方案并将其借款额减半后，该公司股价大幅下挫。在纽约举行的资本市场日活动上，首席执行官Meg O’Neill承诺将加大这家碳氢化合物巨头的力度，以巩固其资产负债表。",
+  "pub_time": "2026-12-16T15:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "d8f4306f50d420b7569a5412c0499099",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul"
+ },
+ {
+  "title": "欧洲天然气价格自9月以来首次跌破70欧元",
+  "url": "",
+  "summary": "在创纪录的液化天然气流入欧洲接收站之际，欧洲基准天然气价格周三早间在阿姆斯特丹大跌3.6%，延续了一周的跌势，价格跌至近三个月来的最低水平。荷兰所有权转让设施（TTF）的近月价格是欧洲天然气的基准价格，",
   "pub_time": "2026-12-16T14:30:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -335,9 +360,9 @@
   "en_title": "Oil Hovers Near Four-month Low"
  },
  {
-  "title": "Rio Tinto, Hindalco tie up for Indian aluminum smelter expansion",
+  "title": "力拓与Hindalco合作，拓展印度铝冶炼厂业务",
   "url": "",
-  "summary": "The proposed joint venture would more than double the annual capacity at Mahan in central India to about 746,000 tonnes.",
+  "summary": "拟议的合资企业将使印度中部马汉的年产能增加一倍以上，达到约74.6万吨。",
   "pub_time": "2026-12-16T09:33:00Z",
   "source": "Mining.com",
   "_cat": "基本金属",
@@ -1325,32 +1350,6 @@
    "库存"
   ],
   "en_title": "Ferroglobe Stock Getting Very Oversold"
- },
- {
-  "title": "俄罗斯海上原油产量达到创纪录的1.55亿桶",
-  "url": "",
-  "summary": "根据航运分析公司 Kpler 的数据，俄罗斯海上原油量已达到创纪录的 1.55 亿桶，因为炼油厂中断和更长的航线导致更多的俄罗斯石油装载在油轮上。数量的增长并不一定意味着俄罗斯正在努力寻找买家。根据",
-  "pub_time": "2026-12-15T20:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "c5526c2dc52a19d5032b34481a35052a",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Russian Crude at Sea Hits Record 155 Million Barrels"
  },
  {
   "title": "由于库存过剩的担忧掩盖了供应中断的担忧，原油价格暴跌",
