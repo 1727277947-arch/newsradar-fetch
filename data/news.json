@@ -1,5 +1,33 @@
 [
  {
+  "title": "随着美元从近期高点下跌，金价上涨",
+  "url": "",
+  "summary": "(RTTNews) - 周四金价走高，因美元从 21 个月高点回落，投资者等待欧洲央行、英格兰银行和日本央行的货币政策公告。",
+  "pub_time": "2026-12-17T10:23:59Z",
+  "source": "Nasdaq商品",
+  "_cat": "贵金属",
+  "dedup_key": "af1c4f3c91348fb4d185a67762f58abe",
+  "score": 84,
+  "priority": "P1",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "价",
+   "上涨"
+  ],
+  "en_title": "Gold Prices Rise As Dollar Dips From Recent Highs"
+ },
+ {
   "title": "每日钢市：钢厂亏损减产，成本托底，钢价或底部震荡",
   "url": "https://news.mysteel.com/a/26121718/6D9E0257DCDA8468.html",
   "summary": "",
@@ -19,9 +47,37 @@
   "is_elite": false
  },
  {
-  "title": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
+  "title": "石油价格因供应担忧而扩大涨幅",
   "url": "",
-  "summary": "Spiking LNG prices amid the Middle East conflict are boosting global coal demand toward another record high this year, the International Energy Agency (IEA) said in its annual Coal 2026 report on Thursday. Coal demand globally is set to rise slightly from 2025 and reach a record high of 8.9 billion",
+  "summary": "(RTTNews) - 由于中东不断升级的敌对行动加剧了对供应中断的担忧，油价周四连续第二个交易日上涨。",
+  "pub_time": "2026-12-17T09:50:05Z",
+  "source": "Nasdaq商品",
+  "_cat": "能源",
+  "dedup_key": "d2f96003acbf4699a0c65ea03ad52dbf",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "走强",
+   "供应"
+  ],
+  "en_title": "Oil Extends Gains On Supply Concerns"
+ },
+ {
+  "title": "液化天然气价格飙升推动全球煤炭需求再创新高",
+  "url": "",
+  "summary": "国际能源署（IEA）周四在其年度《2026年煤炭展望》报告中表示，在中东冲突的背景下，液化天然气价格飙升，正在推动今年全球煤炭需求再创新高。全球煤炭需求预计将从2025年起小幅增长，并达到89亿吨的历史新高。",
   "pub_time": "2026-12-17T09:45:00Z",
   "source": "Oilprice.com",
   "_cat": "基本金属",
@@ -1049,6 +1105,32 @@
   "en_title": "US advances Metals Company’s seabed mining bid"
  },
  {
+  "title": "伊利诺伊大学牵头 294 万美元的项目追踪中西部的营养损失",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-16T17:41:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "f6b614e4bc153d7b8e3f25dc12a19842",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铅"
+  ],
+  "en_title": "University of Illinois Leads $2.94 Million Project to Trace Nutrient Losses in Midwest Watersheds"
+ },
+ {
   "title": "达拉斯联储：美国石油市场不再追逐更高的价格",
   "url": "",
   "summary": "油价上涨已不足以说服美国石油生产商加速扩张，最新的达拉斯联储能源调查显示，进入 2027 年，美国将采取更具选择性的投资方式。达拉斯联储调查中，近四分之三的石油和天然气高管表示，可持续发展",
@@ -1130,6 +1212,32 @@
   "en_title": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude"
  },
  {
+  "title": "谷物象甲推出用于商业谷物设施的双机器人包",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-16T17:03:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "1b4c8ae471b5f16748a28add4e19c596",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "谷物"
+  ],
+  "en_title": "Grain Weevil Launches Dual Robot Package for Commercial Grain Facilities"
+ },
+ {
   "title": "G20峰会暴露特朗普与欧洲在俄罗斯问题上的深刻分歧",
   "url": "",
   "summary": "世界领导人就乌克兰战争直接向俄罗斯总统弗拉基米尔·普京发起挑战，拒绝莫斯科为入侵辩护的理由，并敦促他结束战斗。普京12月14日在莫斯科通过视频连线在G20峰会上发表讲话，对俄罗斯入侵的事实提出质疑",
@@ -1153,6 +1261,32 @@
    "基本金属"
   ],
   "en_title": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia"
+ },
+ {
+  "title": "弗吉尼亚农民在 2026 年 NCGA 玉米产量竞赛中创下单产最高纪录",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-16T16:36:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "d654b82e0eb78cdb3f276d18a1069e07",
+  "score": 84,
+  "priority": "P1",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "玉米"
+  ],
+  "en_title": "Virginia Farmer Records Top Yield in 2026 NCGA Corn Yield Contest"
  },
  {
   "title": "【独家】国产大豆价格回温",
@@ -2722,64 +2856,6 @@
    "库存"
   ],
   "en_title": "Ferroglobe Stock Getting Very Oversold"
- },
- {
-  "title": "由于库存过剩的担忧掩盖了供应中断的担忧，原油价格暴跌",
-  "url": "",
-  "summary": "(RTTNews) - 原油价格周二暴跌，抹去了昨天的涨幅，因为对通过霍尔木兹海峡的船只持续遭受袭击造成的中东供应中断的担忧超过了对库存过剩的担忧。",
-  "pub_time": "2026-12-15T19:34:34Z",
-  "source": "Nasdaq商品",
-  "_cat": "能源",
-  "dedup_key": "ac4855cb38f3913998e383cea0250450",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "供应",
-   "库存"
-  ],
-  "en_title": "Crude Oil Slumps As Excess Inventory Concerns Overshadow Supply Disruption Worries"
- },
- {
-  "title": "由于供应过剩担忧导致油价下跌，黄金价格飙升，减轻了通胀担忧",
-  "url": "",
-  "summary": "(RTTNews) - 周二黄金价格飙升，部分抵消了昨天的损失，因为供应过剩导致原油价格下跌，减轻了人们对通胀以及美国和其他全球其他国家加息前景的担忧。",
-  "pub_time": "2026-12-15T18:39:09Z",
-  "source": "Nasdaq商品",
-  "_cat": "贵金属",
-  "dedup_key": "a89a503ee2aa21928b1d692a5191df80",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "原油",
-   "价",
-   "大涨",
-   "供应"
-  ],
-  "en_title": "Gold Surges As Oil Prices Ease Due To Oversupply Concerns, Reducing Inflation Worries"
  },
  {
   "title": "2026年12月16日大连豆粕期货低开收跌",
