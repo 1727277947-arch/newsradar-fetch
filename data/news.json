@@ -1,5 +1,126 @@
 [
  {
+  "title": "印度 Reliance 加入委内瑞拉价值 75 亿美元的石油项目",
+  "url": "",
+  "summary": "印度信实集团(Reliance)已与印度石油天然气公司(ONGC)、西班牙雷普索尔公司(Repsol)和委内瑞拉国家石油公司(PDVSA)一起在奥里诺科地带建设一个大型石油项目。 Petrocarabobo 项目横跨奥里诺科带的两个重油区块，目前日产量约为 7,000 桶，但两家公司计划将产量提高至 210,000 桶",
+  "pub_time": "2026-12-17T07:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "e4c1026476cdbcdc0082e332cb54670b",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela"
+ },
+ {
+  "title": "鞍钢集团发布全球首卷绿色低碳温成形锌基中锰钢",
+  "url": "https://news.mysteel.com/a/26121715/A0FDA2A5562FD4E4.html",
+  "summary": "",
+  "pub_time": "2026-12-17T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "8cea227edb75ace98643f2c02e849e19",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中国两部门合力规范大宗商品贸易秩序",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750292.shtml",
+  "summary": "中新社北京12月17日电 (记者 赵建华)中国国家税务总局、商务部(下称两部门)近日联合推出一系列举措，加强税贸协同、规范大宗商品贸易秩序",
+  "pub_time": "2026-12-17T06:29:48Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "2a94cf031e82fb7e7fe1f68b60118af5",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中新网评：苹果糖很甜，员工不该很“苦”",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750288.shtml",
+  "summary": "钟兴真) 近日，茶百道新品“初雪苹果糖”凭借冬日氛围感上线，引发消费者争相尝鲜，却因门店需要现场熬糖、手工裹衣，导致员工负荷较大且要常备烫伤药，而被网友质疑",
+  "pub_time": "2026-12-17T06:22:52Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "61b47e0e65ffc058b5049ca4e2a8b47d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月上旬钢材库存1602万吨",
+  "url": "https://news.mysteel.com/a/26121714/6BD93B6D2A2EABD1.html",
+  "summary": "",
+  "pub_time": "2026-12-17T06:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "c1747d6163c047d5ca16e869b6c93c5e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中钢协：12月上旬重点钢企钢材库存量1602万吨",
+  "url": "https://news.mysteel.com/a/26121714/6BD93B6D2A2EABD1.html",
+  "summary": "",
+  "pub_time": "2026-12-17T06:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ac9ef9584052aa72b0832ee5fb5a92c7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "油轮袭击掩盖供过于求的担忧，油价上涨",
   "url": "",
   "summary": "原油价格今天走高，延续了本周早些时候的涨势，因为波斯湾油轮袭击事件的每日报道引起了市场参与者的注意，并使其远离了供应过剩的预测。截至撰写本文时，布伦特原油交易价格为每桶 88.05 美元，我们",
@@ -429,25 +550,6 @@
    "预测"
   ],
   "en_title": "Oil Glut Forecasts Face a Major Wild Card in 2027"
- },
- {
-  "title": "Mysteel早读：唐山钢企亏损增加",
-  "url": "https://news.mysteel.com/a/26121707/BD97EFF9D1CB46F1.html",
-  "summary": "",
-  "pub_time": "2026-12-16T23:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "9682da49f5f1c9374c1e502f657d4f8f",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  },
  {
   "title": "Mysteel早读：唐山钢企亏损增加，多地启动重污染天气应急响应",
@@ -991,6 +1093,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月17日大连豆粕期货高开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/0456826471.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "a50bf0d9d3dea37e7ef5295bb4bd9518",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月17日大连豆粕期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/3020520687.shtml",
   "summary": "",
@@ -1048,6 +1169,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月17日大连玉米期货收盘高开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/1914278517.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "2c4d6eff4225c7a6c7c257b677f39978",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月17日大连玉米期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/3755453765.shtml",
   "summary": "",
@@ -1063,6 +1203,25 @@
    "中文",
    "国内",
    "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月17日大连大豆期货收盘高开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/0437844259.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "6638c30082a34dfbf728b54776af3008",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
   ],
   "is_elite": false
  },
@@ -1177,6 +1336,63 @@
    "中文",
    "国内",
    "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月17日大连棕榈油期货高开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/0514131475.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "07e97ae18ff1bb899989438f85ccedd2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月17日郑州菜油期货收盘高开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/0102570608.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "39d35b5ad9a6233ca6d32d08ff0014dc",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月17日大连豆油期货高开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/5919311861.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "fa50033704d0725e1b1acdbb4e9c4b88",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1409,6 +1625,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月17日郑州菜粕收盘期货低开收跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/0301239181.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "c9c2a32fb56f5833e4ea03454b2e8911",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月17日郑州菜粕期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/3207476296.shtml",
   "summary": "",
@@ -1473,6 +1708,25 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "ee185f8cbba313560ed55b2be05bbcd1",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月17日大连粳米期货收盘高开收平",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/0537569531.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "e87a40b8d125d5521a03619f25fc4b84",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1621,33 +1875,6 @@
    "库存"
   ],
   "en_title": "U.S. Crude Oil Inventories Unexpectedly Fall By 2.1 Million Barrels"
- },
- {
-  "title": "印度原油进口量下降 16% 至三个月低点",
-  "url": "",
-  "summary": "周三政府数据显示，印度 11 月原油进口较 10 月下降 16%，原因是 10 月原油价格高企阻碍了购买。上个月印度原油进口总量降至 1,965 万吨，即约 480 万桶/日，低于 2017 年的历史新高。",
-  "pub_time": "2026-12-16T15:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "8724ee462a646d20da3c2d872946a640",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "进口"
-  ],
-  "en_title": "India’s Crude Oil Imports Slump 16% to Three-Month Low"
  },
  {
   "title": "Freegold 在阿拉斯加开采了 14.6 克黄金",
@@ -2167,25 +2394,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel早读：7家钢厂发布冬储政策，焦炭首轮提涨部分落地",
-  "url": "https://news.mysteel.com/a/26121607/2DDA2600F5E0BC03.html",
-  "summary": "",
-  "pub_time": "2026-12-15T23:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "3c231e7b45550de0589a4e1120927d52",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "澳大利亚央行出售了近一半的黄金",
   "url": "",
   "summary": "澳大利亚央行已以 72 亿美元（约合 47 亿美元）的价格出售了近一半的黄金储备，这是近三十年来首次减少黄金储备……澳大利亚央行出售近一半黄金的帖子首先出现在《北方矿工》上。",
@@ -2464,25 +2672,6 @@
   "is_elite": false
  },
  {
-  "title": "12月16日进口大豆港口分销价持平",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/5545635539.shtml",
-  "summary": "",
-  "pub_time": "2026-12-15T16:00:00Z",
-  "source": "粮油大豆",
-  "_cn": true,
-  "dedup_key": "fdcb73658dacf2c680e0ae230c6710cf",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
   "title": "12月16日进口油菜籽到国内港口CF报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/5637838385.shtml",
   "summary": "",
@@ -2517,6 +2706,25 @@
    "中文",
    "国内",
    "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月16日进口大豆港口分销价持平",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/5545635539.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "ca1ce65ddfe872417fa82c2b38aa3f10",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -2616,25 +2824,6 @@
   "is_elite": false
  },
  {
-  "title": "CBOT大豆下跌，因压榨担忧，巴西大豆产量前景良好",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/5920110784.shtml",
-  "summary": "",
-  "pub_time": "2026-12-15T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "685adee39dd015fa0c8c0ca25b9b3452",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "12月16日进口阿根廷豆油及加拿大菜籽油CF报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/0001904880.shtml",
   "summary": "",
@@ -2685,25 +2874,6 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "12月16日进口豆油港口交货价格下跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/5820269694.shtml",
-  "summary": "",
-  "pub_time": "2026-12-15T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "2841164a8e77ea7a957fad02c913add6",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/贸易外经",
-  "tags": [
-   "贸易外经",
    "中文",
    "国内",
    "粮油首页"
@@ -2989,6 +3159,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月16日进口豆油港口交货价格下跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/16/5820269694.shtml",
+  "summary": "",
+  "pub_time": "2026-12-15T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "2841164a8e77ea7a957fad02c913add6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
    "中文",
    "国内",
    "粮油首页"
