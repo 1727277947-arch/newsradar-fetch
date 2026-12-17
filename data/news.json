@@ -1,5 +1,59 @@
 [
  {
+  "title": "随着燃料短缺加剧，俄罗斯炼油厂的开工率降至一半",
+  "url": "",
+  "summary": "12月份，俄罗斯炼油厂的原油加工量仍仅为名义产能的大约一半，在乌克兰的无人机袭击之后，多达10家主要设施被迫停产，导致这个全球最大的石油生产国之一日益依赖进口燃料。炼油厂的平均加工量仅为",
+  "pub_time": "2026-12-17T20:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "252291c492f21eecdc765bab17913303",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "燃料",
+   "短缺"
+  ],
+  "en_title": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen"
+ },
+ {
+  "title": "GrainCorp的收粮量接近700万吨；燃料计划受到欢迎",
+  "url": "",
+  "summary": "在当前收割季，GrainCorp已在内陆地区接收了近700万吨粮食，并对联邦政府清洁燃料计划的意向书征集表示欢迎。",
+  "pub_time": "2026-12-17T19:20:49Z",
+  "source": "GrainCentral",
+  "_cat": "农产品",
+  "dedup_key": "df52269af6304a686dac076692939aaf",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "燃料",
+   "谷物"
+  ],
+  "en_title": "GrainCorp receivals near 7Mt; fuel program welcomed"
+ },
+ {
   "title": "尽管刚果下令取消卡莫阿-卡库拉招标，但艾芬豪股价随铜价反弹",
   "url": "",
   "summary": "监管机构怀疑，一些露天采矿合同的投标人利用幌子公司来规避刚果的所有权规定。",
@@ -514,34 +568,6 @@
   "is_elite": false
  },
  {
-  "title": "液化天然气价格飙升推动全球煤炭需求再创新高",
-  "url": "",
-  "summary": "国际能源署（IEA）周四在其年度《2026年煤炭展望》报告中表示，在中东冲突的背景下，液化天然气价格飙升，正在推动今年全球煤炭需求再创新高。全球煤炭需求预计将从2025年起小幅增长，并达到89亿吨的历史新高。",
-  "pub_time": "2026-12-17T09:45:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "d8a5e93330eddc28499f54f164e3ad7c",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "煤炭",
-   "价",
-   "需求"
-  ],
-  "en_title": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High"
- },
- {
   "title": "Mysteel晚餐：本周钢厂库存增加",
   "url": "https://news.mysteel.com/a/26121717/AE054607C62E324D.html",
   "summary": "",
@@ -656,31 +682,6 @@
   "is_elite": false
  },
  {
-  "title": "美国液化天然气吸引了另一家日本能源巨头",
-  "url": "",
-  "summary": "彭博社今天援引未透露姓名的消息人士的话报道称，日本石油贸易巨头出光公司有兴趣扩大其在美国液化天然气领域的业务，并将该商品视为长期增长领域。该公司目前正在与几家美国公司就液化天然气交付进行谈判",
-  "pub_time": "2026-12-17T08:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "8a9f0232ad0ff778c35e3fd341148d49",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源"
-  ],
-  "en_title": "U.S. LNG Attracts Another Japanese Energy Giant"
- },
- {
   "title": "Mysteel：本周钢材社会库存减少10.1万吨（12月11日-12月17日）",
   "url": "https://news.mysteel.com/a/26121716/4790603EA2473457.html",
   "summary": "",
@@ -698,32 +699,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "印度 Reliance 加入委内瑞拉价值 75 亿美元的石油项目",
-  "url": "",
-  "summary": "印度信实集团(Reliance)已与印度石油天然气公司(ONGC)、西班牙雷普索尔公司(Repsol)和委内瑞拉国家石油公司(PDVSA)一起在奥里诺科地带建设一个大型石油项目。 Petrocarabobo 项目横跨奥里诺科带的两个重油区块，目前日产量约为 7,000 桶，但两家公司计划将产量提高至 210,000 桶",
-  "pub_time": "2026-12-17T07:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "e4c1026476cdbcdc0082e332cb54670b",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela"
  },
  {
   "title": "黑色持仓日报：焦煤涨2.62%，中信期货增持超4千手多单",
@@ -1242,6 +1217,84 @@
    "金属"
   ],
   "en_title": "US advances Metals Company’s seabed mining bid"
+ },
+ {
+  "title": "伊利诺伊大学牵头 294 万美元的项目追踪中西部的营养损失",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-16T17:41:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "f6b614e4bc153d7b8e3f25dc12a19842",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铅"
+  ],
+  "en_title": "University of Illinois Leads $2.94 Million Project to Trace Nutrient Losses in Midwest Watersheds"
+ },
+ {
+  "title": "谷物象甲推出用于商业谷物设施的双机器人包",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-16T17:03:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "1b4c8ae471b5f16748a28add4e19c596",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "谷物"
+  ],
+  "en_title": "Grain Weevil Launches Dual Robot Package for Commercial Grain Facilities"
+ },
+ {
+  "title": "弗吉尼亚农民在 2026 年 NCGA 玉米产量竞赛中创下单产最高纪录",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-16T16:36:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "d654b82e0eb78cdb3f276d18a1069e07",
+  "score": 84,
+  "priority": "P1",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "玉米"
+  ],
+  "en_title": "Virginia Farmer Records Top Yield in 2026 NCGA Corn Yield Contest"
  },
  {
   "title": "【独家】国产大豆价格回温",
