@@ -1,5 +1,34 @@
 [
  {
+  "title": "油轮袭击掩盖供过于求的担忧，油价上涨",
+  "url": "",
+  "summary": "原油价格今天走高，延续了本周早些时候的涨势，因为波斯湾油轮袭击事件的每日报道引起了市场参与者的注意，并使其远离了供应过剩的预测。截至撰写本文时，布伦特原油交易价格为每桶 88.05 美元，我们",
+  "pub_time": "2026-12-17T05:40:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "db5740a66f932f0276a83ca6425a5d7d",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "上涨",
+   "过剩"
+  ],
+  "en_title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears"
+ },
+ {
   "title": "螺纹钢期货飘红，钢价反弹乏力",
   "url": "https://news.mysteel.com/a/26121712/872D945DA5FC6BF3.html",
   "summary": "",
@@ -103,27 +132,8 @@
   "en_title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%"
  },
  {
-  "title": "黑色期货早报：各品种多数上涨，多机构料螺纹钢震荡运行",
-  "url": "https://news.mysteel.com/a/26121709/1DC42EE4F9DD2785.html",
-  "summary": "",
-  "pub_time": "2026-12-17T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d96ca2c22cbddc0d8869575bbbfbd99c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel：31个省级电网工商业用户全面入市进度全览（三）",
-  "url": "https://news.mysteel.com/a/26121709/E4D588EFFE98B89B.html",
+  "url": "https://news.mysteel.com/a/26121709/07AD303C76BE6D2F.html",
   "summary": "",
   "pub_time": "2026-12-17T01:00:00Z",
   "source": "上海钢联Mysteel",
@@ -134,25 +144,6 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "福建省九成钢铁行业差别电价资金用于支持转型升级、节能降碳",
-  "url": "https://news.mysteel.com/a/26121709/CBA5E2E81BA7BD8A.html",
-  "summary": "",
-  "pub_time": "2026-12-17T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "ffc33be067c0b01e2f9636340a12560e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -172,6 +163,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "福建省九成钢铁行业差别电价资金用于支持转型升级、节能降碳",
+  "url": "https://news.mysteel.com/a/26121709/32BACA3317C1F580.html",
+  "summary": "",
+  "pub_time": "2026-12-17T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ffc33be067c0b01e2f9636340a12560e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -281,6 +291,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "83032a663da83d26ded3ec790513a242",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色期货早报：各品种多数上涨，多机构料螺纹钢震荡运行",
+  "url": "https://news.mysteel.com/a/26121709/7A8D7B7946697D4F.html",
+  "summary": "",
+  "pub_time": "2026-12-17T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "d96ca2c22cbddc0d8869575bbbfbd99c",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1038,25 +1067,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月17日大连玉米期货行情早报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/0549822589.shtml",
-  "summary": "",
-  "pub_time": "2026-12-16T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "d1396d291524bacf3489e47eb0a7aef0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月17日大连大豆期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/2955917374.shtml",
   "summary": "",
@@ -1330,6 +1340,25 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "f8b4262a4b81aa0217bfe66e9b0f1ac2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月17日大连玉米期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/17/0549822589.shtml",
+  "summary": "",
+  "pub_time": "2026-12-16T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "5e3c59886dc88d701baa132944d749a0",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1619,31 +1648,6 @@
    "进口"
   ],
   "en_title": "India’s Crude Oil Imports Slump 16% to Three-Month Low"
- },
- {
-  "title": "随着新任首席执行官宣布重大战略调整，BP股价下挫",
-  "url": "",
-  "summary": "周二，在能源巨头英国石油公司（BP）宣布计划在新一轮战略调整中加倍实施削减成本的方案并将其借款额减半后，该公司股价大幅下挫。在纽约举行的资本市场日活动上，首席执行官Meg O’Neill承诺将加大这家碳氢化合物巨头的力度，以巩固其资产负债表。",
-  "pub_time": "2026-12-16T15:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "d8f4306f50d420b7569a5412c0499099",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul"
  },
  {
   "title": "Freegold 在阿拉斯加开采了 14.6 克黄金",
@@ -2156,25 +2160,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "四川省：加快红格南钒钛磁铁矿全产业链开发",
-  "url": "https://news.mysteel.com/a/26121608/DD617D6CE2205D60.html",
-  "summary": "",
-  "pub_time": "2026-12-16T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "31582d27d7c85fa7a60a1664366779f8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -3322,63 +3307,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "5fce2dadcb146bcebd1411f8b52ac794",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "伊朗计划将100万桶原油加工成成品油，以提高石油出口价值",
-  "url": "https://news.mysteel.com/a/26121514/0F434CA86DC44825.html",
-  "summary": "",
-  "pub_time": "2026-12-15T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "07bf8c406ed113e61dc277a2bd45ae06",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "印尼考虑在2027年将燃油价格上调至多30%",
-  "url": "https://news.mysteel.com/a/26121513/E85D42E97DC7E3DC.html",
-  "summary": "",
-  "pub_time": "2026-12-15T05:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "69db1e0278d8bcd49d66ab8c0a35c811",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "尽管存在风险，油轮仍重返霍尔木兹海峡附近的原油转运枢纽",
-  "url": "https://news.mysteel.com/a/26121513/381C382246CEF051.html",
-  "summary": "",
-  "pub_time": "2026-12-15T05:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "56057e4279c5d1c64d2e017ff2350d9f",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
