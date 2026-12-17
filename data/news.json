@@ -1,5 +1,31 @@
 [
  {
+  "title": "美国的人工智能野心取决于赢得核能竞赛",
+  "url": "",
+  "summary": "美国和中国之间的竞争将不仅仅取决于人工智能（AI）、先进计算和军事技术。它还将取决于谁能够产生为其供电所需的电力。美国拥有世界领先的科技公司，但",
+  "pub_time": "2026-12-17T18:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "452068a34f36405141c50a982ee85f31",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "能源"
+  ],
+  "en_title": "America’s AI Ambitions Depend on Winning the Nuclear Energy Race"
+ },
+ {
   "title": "欧盟在新的俄罗斯制裁计划中瞄准了 735 艘影子舰队船只",
   "url": "",
   "summary": "欧盟周四通过了针对俄罗斯的第22项制裁方案，将74艘船只列入其影子船队黑名单，并禁止欧盟为在俄罗斯投保的石油和液化天然气油轮提供海上服务。新限制令欧盟受制裁船舶数量增至 735 艘，此前 11 艘船舶受到制裁",
@@ -776,33 +802,6 @@
   "is_elite": false
  },
  {
-  "title": "石油出口翻一番可增加 837,000 个就业岗位，并使加拿大 GDP 增长 7.3%",
-  "url": "",
-  "summary": "加拿大不断增长的原油产量和出口、在亚洲市场不断扩大的立足点，以及联邦政府支持的通往西海岸的日产量 100 万桶的新管道，促使弗雷泽研究所的经济学家建立了模型，分析到 2030 年石油出口量翻一番对加拿大意味着什么。",
-  "pub_time": "2026-12-17T01:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "1a86b31fb498177305c21eb7fad31d22",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "出口"
-  ],
-  "en_title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%"
- },
- {
   "title": "纽约金价16日大幅走低",
   "url": "https://news.mysteel.com/a/26121709/1DF89C9A578388CE.html",
   "summary": "",
@@ -1167,84 +1166,6 @@
    "金属"
   ],
   "en_title": "US advances Metals Company’s seabed mining bid"
- },
- {
-  "title": "伊利诺伊大学牵头 294 万美元的项目追踪中西部的营养损失",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-16T17:41:00Z",
-  "source": "Grainnet",
-  "_cat": "基本金属",
-  "dedup_key": "f6b614e4bc153d7b8e3f25dc12a19842",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铅"
-  ],
-  "en_title": "University of Illinois Leads $2.94 Million Project to Trace Nutrient Losses in Midwest Watersheds"
- },
- {
-  "title": "谷物象甲推出用于商业谷物设施的双机器人包",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-16T17:03:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "1b4c8ae471b5f16748a28add4e19c596",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "谷物"
-  ],
-  "en_title": "Grain Weevil Launches Dual Robot Package for Commercial Grain Facilities"
- },
- {
-  "title": "弗吉尼亚农民在 2026 年 NCGA 玉米产量竞赛中创下单产最高纪录",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-16T16:36:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "d654b82e0eb78cdb3f276d18a1069e07",
-  "score": 84,
-  "priority": "P1",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "玉米"
-  ],
-  "en_title": "Virginia Farmer Records Top Yield in 2026 NCGA Corn Yield Contest"
  },
  {
   "title": "【独家】国产大豆价格回温",
