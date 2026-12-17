@@ -1,5 +1,136 @@
 [
  {
+  "title": "英国为期五天的天然气缓冲使其面临冬季能源冲击",
+  "url": "",
+  "summary": "英国的五天天然气缓冲使其面临冬季能源冲击英国的天然气储存量仅够满足最近五天的消费量，使其面临冬季供应冲击的危险。其最大进口码头的液化天然气发货量已飙升至最高水平",
+  "pub_time": "2026-12-17T23:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "847925d6b43cf8b50730b5e199ef0bf2",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "天然气",
+   "能源"
+  ],
+  "en_title": "Britain’s Five-Day Gas Buffer Leaves It Exposed to a Winter Energy Shock"
+ },
+ {
+  "title": "美洲矿业使金岩资源增加 17%",
+  "url": "",
+  "summary": "Mining Americas（多伦多证券交易所股票代码：MAI；美国场外交易代码：MAIFF）已将其位于内华达州的露天金岩项目的指示黄金资源量提高了 17%，因为其目标是... Mining Americas 将金岩资源量提高了 17% 的帖子首先出现在《北方矿工》上。",
+  "pub_time": "2026-12-17T21:50:33Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "4a645915d3836ed7a44558fbdaf1933e",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Mining Americas boosts Gold Rock resource 17%"
+ },
+ {
+  "title": "Codelco 考虑将 Chuquicamata 矿坑延长至 2038 年",
+  "url": "",
+  "summary": "智利国有的 Codelco 正在考虑将 Chuquicamata 的露天开采期限延长 9 年，直至 2038 年，因为其地下铜矿的开采进度慢于预期。",
+  "pub_time": "2026-12-17T21:10:00Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "132a9e5f5660fe1f3a02ef651d2f8851",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "Codelco weighs extending Chuquicamata pit to 2038"
+ },
+ {
+  "title": "Talon 发现了第二个 Boulderdash 镍铜矿",
+  "url": "",
+  "summary": "Talon Metals（多伦多证券交易所代码：TLO；美国场外交易代码：TLOFF）在其位于密歇根州的 Boulderdash 镍铜矿区发现了第二个矿化管道，从而加强了其寻找其他矿化管道的努力。",
+  "pub_time": "2026-12-17T21:00:39Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "0e5aa541a3e17f91230d94e6f79f1f29",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铜",
+   "镍"
+  ],
+  "en_title": "Talon makes second Boulderdash nickel-copper discovery"
+ },
+ {
+  "title": "Talon 发现了第二个 Boulderdash 镍铜矿",
+  "url": "",
+  "summary": "Talon 的目标是扩大国内镍和铜的供应，以减少美国使用的进口关键矿物。",
+  "pub_time": "2026-12-17T21:00:00Z",
+  "source": "Mining.com",
+  "_cat": "基本金属",
+  "dedup_key": "1c61b9e792757def71ae7c7bfe4eba71",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铜",
+   "镍"
+  ],
+  "en_title": "Talon makes second Boulderdash nickel-copper discovery"
+ },
+ {
   "title": "随着燃料短缺加剧，俄罗斯炼油厂的开工率降至一半",
   "url": "",
   "summary": "12月份，俄罗斯炼油厂的原油加工量仍仅为名义产能的大约一半，在乌克兰的无人机袭击之后，多达10家主要设施被迫停产，导致这个全球最大的石油生产国之一日益依赖进口燃料。炼油厂的平均加工量仅为",
@@ -52,6 +183,32 @@
    "谷物"
   ],
   "en_title": "GrainCorp receivals near 7Mt; fuel program welcomed"
+ },
+ {
+  "title": "美洲矿业使金岩资源增加 17%",
+  "url": "",
+  "summary": "此次更新是 2021 年以来存款的首次更新。",
+  "pub_time": "2026-12-17T19:01:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "f954dbe8d3de62bc49d2ff9857c7fe48",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Mining Americas boosts Gold Rock resource 17%"
  },
  {
   "title": "尽管刚果下令取消卡莫阿-卡库拉招标，但艾芬豪股价随铜价反弹",
@@ -214,7 +371,7 @@
   "title": "西点军校深度拓展亚利桑那州黄金区",
   "url": "",
   "summary": "西点黄金公司（TSXV：WPG；美国场外交易代码：WPGCF）已扩大了其位于亚利桑那州的 Gold Chain 项目的矿化范围，新的钻探表明存在含金矿脉系统...《北方矿工》首先报道了西点军校将亚利桑那州金矿带深度扩展后的消息。",
-  "pub_time": "2026-12-17T16:14:53Z",
+  "pub_time": "2026-12-17T16:55:53Z",
   "source": "NorthernMiner",
   "_cat": "贵金属",
   "dedup_key": "af7207b0c79249e4ad569dbda636acef",
@@ -235,33 +392,6 @@
    "黄金"
   ],
   "en_title": "West Point extends Arizona gold zone at depth"
- },
- {
-  "title": "Talon 发现了第二个 Boulderdash 镍铜矿",
-  "url": "",
-  "summary": "Talon Metals（多伦多证券交易所代码：TLO；美国场外交易代码：TLOFF）在其位于密歇根州的 Boulderdash 镍铜矿区发现了第二个矿化管道，从而加强了其寻找其他矿化管道的努力。",
-  "pub_time": "2026-12-17T15:48:39Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "0e5aa541a3e17f91230d94e6f79f1f29",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "镍"
-  ],
-  "en_title": "Talon makes second Boulderdash nickel-copper discovery"
  },
  {
   "title": "中美继续努力延长贸易休战",
@@ -289,18 +419,18 @@
   "en_title": "China-U.S. to Keep Working to Extend Trade Truce"
  },
  {
-  "title": "美洲矿业使金岩资源增加 17%",
+  "title": "安托法加斯塔开始测试 $4.4B Centinela 工厂",
   "url": "",
-  "summary": "Mining Americas（多伦多证券交易所股票代码：MAI；美国场外交易代码：MAIFF）已将其位于内华达州的露天金岩项目的指示黄金资源量提高了 17%，因为其目标是... Mining Americas 将金岩资源量提高了 17% 的帖子首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-17T15:01:33Z",
+  "summary": "安托法加斯塔 (LSE: ANTO) 已开始在其位于智利北部的 Centinela 铜矿扩建项目中测试第二个选矿厂，该项目耗资 44 亿美元（64 亿加元），该矿的建设正在... 安托法加斯塔开始测试价值 44 亿美元的 Centinela 工厂的消息首先出现在《北方矿工》上。",
+  "pub_time": "2026-12-17T15:10:00Z",
   "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "4a645915d3836ed7a44558fbdaf1933e",
+  "_cat": "能源",
+  "dedup_key": "c95a6d2899799eb4ebdbc8070cd6af33",
   "score": 84,
   "priority": "P2",
-  "topic": "贵金属",
+  "topic": "能源",
   "tags": [
-   "贵金属",
+   "能源",
    "大宗商品",
    "国外",
    "中文翻译",
@@ -309,10 +439,11 @@
   ],
   "is_elite": false,
   "keywords": [
-   "贵金属",
-   "黄金"
+   "能源",
+   "天然气",
+   "锡"
   ],
-  "en_title": "Mining Americas boosts Gold Rock resource 17%"
+  "en_title": "Antofagasta starts testing $4.4B Centinela plant"
  },
  {
   "title": "Codelco 排除关闭 Chuquicamata 铜矿联合体的可能性",
@@ -366,45 +497,18 @@
   "en_title": "Chile charges Anglo American over Los Bronces discharges"
  },
  {
-  "title": "随着存储水平下降至 56%，欧洲天然气价格反弹",
+  "title": "西点军校深度拓展亚利桑那州黄金区",
   "url": "",
-  "summary": "周四早些时候，欧洲基准天然气价格出现数日来的首次上涨，原因是油价连续第二天上涨，而欧盟储存地点的剩余天然气水平持续下降。荷兰产权转让基金 (TTF) 的前月价格是欧洲天然气的基准",
-  "pub_time": "2026-12-17T13:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "13c09057f71fcbb2752f2ef6f76e21ce",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气",
-   "价"
-  ],
-  "en_title": "European Gas Prices Rebound as Storage Levels Dip to 56%"
- },
- {
-  "title": "Codelco 考虑将 Chuquicamata 矿坑延长至 2038 年",
-  "url": "",
-  "summary": "智利国有的 Codelco 正在考虑将 Chuquicamata 的露天开采期限延长 9 年，直至 2038 年，因为其地下铜矿的开采进度慢于预期。",
-  "pub_time": "2026-12-17T12:53:00Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "132a9e5f5660fe1f3a02ef651d2f8851",
+  "summary": "这是 Gold Chain 获得全额资助的 30,000 米钻探活动的第一个成果。",
+  "pub_time": "2026-12-17T13:14:53Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "3b2fc4c62aa32245a5a9565d9bb856f6",
   "score": 84,
   "priority": "P2",
-  "topic": "基本金属",
+  "topic": "贵金属",
   "tags": [
-   "基本金属",
+   "贵金属",
    "大宗商品",
    "国外",
    "中文翻译",
@@ -413,35 +517,10 @@
   ],
   "is_elite": false,
   "keywords": [
-   "基本金属"
+   "贵金属",
+   "黄金"
   ],
-  "en_title": "Codelco weighs extending Chuquicamata pit to 2038"
- },
- {
-  "title": "转移人工智能任务可以帮助中国缓解电力限制",
-  "url": "",
-  "summary": "新能源联盟（NEX）中国的一份新报告显示，中国的八个国家人工智能计算集群可以利用工作负载灵活性来执行较低敏感度的任务，以降低数据中心和电力成本，缓解电网拥堵并降低排放。 NEX中国与清华大学进行场景",
-  "pub_time": "2026-12-17T12:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "e50a4dcfba3c7c899508e079f0667c94",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡"
-  ],
-  "en_title": "Shifting AI Tasks Could Help China Ease Power Constraints"
+  "en_title": "West Point extends Arizona gold zone at depth"
  },
  {
   "title": "安托法加斯塔 (Antofagasta) 耗资 44 亿美元的 Centinela 扩建项目即将启动",
@@ -519,34 +598,6 @@
    "基本金属"
   ],
   "en_title": "SunRice reports loss of $19M for HY27 on reduced crop size"
- },
- {
-  "title": "随着石油需求下滑，中国碳排放量将出现十年来首次下降",
-  "url": "",
-  "summary": "分析师和研究人员表示，由于石油消费量下降和可再生能源的激增抵消了煤炭相关排放量的小幅增加，预计中国今年的排放量将出现十年来的首次下降。尽管全球最大污染国中国的排放量预计会下降",
-  "pub_time": "2026-12-17T11:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "5794cde1e1a5e4cb06003c294ed32b1d",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "下跌",
-   "需求"
-  ],
-  "en_title": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps"
  },
  {
   "title": "每日钢市：钢厂亏损减产，成本托底，钢价或底部震荡",
@@ -2201,85 +2252,6 @@
    "黄金"
   ],
   "en_title": "Freegold cuts 14.6g gold in Alaska"
- },
- {
-  "title": "伦敦研讨会：McEwen的45亿美元铜矿勘探凸显了采矿热潮的缺失环节",
-  "url": "",
-  "summary": "Rob McEwen需要高达45亿美元（65亿加元）的资金，才能使阿根廷的Los Azules铜矿项目投入生产。目前，他看到了采矿业的繁荣……这篇文章《伦敦研讨会：麦克尤恩45亿美元的铜矿项目凸显采矿业繁荣的缺失环节》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-16T13:15:50Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "acc51e74333b555fb9e87d2292443b9d",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "London Symposium: McEwen’s $4.5B copper quest highlights missing piece of mining boom"
- },
- {
-  "title": "伦敦研讨会视频：谁获得了金矿开采者的现金？",
-  "url": "",
-  "summary": "黄金从每盎司近 5,600 美元（8,089.21 加元）回落。到 11 月下旬，生产商仍拥有足够的现金来提高股息……伦敦研讨会后视频：谁获得了金矿商的现金？首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-16T12:30:15Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "ba920d49354cd257cb0b0c09c6446e26",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "London Symposium video: Who gets gold miners’ cash?"
- },
- {
-  "title": "播客：Vicuña将重塑阿根廷的铜业，前矿业副部长Juan Biset出镜",
-  "url": "",
-  "summary": "本周的节目将由Nicholson y Cano的合伙人、阿根廷前矿业和可持续发展副部长Juan Biset与主持人Adrian进行对话……这篇文章《播客：Vicuña将重塑阿根廷铜业，前矿业副部长Juan Biset做客》最初发表在《北方报》上。",
-  "pub_time": "2026-12-16T12:15:40Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "646b0b4f54e167b59898a7f8a3bfb6f0",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "锡"
-  ],
-  "en_title": "Podcast: Vicuña set to reshape Argentina copper, ft ex-mining undersecretary Juan Biset"
  },
  {
   "title": "面向华尔街，Mysteel讲述中国大宗商品的那一吨",
