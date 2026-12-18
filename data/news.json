@@ -1,5 +1,83 @@
 [
  {
+  "title": "美国石油钻井活动持续增加",
+  "url": "",
+  "summary": "根据贝克休斯周五发布的新数据，美国在最新报告期内活跃的油气钻井平台总数有所增加。美国目前的钻井总数为 612 座，比去年同期增加了 70 座。在……期间，活跃的石油钻井平台数量增加至476座。",
+  "pub_time": "2026-12-18T19:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "10f33e53daefcbfabb6f612f7ae903c2",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "锡"
+  ],
+  "en_title": "U.S. Oil Drilling Continues to Increase"
+ },
+ {
+  "title": "中国正在打破俄罗斯对中亚武器市场的垄断",
+  "url": "",
+  "summary": "中国正凭借高科技防空系统，逐步但持续地进军中亚市场。在9月27日的阅兵式上，土库曼斯坦首次展示了中国的FK-2000型短程防空系统。FK-2000是中国第四款地对空导弹系统。",
+  "pub_time": "2026-12-18T19:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "1afce87fb57774d0e49277674e4c0877",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market"
+ },
+ {
+  "title": "I-80 Gold 的 Cove 资本成本增加了一倍多",
+  "url": "",
+  "summary": "新的可行性研究报告将初始资本设定为3.91亿美元，这使Cove的开发进度进一步延后。",
+  "pub_time": "2026-12-18T17:47:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "b519625e7944d94089bf74596cbe162e",
+  "score": 84,
+  "priority": "P1",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "I-80 Gold’s Cove capital cost more than doubles"
+ },
+ {
   "title": "Sprott、Yellow Cake 关注 100 亿美元铀基金",
   "url": "",
   "summary": "该交易将增加 Sprott 的库存，该公司已经是世界上最大的实物铀持有者。",
@@ -536,58 +614,6 @@
   "en_title": "London Symposium: Boyd looks forward to 50 years at Hope Bay as he recalls storied career"
  },
  {
-  "title": "载有130万桶委内瑞拉石油开往中国的油轮掉头",
-  "url": "",
-  "summary": "彭博社监测的油轮跟踪数据显示，本月早些时候运载委内瑞拉原油的两艘油轮已抵达中国，目前正开往马来西亚和新加坡，这表明中国炼油厂可能需要等待更长的时间才能最终收到自去年以来的第一批委内瑞拉石油。",
-  "pub_time": "2026-12-18T11:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "c17ec1e1c0f64ac911a9b1e43b6e95ef",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn"
- },
- {
-  "title": "韩国批准再投资 76 亿美元建设德克萨斯州大型天然气发电厂",
-  "url": "",
-  "summary": "韩国财政经济部周五表示，韩国已批准拨款 76 亿美元，用于在德克萨斯州开发一座大型天然气发电厂的投资工具。位于德克萨斯州恩西纳尔的 Star 项目耗资 223 亿美元，将成为一个能源基础设施园区，装机容量为 6.47 吉瓦 (GW)",
-  "pub_time": "2026-12-18T10:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "9bca1f245c56ba5819cac9495a0fcc9c",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气"
-  ],
-  "en_title": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant"
- },
- {
   "title": "每日钢市：焦炭期货大跌超3%，钢价涨势受阻",
   "url": "https://news.mysteel.com/a/26121818/FFA6E3951C18A361.html",
   "summary": "",
@@ -707,33 +733,6 @@
    "供应"
   ],
   "en_title": "Anglo American keeps Chile mine open as spill strains drinking-water supply"
- },
- {
-  "title": "高盛警告石油托运人将面临长期痛苦",
-  "url": "",
-  "summary": "高盛预测，在中东战争结束之前，海上运输的货运成本将继续居高不下，理由是船对船转运和波斯湾船只遭到袭击导致油轮运价飙升。 “由于中东冲突有效遏制了运费，运费仍然很高。",
-  "pub_time": "2026-12-18T08:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "贵金属",
-  "dedup_key": "651b8da5cd1c16c6bbdcb054db891114",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "原油"
-  ],
-  "en_title": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers"
  },
  {
   "title": "Mysteel：318家钢企完成超低排放改造公示",
@@ -1390,32 +1389,6 @@
    "大涨"
   ],
   "en_title": "Copper price surges back above $12,000 as short sellers retreat"
- },
- {
-  "title": "西点军校深度拓展亚利桑那州黄金区",
-  "url": "",
-  "summary": "西点黄金公司（TSXV：WPG；美国场外交易代码：WPGCF）已扩大了其位于亚利桑那州的 Gold Chain 项目的矿化范围，新的钻探表明存在含金矿脉系统...《北方矿工》首先报道了西点军校将亚利桑那州金矿带深度扩展后的消息。",
-  "pub_time": "2026-12-17T16:55:53Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "af7207b0c79249e4ad569dbda636acef",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "West Point extends Arizona gold zone at depth"
  },
  {
   "title": "【独家】糯稻低价频出，市场愈发谨慎",
@@ -2303,32 +2276,6 @@
    "基本金属"
   ],
   "en_title": "Chile charges Anglo American over Los Bronces discharges"
- },
- {
-  "title": "西点军校深度拓展亚利桑那州黄金区",
-  "url": "",
-  "summary": "这是 Gold Chain 获得全额资助的 30,000 米钻探活动的第一个成果。",
-  "pub_time": "2026-12-17T13:14:53Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "3b2fc4c62aa32245a5a9565d9bb856f6",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "West Point extends Arizona gold zone at depth"
  },
  {
   "title": "GRDC国家豆类扩建项目初具规模",
