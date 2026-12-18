@@ -1,8 +1,115 @@
 [
  {
-  "title": "Angola’s Oil Production Dips Below Government Target",
+  "title": "随着天然气短缺加剧，伊朗的工厂停电",
   "url": "",
-  "summary": "Angola’s crude oil production slipped in November to below 1 million barrels per day (bpd) and below the government’s expectations as one of Africa’s top oil producers still struggles to revive output two years after it left OPEC. Angola’s crude oil production averaged 978,645 bpd in November, down",
+  "summary": "随着天然气短缺情况的加剧，伊朗正在让大学停课，并每周多达三天削减工业园区的电力供应，而战争期间丧失的部分生产能力预计要到2028年才能恢复。伊朗国家天然气公司周五警告称，家庭",
+  "pub_time": "2026-12-18T17:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "0658d9ed35bb11ed6808778f23227039",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "短缺"
+  ],
+  "en_title": "Iran's Factories Lose Power as Gas Shortages Worsen"
+ },
+ {
+  "title": "惠好矿业的Gold X2交易为5亿美元的预付矿产销售协议敞开了大门",
+  "url": "",
+  "summary": "该协议为惠好提供了一个机会，帮助为安大略省一个规模较大的未开发黄金项目提供融资。",
+  "pub_time": "2026-12-18T17:10:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "3b189bb5c1d81dc16283118852fa0941",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "小麦"
+  ],
+  "en_title": "Wheaton’s Gold X2 deal opens door to $500 million stream"
+ },
+ {
+  "title": "俄罗斯对燃料生产商的补贴翻番，创历史新高",
+  "url": "",
+  "summary": "俄罗斯将向其燃料生产商支付创纪录的年度补贴，金额将是2025年支出的两倍多，而其燃料生产则受到乌克兰持续无人机袭击的冲击。俄罗斯采用一种名为“缓冲机制”的燃料补贴形式。根据自2019年起实施的这一机制，石油……",
+  "pub_time": "2026-12-18T16:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "87d3ce870d06dcd0f2d9e5252fc7e82f",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "燃料"
+  ],
+  "en_title": "Russia’s Subsidies for Fuel Producers Double to Record High"
+ },
+ {
+  "title": "伊朗局势升级可能导致油价进一步上涨",
+  "url": "",
+  "summary": "布伦特原油价格反弹至90美元，原因是中东供应风险不断升级，有可能抵消亚洲疲软的石油需求。ICE布伦特原油价格重回每桶90美元，与上周持平，但弥补了本周中期的每桶7美元跌幅。伊朗对霍尔木兹海峡航运的袭击一直没有停止；然而，",
+  "pub_time": "2026-12-18T16:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "2f96e6895b07d71b0c1c82b7e6bebdf4",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价"
+  ],
+  "en_title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher"
+ },
+ {
+  "title": "安哥拉的石油产量降至政府目标以下",
+  "url": "",
+  "summary": "作为非洲主要产油国之一，安哥拉的原油产量在11月降至每天100万桶（bpd）以下，低于政府的预期。在退出欧佩克两年后，安哥拉仍在努力恢复产量。安哥拉11月的原油日均产量为97.8645万桶，环比下降",
   "pub_time": "2026-12-18T15:30:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -27,9 +134,9 @@
   "en_title": "Angola’s Oil Production Dips Below Government Target"
  },
  {
-  "title": "Copper Fox puts $913M value on Arizona project",
+  "title": "Copper Fox 对亚利桑那州项目的估值为 9.13 亿美元",
   "url": "",
-  "summary": "Copper Fox Metals (TSXV: CUU; US-OTC: CPFXF) has outlined a $478-million (C$689-million) development plan for its Van Dyke copper project in Arizona that would recover... The post Copper Fox puts $913M value on Arizona project appeared first on The Northern Miner .",
+  "summary": "Copper Fox Metals（TSXV：CUU；美国场外交易代码：CPFXF）为其位于亚利桑那州的 Van Dyke 铜项目制定了一项价值 4.78 亿美元（6.89 亿加元）的开发计划，该计划将恢复... Copper Fox 对亚利桑那项目估值 9.13 亿美元的文章首先出现在《北方矿工》上。",
   "pub_time": "2026-12-18T15:14:04Z",
   "source": "NorthernMiner",
   "_cat": "基本金属",
@@ -53,9 +160,35 @@
   "en_title": "Copper Fox puts $913M value on Arizona project"
  },
  {
-  "title": "Why Cheaper Oil Won’t Bring Down Your Electricity Bill",
+  "title": "派拉蒙在俄勒冈州率先获得黄金许可",
   "url": "",
-  "summary": "Americans are finally getting some relief at the gasoline pump. After a year of unusually high fuel prices, gasoline prices have fallen substantially from their summer peaks, providing some welcome relief to household budgets. According to AAA’s latest report, the national average price of regular g",
+  "summary": "派拉蒙内华达黄金公司 (NYSE-A: PZG) 表示，其 Grassy Mountain 黄金项目是第一个通过俄勒冈州长达 35 年的使用化学品矿山许可程序的项目。",
+  "pub_time": "2026-12-18T15:08:34Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "2fcd23435e7777af67e7ca544cb98801",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Paramount wins Oregon gold permits in state first"
+ },
+ {
+  "title": "为什么油价下跌不会降低您的电费",
+  "url": "",
+  "summary": "美国人终于在加油站感受到了些许喘息。经过一年异常高企的油价之后，汽油价格已较夏季高点大幅回落，为家庭预算带来了一些可喜的喘息空间。根据美国汽车协会（AAA）的最新报告，全国普通汽油的平均价格为……",
   "pub_time": "2026-12-18T15:00:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -79,9 +212,9 @@
   "en_title": "Why Cheaper Oil Won’t Bring Down Your Electricity Bill"
  },
  {
-  "title": "Wheaton’s Gold X2 deal opens door to $500M stream",
+  "title": "Wheaton 的 Gold X2 交易为 5 亿美元资金流打开了大门",
   "url": "",
-  "summary": "Wheaton Precious Metals (TSX, NYSE: WPM) has agreed to invest $50 million (C$72.1 million) in Gold X2 Mining’s (TSXV, NYSE-A: AUXX) Moss gold project in... The post Wheaton’s Gold X2 deal opens door to $500M stream appeared first on The Northern Miner .",
+  "summary": "Wheaton Precious Metals (TSX, NYSE: WPM) 已同意向 Gold X2 Mining (TSXV, NYSE-A: AUXX) 的 Moss 金矿项目投资 5,000 万美元（7,210 万加元）。 Wheaton 的 Gold X2 交易开启了 5 亿美元的大门，该消息首先出现在《The Northern Miner》上。",
   "pub_time": "2026-12-18T14:59:23Z",
   "source": "NorthernMiner",
   "_cat": "贵金属",
@@ -106,9 +239,9 @@
   "en_title": "Wheaton’s Gold X2 deal opens door to $500M stream"
  },
  {
-  "title": "I-80 Gold’s Cove capital cost more than doubles",
+  "title": "I-80 Gold 的 Cove 资本成本增加了一倍多",
   "url": "",
-  "summary": "I-80 Gold (TSX: IAU; NYSE-A: IAUX) faces more than double the previously estimated cost of developing its Cove underground gold project in Nevada, with nearly... The post I-80 Gold’s Cove capital cost more than doubles appeared first on The Northern Miner .",
+  "summary": "I-80 Gold（多伦多证券交易所股票代码：IAU；纽约证券交易所股票代码：IAUX）在内华达州开发其 Cove 地下黄金项目的成本是之前估计的两倍多，几乎... I-80 Gold 后的 Cove 资本成本增加了一倍以上，首先出现在《北方矿工》上。",
   "pub_time": "2026-12-18T14:40:39Z",
   "source": "NorthernMiner",
   "_cat": "贵金属",
@@ -132,9 +265,9 @@
   "en_title": "I-80 Gold’s Cove capital cost more than doubles"
  },
  {
-  "title": "Cyber Attack Hits Orlen’s Operations in Three European Countries",
+  "title": "Orlen在三个欧洲国家的业务遭受网络攻击",
   "url": "",
-  "summary": "Polish oil and gas giant Orlen has suffered a massive cyber attack, which crippled part of its operations in Poland, Czechia, and Lithuania for hours. Due to the cyber attack, Orlen was also forced to suspend natural gas trading on the Polish Power Exchange. Still, essential energy infrastructure, i",
+  "summary": "波兰石油和天然气巨头Orlen遭遇大规模网络攻击，导致其在波兰、捷克和立陶宛的部分业务瘫痪数小时。由于此次网络攻击，Orlen还被迫暂停了在波兰电力交易所的天然气交易。尽管如此，关键能源基础设施，即",
   "pub_time": "2026-12-18T14:30:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -157,6 +290,32 @@
   "en_title": "Cyber Attack Hits Orlen’s Operations in Three European Countries"
  },
  {
+  "title": "创始人扩大苏里南金矿发现",
+  "url": "",
+  "summary": "Founders Metals（多伦多证券交易所股票代码：FDR；美国场外交易代码：FDMIF）扩大了苏里南东南部 Antino 项目的两个金矿发现范围，增加了其勘探潜力。",
+  "pub_time": "2026-12-18T14:00:08Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "9d1c0ba5dee8dec87123f68452700c0a",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Founders extends Suriname gold discoveries"
+ },
+ {
   "title": "武钢云谷·硅钢材料科技园首发项目热负荷试车成功",
   "url": "https://news.mysteel.com/a/26121822/D69F4274FD790FBC.html",
   "summary": "",
@@ -176,9 +335,9 @@
   "is_elite": false
  },
  {
-  "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
+  "title": "中国和印度希望在2027年海湾石油合同中加入免责条款",
   "url": "",
-  "summary": "Chinese and Indian refiners demand flexibility and exemption clauses in the 2027 term contracts with the Middle Eastern producers following this year’s disruption to supplies amid the Iran war, industry sources have told Reuters. Just two weeks before the new year, refiners in the top Asian crude oi",
+  "summary": "业内消息人士告诉路透社，继今年伊朗战争导致供应中断后，中国和印度炼油商要求在与中东生产商签订的 2027 年定期合同中加入灵活性和豁免条款。距离新年仅两周，亚洲顶级原油炼油厂",
   "pub_time": "2026-12-18T13:30:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -221,9 +380,9 @@
   "is_elite": false
  },
  {
-  "title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs",
+  "title": "油轮袭击使伊拉克石油生命线成为焦点",
   "url": "",
-  "summary": "Politics, Geopolitics & Conflict Iran's attacks on tankers off Basra have put Baghdad in a particularly uncomfortable position. Iraq has spent much of this year trying to stay out of a direct confrontation with Tehran, even as Iranian-backed militias operate on its territory and Washington demands t",
+  "summary": "政治、地缘政治与冲突\n伊朗对巴士拉附近油轮的袭击使巴格达陷入了尤为尴尬的境地。尽管伊朗支持的民兵在其境内活动，且华盛顿要求……，但伊拉克今年大部分时间都在努力避免与德黑兰直接对抗。",
   "pub_time": "2026-12-18T12:30:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -247,9 +406,9 @@
   "en_title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs"
  },
  {
-  "title": "The Red Sea Could Become the Next Strait of Hormuz",
+  "title": "红海可能成为下一个霍尔木兹海峡",
   "url": "",
-  "summary": "The next major conflict over the Red Sea may be much closer than it appeared even a few weeks ago. Ethiopia is pushing for access to Eritrea's coast, and Eritrea is preparing its defense. Fighting has intensified in northern Ethiopia, Eritrea is reportedly mobilizing troops, and the dispute is pulli",
+  "summary": "下一次红海重大冲突可能比几周前看起来更接近。埃塞俄比亚正在争取进入厄立特里亚海岸，厄立特里亚正在准备防御。埃塞俄比亚北部战事愈演愈烈，据报道厄立特里亚正在调动军队，争端拉扯",
   "pub_time": "2026-12-18T12:30:00Z",
   "source": "Oilprice.com",
   "_cat": "基本金属",
@@ -272,9 +431,9 @@
   "en_title": "The Red Sea Could Become the Next Strait of Hormuz"
  },
  {
-  "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
+  "title": "伊朗袭击八艘油轮，油价飙升至 80 美元以上",
   "url": "",
-  "summary": "Oil traders began the week considering whether more crude could reach China from the Western Hemisphere. By Thursday, a wave of tanker attacks had shifted attention back to the risks of moving oil out of the Middle East. The attacks helped lift prices as traders reassessed the cost and reliability o",
+  "summary": "石油交易商本周开始考虑是否会有更多原油从西半球抵达中国。到周四，一波油轮袭击事件将人们的注意力重新转移到将石油运出中东的风险上。随着交易员重新评估网络攻击的成本和可靠性，这些攻击帮助抬高了价格。",
   "pub_time": "2026-12-18T12:30:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -301,9 +460,9 @@
   "en_title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers"
  },
  {
-  "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion",
+  "title": "TotalEnergies 通过里奥格兰德扩建项目押注美国液化天然气出口",
   "url": "",
-  "summary": "TotalEnergies is betting on expanding its leading position in U.S. LNG exports after signing a strategic agreement with NextDecade to expand the production and export capacity of the Rio Grande LNG project in Texas. TotalEnergies and NextDecade on Friday signed a Strategic Framework Agreement to joi",
+  "summary": "在与 NextDecade 签署战略协议以扩大德克萨斯州里奥格兰德液化天然气项目的生产和出口能力后，TotalEnergies 正押注于扩大其在美国液化天然气出口领域的领先地位。 TotalEnergies 和 NextDecade 周五签署战略框架协议",
   "pub_time": "2026-12-18T12:30:00Z",
   "source": "Oilprice.com",
   "_cat": "基本金属",
@@ -327,9 +486,9 @@
   "en_title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion"
  },
  {
-  "title": "London Symposium: Boyd sees 50 years at Hope Bay",
+  "title": "伦敦研讨会：博伊德展望希望湾 50 周年",
   "url": "",
-  "summary": "Agnico Eagle Mines (TSX, NYSE: AEM) could spend half a century at Hope Bay in Nunavut, Chair Sean Boyd says. The gold producer approved the... The post London Symposium: Boyd sees 50 years at Hope Bay appeared first on The Northern Miner .",
+  "summary": "Agnico Eagle Mines（多伦多证券交易所、纽约证券交易所股票代码：AEM）董事长肖恩·博伊德 (Sean Boyd) 表示，该公司可能会在努纳武特地区的希望湾度过半个世纪。黄金生产商批准了... 伦敦研讨会后：博伊德在希望湾看到 50 年首先出现在《北方矿工》上。",
   "pub_time": "2026-12-18T12:30:00Z",
   "source": "NorthernMiner",
   "_cat": "贵金属",
@@ -352,9 +511,9 @@
   "en_title": "London Symposium: Boyd sees 50 years at Hope Bay"
  },
  {
-  "title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn",
+  "title": "载有130万桶委内瑞拉石油开往中国的油轮掉头",
   "url": "",
-  "summary": "Two tankers carrying Venezuelan crude that earlier this month were signaling arrivals in China are now bound for Malaysia and Singapore, tanker-tracking data monitored by Bloomberg show, in a sign that Chinese refiners may have to wait longer to eventually receive their first Venezuelan oil since Ni",
+  "summary": "彭博社监测的油轮跟踪数据显示，本月早些时候运载委内瑞拉原油的两艘油轮已抵达中国，目前正开往马来西亚和新加坡，这表明中国炼油厂可能需要等待更长的时间才能最终收到自去年以来的第一批委内瑞拉石油。",
   "pub_time": "2026-12-18T11:30:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -499,9 +658,9 @@
   "is_elite": false
  },
  {
-  "title": "Anglo American keeps Chile mine open as spill strains drinking-water supply",
+  "title": "尽管溢漏事件导致饮用水供应紧张，但英美资源集团仍将智利矿场保持开放",
   "url": "",
-  "summary": "The miner faces up to $13.8 million in fines for river discharges and will assess the effect on copper output and costs.",
+  "summary": "该矿业公司因向河流排放污染物而面临高达1380万美元的罚款，并将评估这对铜产量和成本的影响。",
   "pub_time": "2026-12-18T08:57:00Z",
   "source": "Mining.com",
   "_cat": "基本金属",
@@ -609,33 +768,6 @@
   "is_elite": false
  },
  {
-  "title": "为何 2027 年油价可能仍居高不下",
-  "url": "",
-  "summary": "ICICI 银行以中东战争以及由此造成的供应中断为由，预测 2027 年原油价格可能会保持在高位，布伦特原油价格在今年大部分时间里将在每桶 80 美元至 90 美元之间波动。据印度银行称，布伦特原油价格可能只会跌至每桶 80 美元以下",
-  "pub_time": "2026-12-18T07:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "5766640021974a2b4c63a5c66287d645",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价"
-  ],
-  "en_title": "Why Oil Prices Could Remain Stubbornly High in 2027"
- },
- {
   "title": "黑色持仓日报：焦煤跌2.61%，方正中期增持超5千手空单",
   "url": "https://news.mysteel.com/a/26121815/D0328E495FB047E6.html",
   "summary": "",
@@ -672,35 +804,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "随着伊朗升级油轮袭击，油价预计每周上涨 5%",
-  "url": "",
-  "summary": "本周霍尔木兹海峡油轮遭受的袭击加剧，导致原油价格自本月初以来的下跌趋势出现逆转，因为供应过剩的预测让位于供应安全。截至撰写本文时，布伦特原油价格为每桶 89.31 美元，西德克萨斯中质原油价格为每桶 89.31 美元。",
-  "pub_time": "2026-12-18T05:50:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "8b48ec44714237713a4dc377ace995cc",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价",
-   "走强",
-   "周"
-  ],
-  "en_title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks"
  },
  {
   "title": "每日市场快讯 2026 年 12 月 18 日",
@@ -840,32 +943,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "2026 年石油交易最疯狂的日子",
-  "url": "",
-  "summary": "2026 年，石油期货交易的重点是伊朗战争结束的可能性，而实物货物的交易则重点关注海湾石油是否真的在移动。来自华盛顿或德黑兰的和平信号导致布伦特原油期货一天内下跌多达 13%，而当海湾出口时，实物原油价格则远高于期货价格",
-  "pub_time": "2026-12-18T01:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "46646e2057fd18d911fc1d6778c2f0dd",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Oil's Wildest Trading Days of 2026"
  },
  {
   "title": "纽约黄金、白银期价17日走高",
@@ -1037,31 +1114,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "尽管政策回滚，美国电池存储仍创历史新高",
-  "url": "",
-  "summary": "自从技术使其相对便宜以来，电池存储一直是能源转型的基石。由于这些发展和国家财政支持，美国的电池存储容量实现了跨越式增长——尽管特朗普政府取消了大多数电池存储容量",
-  "pub_time": "2026-12-18T00:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "农产品",
-  "dedup_key": "43733ee5ef77dc492c7d1b6d4ddadd0b",
-  "score": 84,
-  "priority": "P1",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品"
-  ],
-  "en_title": "U.S. Battery Storage Hits Record Highs Despite Policy Rollbacks"
  },
  {
   "title": "Mysteel早读：AI交易回暖英伟达大涨11%，陕西建筑钢材冬储调研",
@@ -2177,33 +2229,6 @@
   "is_elite": false
  },
  {
-  "title": "安托法加斯塔开始测试 $4.4B Centinela 工厂",
-  "url": "",
-  "summary": "安托法加斯塔 (LSE: ANTO) 已开始在其位于智利北部的 Centinela 铜矿扩建项目中测试第二个选矿厂，该项目耗资 44 亿美元（64 亿加元），该矿的建设正在... 安托法加斯塔开始测试价值 44 亿美元的 Centinela 工厂的消息首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-17T15:10:00Z",
-  "source": "NorthernMiner",
-  "_cat": "能源",
-  "dedup_key": "c95a6d2899799eb4ebdbc8070cd6af33",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气",
-   "锡"
-  ],
-  "en_title": "Antofagasta starts testing $4.4B Centinela plant"
- },
- {
   "title": "Codelco 排除关闭 Chuquicamata 铜矿联合体的可能性",
   "url": "",
   "summary": "由于地下矿石产量仅为原定目标的一半，这家智利矿商正在考虑将露天矿开采延伸至 2038 年。",
@@ -2546,85 +2571,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "艾芬豪电气在亚利桑那州项目生产出更多高品位铜金银矿",
-  "url": "",
-  "summary": "高品位矿化体位于公司最初发现的洞以南 400 米处。",
-  "pub_time": "2026-12-16T23:48:23Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "ef14bd151b577cf1e631714a07569c16",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "白银",
-   "铜"
-  ],
-  "en_title": "Ivanhoe Electric hits more high-grade copper-gold-silver at Arizona project"
- },
- {
-  "title": "Majestic 在 $2.6B Endeavor 交易中首次下滑",
-  "url": "",
-  "summary": "在加拿大矿业公司同意收购竞争对手 Endeavor Silver (TSX: EDR; NYSE: EXK) 后，First Majestic Silver (TSX: AG; NYSE: AG) 的股价周三暴跌 13%...First Majestic 关于 $2.6B Endeavor 交易的下滑首先出现在 The Northern Miner 上。",
-  "pub_time": "2026-12-16T21:40:00Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "f1dd3cc9e5688a23f6d94d19e88ebfba",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "下滑"
-  ],
-  "en_title": "First Majestic slides on $2.6B Endeavour deal"
- },
- {
-  "title": "P2 测量值几乎增加了三倍，表明 Gabbs 黄金",
-  "url": "",
-  "summary": "P2 Gold（多伦多证券交易所代码：PGLD；美国场外交易代码：PGLDF）在可行性研究之前，已将其位于内华达州的 Gabbs 项目的测量和指示黄金资源量增加了近两倍...P2 后测量的黄金资源量几乎增加了三倍，表明 Gabbs 项目的黄金首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-16T21:30:34Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "e0c2b84f6f99698c320b78aed59ba6cd",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "P2 nearly triples measured, indicated gold at Gabbs"
  }
 ]
