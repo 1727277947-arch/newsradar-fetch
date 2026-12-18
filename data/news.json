@@ -1,5 +1,31 @@
 [
  {
+  "title": "胡塞武装宣称袭击了沙特两家炼油厂",
+  "url": "",
+  "summary": "也门胡塞武装声称周五袭击了两个沙特炼油厂、两个发电站和一个天然气厂。沙特阿拉伯已确认吉赞的一个配电站遭到袭击，但尚未报告炼油厂或天然气厂受损的情况。该组织瞄准了一家炼油厂和",
+  "pub_time": "2026-12-18T21:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "2b693ad4ee8f487a0e7192a373e58966",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Houthis Claim Attacks on Two Saudi Oil Refineries"
+ },
+ {
   "title": "2026年美国硬红春小麦作物提供可靠的品质",
   "url": "",
   "summary": "",
@@ -50,6 +76,32 @@
    "黄金"
   ],
   "en_title": "I-80 Gold’s Cove capital cost more than doubles"
+ },
+ {
+  "title": "派拉蒙在俄勒冈州率先获得黄金许可",
+  "url": "",
+  "summary": "俄勒冈州周四颁发了最终许可证，拟在马卢尔县进行价值 1.9 亿美元的地下金银开采活动。",
+  "pub_time": "2026-12-18T20:22:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "dc1e2b54dd27b6bf11dafe66f509d557",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "Paramount wins Oregon gold permits in state first"
  },
  {
   "title": "伦敦研讨会：博伊德回顾传奇职业生涯，展望希望湾 50 年",
@@ -583,61 +635,6 @@
    "基本金属"
   ],
   "en_title": "The Red Sea Could Become the Next Strait of Hormuz"
- },
- {
-  "title": "伊朗袭击八艘油轮，油价飙升至 80 美元以上",
-  "url": "",
-  "summary": "石油交易商本周开始考虑是否会有更多原油从西半球抵达中国。到周四，一波油轮袭击事件将人们的注意力重新转移到将石油运出中东的风险上。随着交易员重新评估网络攻击的成本和可靠性，这些攻击帮助抬高了价格。",
-  "pub_time": "2026-12-18T12:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "077e47f35908646c5a25f65933651351",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价",
-   "大涨",
-   "罢工"
-  ],
-  "en_title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers"
- },
- {
-  "title": "TotalEnergies 通过里奥格兰德扩建项目押注美国液化天然气出口",
-  "url": "",
-  "summary": "在与 NextDecade 签署战略协议以扩大德克萨斯州里奥格兰德液化天然气项目的生产和出口能力后，TotalEnergies 正押注于扩大其在美国液化天然气出口领域的领先地位。 TotalEnergies 和 NextDecade 周五签署战略框架协议",
-  "pub_time": "2026-12-18T12:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "ef0479444da802ab06695149cf94b2cf",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "出口"
-  ],
-  "en_title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion"
  },
  {
   "title": "每日钢市：焦炭期货大跌超3%，钢价涨势受阻",
@@ -1360,61 +1357,6 @@
    "黄金"
   ],
   "en_title": "Mining Americas boosts Gold Rock resource 17%"
- },
- {
-  "title": "尽管刚果下令取消卡莫阿-卡库拉招标，但艾芬豪股价随铜价反弹",
-  "url": "",
-  "summary": "监管机构怀疑，一些露天采矿合同的投标人利用幌子公司来规避刚果的所有权规定。",
-  "pub_time": "2026-12-17T18:30:51Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "65105e310135234711eaa776b556cf6a",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "价"
-  ],
-  "en_title": "Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender"
- },
- {
-  "title": "随着空头撤退，铜价飙升至 12,000 美元上方",
-  "url": "",
-  "summary": "在科技股上涨和美元走软挤压了做空金属的投机者之后，自由港麦克莫兰铜金公司和南方铜业引领矿商反弹。",
-  "pub_time": "2026-12-17T18:27:51Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "16d1ee160b98fc6840eeeef0f07e494e",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "价",
-   "大涨"
-  ],
-  "en_title": "Copper price surges back above $12,000 as short sellers retreat"
  },
  {
   "title": "【独家】糯稻低价频出，市场愈发谨慎",
@@ -2251,57 +2193,6 @@
    "粮油首页"
   ],
   "is_elite": false
- },
- {
-  "title": "Codelco 排除关闭 Chuquicamata 铜矿联合体的可能性",
-  "url": "",
-  "summary": "由于地下矿石产量仅为原定目标的一半，这家智利矿商正在考虑将露天矿开采延伸至 2038 年。",
-  "pub_time": "2026-12-17T13:53:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "4c0519b81bb30daa8f2ead70fb45935c",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "Codelco rules out closing Chuquicamata copper complex"
- },
- {
-  "title": "智利指控英美资源集团就洛斯布朗斯排放问题进行指控",
-  "url": "",
-  "summary": "这家铜矿商面临高达 1380 万美元的罚款，检察官还启动了单独的刑事调查。",
-  "pub_time": "2026-12-17T13:33:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "6c5531272549763b28a877c870bdddc1",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Chile charges Anglo American over Los Bronces discharges"
  },
  {
   "title": "GRDC国家豆类扩建项目初具规模",
