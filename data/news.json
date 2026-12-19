@@ -1,5 +1,33 @@
 [
  {
+  "title": "人工智能热潮正在推动拉丁美洲新一轮铜矿热潮",
+  "url": "",
+  "summary": "近年来，随着矿业公司竞相供应更多铜以支持全球绿色转型，拉丁美洲的铜储量吸引了大量国际投资。现在，随着数据中心开发商的需求持续增长，铜矿开采预计将变得更加均匀",
+  "pub_time": "2026-12-19T22:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "d4c0c3617b5e5df26e2a488287683b20",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "燃料",
+   "铜",
+   "锡"
+  ],
+  "en_title": "The AI Boom Is Fueling a New Copper Rush in Latin America"
+ },
+ {
   "title": "麻省理工学院正在测试可以进一步扩展美国铀燃料的添加剂",
   "url": "",
   "summary": "特朗普政府“让美国在全球核能市场上保持持久主导地位”的目标面临着一个重大的“第二十二条军规”。随着核电行业的发展，对浓缩核燃料的需求也在增长——几乎所有燃料都来自海外。寻找减少对实习生依赖的方法",
@@ -1094,31 +1122,6 @@
   "en_title": "Why Cheaper Oil Won’t Bring Down Your Electricity Bill"
  },
  {
-  "title": "Orlen在三个欧洲国家的业务遭受网络攻击",
-  "url": "",
-  "summary": "波兰石油和天然气巨头Orlen遭遇大规模网络攻击，导致其在波兰、捷克和立陶宛的部分业务瘫痪数小时。由于此次网络攻击，Orlen还被迫暂停了在波兰电力交易所的天然气交易。尽管如此，关键能源基础设施，即",
-  "pub_time": "2026-12-18T14:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "8a7d9977ac857ccd0cbc9ba743c0a463",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源"
-  ],
-  "en_title": "Cyber Attack Hits Orlen’s Operations in Three European Countries"
- },
- {
   "title": "创始人扩大苏里南金矿发现",
   "url": "",
   "summary": "Founders Metals（多伦多证券交易所股票代码：FDR；美国场外交易代码：FDMIF）扩大了苏里南东南部 Antino 项目的两个金矿发现范围，增加了其勘探潜力。",
@@ -1669,110 +1672,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "美洲矿业使金岩资源增加 17%",
-  "url": "",
-  "summary": "Mining Americas（多伦多证券交易所股票代码：MAI；美国场外交易代码：MAIFF）已将其位于内华达州的露天金岩项目的指示黄金资源量提高了 17%，因为其目标是... Mining Americas 将金岩资源量提高了 17% 的帖子首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-17T21:50:33Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "4a645915d3836ed7a44558fbdaf1933e",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Mining Americas boosts Gold Rock resource 17%"
- },
- {
-  "title": "Codelco 考虑将 Chuquicamata 矿坑延长至 2038 年",
-  "url": "",
-  "summary": "智利国有的 Codelco 正在考虑将 Chuquicamata 的露天开采期限延长 9 年，直至 2038 年，因为其地下铜矿的开采进度慢于预期。",
-  "pub_time": "2026-12-17T21:10:00Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "132a9e5f5660fe1f3a02ef651d2f8851",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Codelco weighs extending Chuquicamata pit to 2038"
- },
- {
-  "title": "Talon 发现了第二个 Boulderdash 镍铜矿",
-  "url": "",
-  "summary": "Talon Metals（多伦多证券交易所代码：TLO；美国场外交易代码：TLOFF）在其位于密歇根州的 Boulderdash 镍铜矿区发现了第二个矿化管道，从而加强了其寻找其他矿化管道的努力。",
-  "pub_time": "2026-12-17T21:00:39Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "0e5aa541a3e17f91230d94e6f79f1f29",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "镍"
-  ],
-  "en_title": "Talon makes second Boulderdash nickel-copper discovery"
- },
- {
-  "title": "Talon 发现了第二个 Boulderdash 镍铜矿",
-  "url": "",
-  "summary": "Talon 的目标是扩大国内镍和铜的供应，以减少美国使用的进口关键矿物。",
-  "pub_time": "2026-12-17T21:00:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "1c61b9e792757def71ae7c7bfe4eba71",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "镍"
-  ],
-  "en_title": "Talon makes second Boulderdash nickel-copper discovery"
  }
 ]
