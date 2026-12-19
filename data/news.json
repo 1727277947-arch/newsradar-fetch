@@ -1,5 +1,24 @@
 [
  {
+  "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
+  "summary": "据商务部网站消息，商务部发布2026年第69号公告，公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定",
+  "pub_time": "2026-12-19T07:33:34Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "a95750ec0120097ae2f8fd15b43a4e06",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "郭君：上海钢联大宗商品行业“数据和AI生产力双中心”正式发布",
   "url": "https://news.mysteel.com/a/26121913/8ABAD2EA489B8BE9.html",
   "summary": "",
@@ -114,25 +133,6 @@
   "is_elite": false
  },
  {
-  "title": "朱军红：让数据和AI成为大宗商品企业经营的“超级特助”",
-  "url": "https://news.mysteel.com/a/26121909/C3AA61F16CC39E7B.html",
-  "summary": "",
-  "pub_time": "2026-12-19T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "b28342f6459f787034ec1aae017ef520",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "中钢协：2026年11月全国钢铁产量",
   "url": "https://news.mysteel.com/a/26121909/73086AAB15C87628.html",
   "summary": "",
@@ -195,32 +195,6 @@
    "原油"
   ],
   "en_title": "Houthis Claim Attacks on Two Saudi Oil Refineries"
- },
- {
-  "title": "2026年美国硬红春小麦作物提供可靠的品质",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-18T20:42:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "06fb67880f09f9d3dfe25b5c570a90b4",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "小麦"
-  ],
-  "en_title": "2026 U.S. Hard Red Spring Wheat Crop Delivers Dependable Quality"
  },
  {
   "title": "I-80 Gold 的 Cove 资本成本增加了一倍多",
@@ -1129,25 +1103,6 @@
    "基本金属"
   ],
   "en_title": "The Red Sea Could Become the Next Strait of Hormuz"
- },
- {
-  "title": "每日钢市：焦炭期货大跌超3%，钢价涨势受阻",
-  "url": "https://news.mysteel.com/a/26121818/F83E0E8C3CFBE53A.html",
-  "summary": "",
-  "pub_time": "2026-12-18T10:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "268e2db5b3a01042403f94696c98fa1b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  },
  {
   "title": "Mysteel晚餐：8家钢厂发布冬储政策",
@@ -2699,43 +2654,5 @@
    "基本金属"
   ],
   "en_title": "SunRice reports loss of $19M for HY27 on reduced crop size"
- },
- {
-  "title": "Mysteel晚餐：本周钢厂库存增加，炼焦煤矿山生产情况统计",
-  "url": "https://news.mysteel.com/a/26121717/AE054607C62E324D.html",
-  "summary": "",
-  "pub_time": "2026-12-17T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "00d772e28a8208a16f06f09302c855c3",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "关键矿产日报：鄂尔多斯700万吨煤矿开工，力拓拟扩大原铝产能",
-  "url": "https://news.mysteel.com/a/26121717/1CD40AE44103BB29.html",
-  "summary": "",
-  "pub_time": "2026-12-17T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "25ed09c0418d447fec4cf48704421ccf",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  }
 ]
