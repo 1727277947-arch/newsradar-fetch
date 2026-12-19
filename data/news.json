@@ -280,6 +280,32 @@
   "en_title": "Houthis Claim Attacks on Two Saudi Oil Refineries"
  },
  {
+  "title": "2026年美国硬红春小麦作物提供可靠的品质",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-18T20:42:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "06fb67880f09f9d3dfe25b5c570a90b4",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "小麦"
+  ],
+  "en_title": "2026 U.S. Hard Red Spring Wheat Crop Delivers Dependable Quality"
+ },
+ {
   "title": "I-80 Gold 的 Cove 资本成本增加了一倍多",
   "url": "",
   "summary": "I-80 Gold（多伦多证券交易所股票代码：IAU；纽约证券交易所股票代码：IAUX）在内华达州开发其 Cove 地下黄金项目的成本是之前估计的两倍多，几乎... I-80 Gold 后的 Cove 资本成本增加了一倍以上，首先出现在《北方矿工》上。",
@@ -1137,32 +1163,6 @@
   "en_title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts"
  },
  {
-  "title": "油轮袭击使伊拉克石油生命线成为焦点",
-  "url": "",
-  "summary": "政治、地缘政治与冲突\n伊朗对巴士拉附近油轮的袭击使巴格达陷入了尤为尴尬的境地。尽管伊朗支持的民兵在其境内活动，且华盛顿要求……，但伊拉克今年大部分时间都在努力避免与德黑兰直接对抗。",
-  "pub_time": "2026-12-18T12:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "cc82e83750a6f8e54be1aa4e857704fa",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs"
- },
- {
   "title": "Mysteel晚餐：8家钢厂发布冬储政策",
   "url": "https://news.mysteel.com/a/26121817/E18CB21C871412AF.html",
   "summary": "",
@@ -1773,58 +1773,5 @@
    "镍"
   ],
   "en_title": "Talon makes second Boulderdash nickel-copper discovery"
- },
- {
-  "title": "GrainCorp的收粮量接近700万吨；燃料计划受到欢迎",
-  "url": "",
-  "summary": "在当前收割季，GrainCorp已在内陆地区接收了近700万吨粮食，并对联邦政府清洁燃料计划的意向书征集表示欢迎。",
-  "pub_time": "2026-12-17T19:20:49Z",
-  "source": "GrainCentral",
-  "_cat": "农产品",
-  "dedup_key": "df52269af6304a686dac076692939aaf",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "燃料",
-   "谷物"
-  ],
-  "en_title": "GrainCorp receivals near 7Mt; fuel program welcomed"
- },
- {
-  "title": "美洲矿业使金岩资源增加 17%",
-  "url": "",
-  "summary": "此次更新是 2021 年以来存款的首次更新。",
-  "pub_time": "2026-12-17T19:01:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "f954dbe8d3de62bc49d2ff9857c7fe48",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Mining Americas boosts Gold Rock resource 17%"
  }
 ]
