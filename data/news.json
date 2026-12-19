@@ -76,25 +76,6 @@
   "is_elite": false
  },
  {
-  "title": "中钢协：12月国内钢材价格整体震荡偏弱运行",
-  "url": "https://news.mysteel.com/a/26121910/197C419E427ECB3F.html",
-  "summary": "",
-  "pub_time": "2026-12-19T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "4a2984af90c5447fb6b03fc5d104a05f",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "朱永德：产业链协同共生，推动钢铁行业提质升级",
   "url": "https://news.mysteel.com/a/26121910/1979A131BFC6BDE3.html",
   "summary": "",
@@ -107,6 +88,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中钢协：12月国内钢材价格整体震荡偏弱运行",
+  "url": "https://news.mysteel.com/a/26121910/AC72492F7908CF4F.html",
+  "summary": "",
+  "pub_time": "2026-12-19T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4a2984af90c5447fb6b03fc5d104a05f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -195,6 +195,32 @@
    "原油"
   ],
   "en_title": "Houthis Claim Attacks on Two Saudi Oil Refineries"
+ },
+ {
+  "title": "2026年美国硬红春小麦作物提供可靠的品质",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-18T20:42:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "06fb67880f09f9d3dfe25b5c570a90b4",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "小麦"
+  ],
+  "en_title": "2026 U.S. Hard Red Spring Wheat Crop Delivers Dependable Quality"
  },
  {
   "title": "I-80 Gold 的 Cove 资本成本增加了一倍多",
