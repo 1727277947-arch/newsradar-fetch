@@ -1,5 +1,24 @@
 [
  {
+  "title": "中国石油发布能源化工具身智能大脑，无人实验室完成验证",
+  "url": "https://news.mysteel.com/a/26122019/8B93C752E58F392F.html",
+  "summary": "",
+  "pub_time": "2026-12-20T11:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "d06aeb34f26b7a7c48bf8e56fb1e3bf8",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "【我的钢铁年会花絮】共赴盛会，启航新局",
   "url": "https://news.mysteel.com/a/26122017/8ACDD42AEC0AD92C.html",
   "summary": "",
@@ -88,25 +107,6 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "智利勒令英美资源集团旗下铜矿停产10天",
-  "url": "https://news.mysteel.com/a/26122010/F67884288D5144B5.html",
-  "summary": "",
-  "pub_time": "2026-12-20T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "90df60da559b26fe7f454d4fa1317ff2",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -663,25 +663,6 @@
   "topic": "国内/贸易外经",
   "tags": [
    "贸易外经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "郭君：上海钢联大宗商品行业“数据和AI生产力双中心”正式发布",
-  "url": "https://news.mysteel.com/a/26121913/038E5A8C7DD6516E.html",
-  "summary": "",
-  "pub_time": "2026-12-19T05:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "ca1c9187a96b676513a35419e5dc8854",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -1495,104 +1476,6 @@
    "中文",
    "国内",
    "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "安哥拉的石油产量降至政府目标以下",
-  "url": "",
-  "summary": "作为非洲主要产油国之一，安哥拉的原油产量在11月降至每天100万桶（bpd）以下，低于政府的预期。在退出欧佩克两年后，安哥拉仍在努力恢复产量。安哥拉11月的原油日均产量为97.8645万桶，环比下降",
-  "pub_time": "2026-12-18T15:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "f74c00e8314d5907559ce98a8acc4a61",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "产量"
-  ],
-  "en_title": "Angola’s Oil Production Dips Below Government Target"
- },
- {
-  "title": "派拉蒙在俄勒冈州率先获得黄金许可",
-  "url": "",
-  "summary": "派拉蒙内华达黄金公司 (NYSE-A: PZG) 表示，其 Grassy Mountain 黄金项目是第一个通过俄勒冈州长达 35 年的使用化学品矿山许可程序的项目。",
-  "pub_time": "2026-12-18T15:08:34Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "2fcd23435e7777af67e7ca544cb98801",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Paramount wins Oregon gold permits in state first"
- },
- {
-  "title": "创始人扩大苏里南金矿发现",
-  "url": "",
-  "summary": "Founders Metals（多伦多证券交易所股票代码：FDR；美国场外交易代码：FDMIF）扩大了苏里南东南部 Antino 项目的两个金矿发现范围，增加了其勘探潜力。",
-  "pub_time": "2026-12-18T14:00:08Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "9d1c0ba5dee8dec87123f68452700c0a",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Founders extends Suriname gold discoveries"
- },
- {
-  "title": "武钢云谷·硅钢材料科技园首发项目热负荷试车成功",
-  "url": "https://news.mysteel.com/a/26121822/12C6046AEEA1AD76.html",
-  "summary": "",
-  "pub_time": "2026-12-18T14:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "70093142a5b09da082369c8e3dd3915e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
   ],
   "is_elite": false
  }
