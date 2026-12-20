@@ -1,5 +1,49 @@
 [
  {
+  "title": "金价回落催生“添金”热 羊年生肖金饰销量走高",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752142.shtml",
+  "summary": "岁末临近，羊年生肖消费提前升温，市场涌动年味。上海迎来“添金”热潮，羊年主题金饰销量走高，传统生肖经济正不断拓展新空间",
+  "pub_time": "2026-12-20T22:17:51Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "29da32cc420c22fdba069ac812b6f4df",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "霍尔木兹危机如何重新绘制印度的能源版图",
+  "url": "",
+  "summary": "印度以其强大的炼油工业而闻名，长期以来大部分液化天然气（LNG）依赖从中东进口。然而，伊朗战争和更广泛的中东冲突导致印度去年迅速实现能源进口多元化。一开始，这",
+  "pub_time": "2026-12-20T22:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "0dc25006ab69a2046e98e6abaa9d8f01",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源"
+  ],
+  "en_title": "How the Hormuz Crisis Is Redrawing India’s Energy Map"
+ },
+ {
   "title": "中国石油发布能源化工具身智能大脑，无人实验室完成验证",
   "url": "https://news.mysteel.com/a/26122019/8B93C752E58F392F.html",
   "summary": "",
@@ -763,31 +807,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "胡塞武装宣称袭击了沙特两家炼油厂",
-  "url": "",
-  "summary": "也门胡塞武装声称周五袭击了两个沙特炼油厂、两个发电站和一个天然气厂。沙特阿拉伯已确认吉赞的一个配电站遭到袭击，但尚未报告炼油厂或天然气厂受损的情况。该组织瞄准了一家炼油厂和",
-  "pub_time": "2026-12-18T21:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "2b693ad4ee8f487a0e7192a373e58966",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Houthis Claim Attacks on Two Saudi Oil Refineries"
  }
 ]
