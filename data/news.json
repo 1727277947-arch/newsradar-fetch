@@ -791,6 +791,32 @@
   "en_title": "Houthis Claim Attacks on Two Saudi Oil Refineries"
  },
  {
+  "title": "2026年美国硬红春小麦作物提供可靠的品质",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-18T20:42:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "06fb67880f09f9d3dfe25b5c570a90b4",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "小麦"
+  ],
+  "en_title": "2026 U.S. Hard Red Spring Wheat Crop Delivers Dependable Quality"
+ },
+ {
   "title": "I-80 Gold 的 Cove 资本成本增加了一倍多",
   "url": "",
   "summary": "I-80 Gold（多伦多证券交易所股票代码：IAU；纽约证券交易所股票代码：IAUX）在内华达州开发其 Cove 地下黄金项目的成本是之前估计的两倍多，几乎... I-80 Gold 后的 Cove 资本成本增加了一倍以上，首先出现在《北方矿工》上。",
@@ -971,56 +997,5 @@
    "基本金属"
   ],
   "en_title": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market"
- },
- {
-  "title": "I-80 Gold 的 Cove 资本成本增加了一倍多",
-  "url": "",
-  "summary": "新的可行性研究报告将初始资本设定为3.91亿美元，这使Cove的开发进度进一步延后。",
-  "pub_time": "2026-12-18T17:47:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "b519625e7944d94089bf74596cbe162e",
-  "score": 84,
-  "priority": "P1",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "I-80 Gold’s Cove capital cost more than doubles"
- },
- {
-  "title": "Sprott、Yellow Cake 关注 100 亿美元铀基金",
-  "url": "",
-  "summary": "该交易将增加 Sprott 的库存，该公司已经是世界上最大的实物铀持有者。",
-  "pub_time": "2026-12-18T17:44:05Z",
-  "source": "Mining.com",
-  "_cat": "综合",
-  "dedup_key": "294368c979f5b7dd6c8bb5ee455f4f3a",
-  "score": 84,
-  "priority": "P2",
-  "topic": "综合",
-  "tags": [
-   "综合",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "综合"
-  ],
-  "en_title": "Sprott, Yellow Cake eye $10 billion uranium fund"
  }
 ]
