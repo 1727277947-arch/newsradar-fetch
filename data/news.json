@@ -791,32 +791,6 @@
   "en_title": "Houthis Claim Attacks on Two Saudi Oil Refineries"
  },
  {
-  "title": "2026年美国硬红春小麦作物提供可靠的品质",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-18T20:42:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "06fb67880f09f9d3dfe25b5c570a90b4",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "小麦"
-  ],
-  "en_title": "2026 U.S. Hard Red Spring Wheat Crop Delivers Dependable Quality"
- },
- {
   "title": "I-80 Gold 的 Cove 资本成本增加了一倍多",
   "url": "",
   "summary": "I-80 Gold（多伦多证券交易所股票代码：IAU；纽约证券交易所股票代码：IAUX）在内华达州开发其 Cove 地下黄金项目的成本是之前估计的两倍多，几乎... I-80 Gold 后的 Cove 资本成本增加了一倍以上，首先出现在《北方矿工》上。",
@@ -1048,32 +1022,5 @@
    "综合"
   ],
   "en_title": "Sprott, Yellow Cake eye $10 billion uranium fund"
- },
- {
-  "title": "随着天然气短缺加剧，伊朗的工厂停电",
-  "url": "",
-  "summary": "随着天然气短缺情况的加剧，伊朗正在让大学停课，并每周多达三天削减工业园区的电力供应，而战争期间丧失的部分生产能力预计要到2028年才能恢复。伊朗国家天然气公司周五警告称，家庭",
-  "pub_time": "2026-12-18T17:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "0658d9ed35bb11ed6808778f23227039",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气",
-   "短缺"
-  ],
-  "en_title": "Iran's Factories Lose Power as Gas Shortages Worsen"
  }
 ]
