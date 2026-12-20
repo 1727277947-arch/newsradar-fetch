@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T15:33:21",
+ "updated_at": "2026-12-20T17:48:27",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-18",
@@ -4183,60 +4183,6 @@
     "tested": 60
    },
    "reason": "红枣今开5000 vs 昨结5085，-1.67%偏强看多；打板分52(强势关注)：涨1.38%/收高74%/放量2.57x/连涨1日；预测次日开盘≈5102.45，区间[5088.41, 5116.49]"
-  },
-  {
-   "symbol": "nf_ZN0",
-   "name": "沪锌",
-   "category": "基本金属",
-   "date": "2026-12-18",
-   "today_open": 23755.0,
-   "prev_close": 23700.0,
-   "gap_pct": 0.23,
-   "session": "night",
-   "has_night": true,
-   "direction": 1,
-   "label": "做多",
-   "strength": 2,
-   "mean_gap": 0.05,
-   "std_gap": 0.59,
-   "today_close": 23885.0,
-   "pred_next_open": 23928.138,
-   "pred_low": 23857.157,
-   "pred_high": 23999.118,
-   "limit_score": 52,
-   "board": "强势关注",
-   "limit_ru": 0.78,
-   "limit_pos": 1.0,
-   "limit_vol": 0.66,
-   "limit_streak": 3,
-   "day_ma": [
-    23276.0,
-    23693.0,
-    25030.5
-   ],
-   "day_bias": "bear",
-   "atr": 415.0,
-   "sl_long_pct": 1.4,
-   "sl_short_pct": 1.05,
-   "hit_long": 0.167,
-   "hit_short": 0.217,
-   "stop_detail_long": {
-    "atr": 415.0,
-    "k": 0.8,
-    "stop": 23423.0,
-    "stop_pct": 1.4,
-    "hit_rate": 0.167,
-    "tested": 60
-   },
-   "stop_detail_short": {
-    "atr": 415.0,
-    "k": 0.6,
-    "stop": 24004.0,
-    "stop_pct": 1.05,
-    "hit_rate": 0.217,
-    "tested": 60
-   },
-   "reason": "沪锌今开23755 vs 昨结23700，+0.23%偏强看多（含夜盘：夜盘开盘23755 vs 昨结23700）；打板分52(强势关注)：涨0.78%/收高100%/放量0.66x/连涨3日；预测次日开盘≈23928.1，区间[23857.2, 23999.1]"
   },
   {
    "symbol": "nf_SC0",
