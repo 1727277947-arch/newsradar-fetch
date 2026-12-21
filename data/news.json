@@ -1,5 +1,32 @@
 [
  {
+  "title": "受创纪录的液化天然气涌入影响，欧洲天然气价格暴跌5%",
+  "url": "",
+  "summary": "周一早盘，欧洲基准天然气价格暴跌5%，原因是创纪录的液化天然气船货到港缓解了对储气库库存偏低的近期担忧。作为欧洲天然气交易基准的荷兰所有权转让中心（TTF）近月价格暴跌5.2%，至72.50美元（67.9欧元）。",
+  "pub_time": "2026-12-21T13:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "066c9f93d1e248dc9aebcc9479ce6d03",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "价"
+  ],
+  "en_title": "European Gas Prices Crash 5% On Record LNG Influx"
+ },
+ {
   "title": "Mysteel黑色金属例会：本周钢价或震荡运行",
   "url": "https://news.mysteel.com/a/26122119/DC3F30A720933766.html",
   "summary": "",
@@ -15,25 +42,6 @@
    "中文",
    "国内",
    "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "钱大妈在东北新增多个源头基地，“辽农优品”“黑土优品”直连全国社区生鲜",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752439.shtml",
-  "summary": "近日，钱大妈在辽宁丹东、大连与黑龙江齐齐哈尔相继完成丹东草莓、大连海参和北纬47°玉米三个源头基地揭牌，并在东港考察贝类加工生产、洽谈深度合作",
-  "pub_time": "2026-12-21T09:51:35Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "1bf7cd58c766164ae9f03ba4f97fcf7f",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
   ],
   "is_elite": false
  },
@@ -119,6 +127,31 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
+ },
+ {
+  "title": "巴里克在巴基斯坦的Reko Diq项目援引不可抗力条款",
+  "url": "",
+  "summary": "在12月4日分离主义武装分子发动袭击造成8人死亡后，该铜金矿的所有工作仍处于暂停状态。",
+  "pub_time": "2026-12-21T08:49:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "477ec6372c327b975b461074b52680f0",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属"
+  ],
+  "en_title": "Barrick invokes force majeure at Reko Diq in Pakistan"
  },
  {
   "title": "伊朗战争加深了中国对美国乙烷的依赖",
@@ -211,7 +244,7 @@
  },
  {
   "title": "有色持仓日报：沪铜涨1.16%，银河期货增持超1.7千手空单",
-  "url": "https://news.mysteel.com/a/26122115/2D6895C78D988BD2.html",
+  "url": "https://news.mysteel.com/a/26122115/A717B3194C855E3C.html",
   "summary": "",
   "pub_time": "2026-12-21T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -1541,32 +1574,6 @@
    "锡"
   ],
   "en_title": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further"
- },
- {
-  "title": "澳大利亚最大的未开发天然气资源面临资金短缺",
-  "url": "",
-  "summary": "去年，Woodside 将其澳大利亚西北大陆架 (NWS) 项目运营许可证延长至 2070 年，如果更广泛的开发提案获得批准，这将使其能够处理第三方天然气，例如来自 Browse Basin 的天然气。然而，环保人士担心这一延伸会带来什么影响。",
-  "pub_time": "2026-12-19T16:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "4f835c1b57c3cc3226518c855e3ec877",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气"
-  ],
-  "en_title": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch"
  },
  {
   "title": "【独家】增储传言来袭，玉米为何不动？",
