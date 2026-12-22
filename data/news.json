@@ -169,7 +169,7 @@
  },
  {
   "title": "有色持仓日报：沪镍跌1.29%，摩根大通减持超4千手空单",
-  "url": "https://news.mysteel.com/a/26122215/B11A421CE29DE17D.html",
+  "url": "https://news.mysteel.com/a/26122215/5F2B28F199080408.html",
   "summary": "",
   "pub_time": "2026-12-22T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -899,31 +899,6 @@
   "en_title": "Saudi Arabia Pumps More Crude Than in January but Exports Less"
  },
  {
-  "title": "GEAPS基金会向GEAPS拨款198,580美元，用于专业发展课程",
-  "url": "",
-  "summary": "新资助支持合作课程开发和GEAPS教育组合的持续现代化",
-  "pub_time": "2026-12-21T18:56:00Z",
-  "source": "Grainnet",
-  "_cat": "基本金属",
-  "dedup_key": "c0fc82e2dc38904455aa5cc5a210daa7",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "GEAPS Foundation Awards $198,580 to GEAPS for Professional Development Courses"
- },
- {
   "title": "埃克森美孚赢得巴西自停产以来的首批Bacalhau油田原油",
   "url": "",
   "summary": "来自Bacalhau油田的100万桶巴西政府原油预计将于1月28日至29日装船。这是该日产量22万桶油田自11月18日因事故导致其浮式生产储油船上的设备受损而停产以来，首次装运政府原油。挪威埃奎诺尔公司已表示",
@@ -947,32 +922,6 @@
    "能源"
   ],
   "en_title": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown"
- },
- {
-  "title": "CPKC将Richardson、Bartlett Grain的粮食仓储设施评为年度最佳粮仓",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-21T18:30:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "610e759877a2362bfecc935046e976d4",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "谷物"
-  ],
-  "en_title": "CPKC Names Richardson, Bartlett Grain Facilities Elevators of the Year"
  },
  {
   "title": "【独家】市场信心不足，小麦涨价乏力",
@@ -2256,25 +2205,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月21日大连豆粕期货高开收涨",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/21/0253157576.shtml",
-  "summary": "",
-  "pub_time": "2026-12-20T16:00:00Z",
-  "source": "粮油豆粕",
-  "_cn": true,
-  "dedup_key": "47eaa1a9ff24c4c0c395e580dd88ce70",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
   "title": "12月21日进口油菜籽到国内港口CF报价",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/21/3212557699.shtml",
   "summary": "",
@@ -2548,6 +2478,25 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "2631270a09863b65ccb016f6a0b62510",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月21日大连豆粕期货高开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/21/0253157576.shtml",
+  "summary": "",
+  "pub_time": "2026-12-20T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "4206e4420de7b67bb78f5d4c481047c6",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
