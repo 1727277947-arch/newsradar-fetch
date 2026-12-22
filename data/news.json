@@ -1,5 +1,57 @@
 [
  {
+  "title": "伊朗战争后欧佩克失去对石油市场的控制",
+  "url": "",
+  "summary": "2026 年伊始，人们就预计石油市场将出现供应过剩，OPEC 和更广泛的 OPEC+ 集团将控制产量以防止价格下滑。 2026 年仅两个月，市场就陷入了伊朗战争，这颠覆了供需前景，削弱了 OPEC 的能力。",
+  "pub_time": "2026-12-22T21:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "23f8f4722a40f22ad071334c33995fc4",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "OPEC Loses Its Grip on Oil Markets After Iran War"
+ },
+ {
+  "title": "伊拉克石油走私打击可能成就或毁掉其总理",
+  "url": "",
+  "summary": "伊拉克总理阿里·扎伊迪打击石油走私（及相关跨境走私）的行动不仅仅是为了窃取石油。这是为了保护和恢复公共收入，重申巴格达对边界和自然资源的权威，并削弱巴格达的财政自主权。",
+  "pub_time": "2026-12-22T20:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "402356807730220269a9a08ea577fbd9",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister"
+ },
+ {
   "title": "尼日利亚斥资25亿美元将废弃天然气转化为出口产品",
   "url": "",
   "summary": "尼日利亚已批准一个价值25亿美元的浮式LNG项目，该项目将使尼日利亚能够出售原本会在油田被燃烧掉的天然气。尽管该国拥有超过200万亿立方英尺的探明天然气储量，但却是世界上天然气燃烧量最大的国家之一。然而，它仍然依赖于",
@@ -451,32 +503,6 @@
    "价"
   ],
   "en_title": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In"
- },
- {
-  "title": "伊朗声称又有两艘油轮击中霍尔木兹海军水雷",
-  "url": "",
-  "summary": "伊斯兰革命卫队（IRGC）海军周二表示，另外两艘油轮在试图通过伊朗未经授权的航线穿越霍尔木兹海峡时触雷。伊朗报告的最新事件涉及两艘油轮，伊朗革命卫队称这两艘油轮在东部和西部爆炸。",
-  "pub_time": "2026-12-22T09:45:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "a42434a8371f86b3718ac8742a9879d9",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz"
  },
  {
   "title": "Mysteel晚餐：乌海焦企环保限产调研",
