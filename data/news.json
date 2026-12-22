@@ -574,34 +574,6 @@
   "is_elite": false
  },
  {
-  "title": "RBC 对 2027 年石油过剩预测提出质疑，并警告原油价格将跌至 120 美元",
-  "url": "",
-  "summary": "加拿大皇家银行资本市场预计，明年石油供应可能不会出现过剩，该机构估计中东局势进一步升级的风险相当大，因为美国、以色列和伊朗之间结束战争的前景仍然遥远。该公司的油价处于中等水平",
-  "pub_time": "2026-12-22T07:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "231a9bc7d8a5ad3d925be1d203e37aa0",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "过剩",
-   "预测"
-  ],
-  "en_title": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude"
- },
- {
   "title": "黑色持仓日报：期螺飘绿，中信期货增持2.1万手空单",
   "url": "https://news.mysteel.com/a/26122215/84C018A030010CA2.html",
   "summary": "",
@@ -1248,9 +1220,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/1838446029.shtml",
   "summary": "",
   "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油小麦",
+  "source": "粮油豆粕",
   "_cn": true,
-  "dedup_key": "c7071fbff8ca05e4bbee14ec6e0a842a",
+  "dedup_key": "3a035673f10c31996aa15ab261a01572",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1258,7 +1230,178 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油小麦"
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月22日大连豆粕期货高开收涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0543408914.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "8fcb9f6b7a35846dee701cc6922c520f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月22日大连豆粕期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/3054831243.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "b23ac93cb4be3b361ec049ce6ce315df",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月22日大连豆粕期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0716757358.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "ea145648f392ddf1563194f274162976",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT豆粕大幅上涨，因南美天气担忧",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0142528652.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "b07f1a54c700f352e87fe6bae493f83a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月22日大连玉米期货收盘低开收跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0315481154.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "9318f1e1cf43edc794872e6275154fc2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月22日进口大豆到国内港口CF及升贴水报价",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/4345157282.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "47134fe2f43e13cf05018ebccae4417e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "12月22日进口大豆港口分销价持平",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/4234865642.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "92074d3b758905cabf2cfb0853a6f359",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月22日大连大豆期货收盘高开收跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0525328518.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "efa9b736eacbd3128f15fbb146036af4",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月22日大连大豆期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/3037121026.shtml",
+  "summary": "",
+  "pub_time": "2026-12-21T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "eb2b67da7c6e2ead8bb244fd85a5e34b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
   ],
   "is_elite": false
  },
@@ -1316,82 +1459,6 @@
    "中文",
    "国内",
    "粮油菜籽"
-  ],
-  "is_elite": false
- },
- {
-  "title": "12月22日进口大豆到国内港口CF及升贴水报价",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/4345157282.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "29f6c8fc8c6355c58fb9b66f4b54216e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "12月22日进口大豆港口分销价持平",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/4234865642.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "944733b862075e3611ba726c71a2f8fc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月22日大连大豆期货收盘高开收跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0525328518.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "7717656df105f4074e0530e1cc6a46be",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月22日大连大豆期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/3037121026.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "90516eae16a7a353e71b67be19076d6d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1757,25 +1824,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月22日大连玉米期货收盘低开收跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0315481154.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "4a343c1ee7ca8314eb99512f9a2cc0fe",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月22日大连玉米期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/2933219993.shtml",
   "summary": "",
@@ -1852,25 +1900,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月22日大连豆粕期货高开收涨",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0543408914.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "627438631c2b8a08cee5ff01c4824351",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月22日郑州菜粕收盘期货高开收跌",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0409584071.shtml",
   "summary": "",
@@ -1909,44 +1938,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月22日大连豆粕期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/3054831243.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "d97485719223c84fbab5fbc480594021",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月22日大连豆粕期货行情早报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0716757358.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "f5339cf78e46cc0bf6b7a4672818a97b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月22日郑州菜粕期货行情早报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/5951611921.shtml",
   "summary": "",
@@ -1959,25 +1950,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "CBOT豆粕大幅上涨，因南美天气担忧",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/22/0142528652.shtml",
-  "summary": "",
-  "pub_time": "2026-12-21T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "72bcb489da1018f7b65367bfedf2a25e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "粮油首页"
