@@ -1,5 +1,24 @@
 [
  {
+  "title": "钢铁间接贸易数据报告发布",
+  "url": "https://news.mysteel.com/a/26122209/D3896F11C4F82EBD.html",
+  "summary": "",
+  "pub_time": "2026-12-22T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "d14bd369748a9edc8101769e05e49d3b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "湖南钢铁四企完成碳履约",
   "url": "https://news.mysteel.com/a/26122209/0FACD6B7C55FCAC9.html",
   "summary": "",
@@ -7,6 +26,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "d39b185d8cd687b2535a40eef8c3e791",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "世界钢协发布《钢铁间接贸易数据报告（2015-2025年）》",
+  "url": "https://news.mysteel.com/a/26122209/1599F60CBB09DE3B.html",
+  "summary": "",
+  "pub_time": "2026-12-22T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "76a0bff04f74b860f1fe340491738845",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -107,6 +145,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "广州期货：不锈钢短期上下空间预计皆有限",
+  "url": "https://news.mysteel.com/a/26122209/F888416D49412C5B.html",
+  "summary": "",
+  "pub_time": "2026-12-22T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "27cfbc34a85b9258a39cf55ae851f4f0",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -228,13 +285,13 @@
   "is_elite": false
  },
  {
-  "title": "钢价跌至十年低点，钢铁行业的“囚徒困境”如何解？",
-  "url": "https://news.mysteel.com/a/26122208/33D8EA2D3FCEA92D.html",
+  "title": "广西钢铁冷轧连退机组圆盘剪切边能力提升改造项目成功投产",
+  "url": "https://news.mysteel.com/a/26122208/C89349E780B35141.html",
   "summary": "",
   "pub_time": "2026-12-22T00:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "708c68d0b3fe8c73b462e5b90681c801",
+  "dedup_key": "29dc36bf4a0dbf1babe1b0a61a9f595d",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -247,13 +304,13 @@
   "is_elite": false
  },
  {
-  "title": "广西钢铁冷轧连退机组圆盘剪切边能力提升改造项目成功投产",
-  "url": "https://news.mysteel.com/a/26122208/C89349E780B35141.html",
+  "title": "钢价跌至十年低点，钢铁行业的“囚徒困境”如何解？",
+  "url": "https://news.mysteel.com/a/26122208/B742EE6619B7C754.html",
   "summary": "",
   "pub_time": "2026-12-22T00:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "29dc36bf4a0dbf1babe1b0a61a9f595d",
+  "dedup_key": "708c68d0b3fe8c73b462e5b90681c801",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -323,9 +380,9 @@
   "is_elite": false
  },
  {
-  "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
+  "title": "沙特阿拉伯在11月超越俄罗斯，成为中国最大的石油供应国",
   "url": "",
-  "summary": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories right now, but demand is soon about to peak. According to customs data released Su",
+  "summary": "中国从中东进口的原油正在回升，而从俄罗斯和伊朗的采购量有所下降，这印证了有关波斯湾原油出口量正在恢复的报道。中国目前正在补充石油库存，但需求即将达到峰值。根据海关发布的……数据",
   "pub_time": "2026-12-21T23:00:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
@@ -1228,25 +1285,6 @@
   "en_title": "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar"
  },
  {
-  "title": "“深水油气水下生产系统研发及工业化应用”获海南省科技进步特等奖",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752566.shtml",
-  "summary": "记者 王晓斌)12月21日，海南省科学技术奖励大会在海口举行。中海石油(中国)有限公司海南分公司(下称“中国海油海南公司”)参与的“深水油气水下生产系统研发及工业化应用”项目获2025年度海南省科学技术进步奖特等奖。该项目在南海成功应用，打破了国外长期垄断",
-  "pub_time": "2026-12-21T14:33:14Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "f0d046118baecbd416838fab684bb168",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
   "title": "Vista Energy赢得阿根廷Vaca Muerta项目58亿美元的税收减免",
   "url": "",
   "summary": "此次批准正值Vista Energy计划在新的一年里开发该项目之际。",
@@ -1654,44 +1692,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "ff9d67140d80c2b83e4703f4d639c7d5",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "中州期货：双焦短期震荡运行",
-  "url": "https://news.mysteel.com/a/26122109/A6287C85F2ACCD58.html",
-  "summary": "",
-  "pub_time": "2026-12-21T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5c54841618eaf8c66bc8327196a414b0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：螺纹钢行情或陷低位弱势整理",
-  "url": "https://news.mysteel.com/a/26122109/90803E34C1B8ADCC.html",
-  "summary": "",
-  "pub_time": "2026-12-21T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d68b9e37c9984dfe138c2dbef24181bf",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
