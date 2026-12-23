@@ -1,5 +1,69 @@
 [
  {
+  "title": "3200亿美元的液化天然气投资热潮重燃供应过剩的担忧",
+  "url": "",
+  "summary": "两个月前，由于战争导致的供应中断对市场平衡造成影响，亚洲现货市场的液化气价格一度超过每百万英热单位30美元。现在，人们开始谈论供应过剩和价格下跌。10 月下旬，亚洲的液化天然气价格飙升至每百万英热单位 30 美元以上。",
+  "pub_time": "2026-12-23T23:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "f4e3fea7425b6b7180e8a65c1a655397",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "供应"
+  ],
+  "en_title": "$320 Billion LNG Investment Boom Revives Oversupply Fears"
+ },
+ {
+  "title": "Mysteel早读：云贵豫市场废钢冬储调研",
+  "url": "https://news.mysteel.com/a/26122407/3052B2E05828098E.html",
+  "summary": "",
+  "pub_time": "2026-12-23T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "f02fc88cbfc19274322baec6c4dcc173",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel早读：云贵豫市场废钢冬储调研，中国钢材出口发运下降",
+  "url": "https://news.mysteel.com/a/26122407/598FBBDDEE69AE01.html",
+  "summary": "",
+  "pub_time": "2026-12-23T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "e5270f67251d959d9b17e8c4df11fb71",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "尽管价格飙升，俄罗斯石油收入仍将创六年新低",
   "url": "",
   "summary": "尽管今年布伦特原油价格上涨了 50%，但俄罗斯有望实现 2020 年以来最低的年度石油和天然气收入。即使 2026 年最后几个月税收收入大幅回升，也未能弥补产量下降和创纪录的国内燃料补贴费用。雅高",
@@ -599,51 +663,6 @@
   "en_title": "Latin American mining faces an execution test in 2027"
  },
  {
-  "title": "伊朗报告称，又有一艘油轮在霍尔木兹海峡附近起火",
-  "url": "",
-  "summary": "伊朗海军表示，周三凌晨，一艘油轮在霍尔木兹海峡伊朗禁止通航的区域触礁水雷后起火。这是伊朗海军在过去24小时内报告的第三起此类事件。这艘油轮在禁航区撞上海军水雷后起火。",
-  "pub_time": "2026-12-23T10:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "f8b6116c537e7f67c1a5f5c54c5df61a",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz"
- },
- {
-  "title": "Mysteel晚餐：印度拟年增钢铁产能2000万吨",
-  "url": "https://news.mysteel.com/a/26122317/EFE460533FBE57FD.html",
-  "summary": "",
-  "pub_time": "2026-12-23T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "2a99e1612548ed9aaac3fa7178509e81",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel晚餐：云贵市场废钢冬储调研，印度拟年增钢铁产能2000万吨",
   "url": "https://news.mysteel.com/a/26122317/1D0912327417E747.html",
   "summary": "",
@@ -682,27 +701,8 @@
   "is_elite": false
  },
  {
-  "title": "有色持仓日报：沪铝跌2.29%，东证期货增持超3.6千手空单",
-  "url": "https://news.mysteel.com/a/26122315/3810EE8D5990A314.html",
-  "summary": "",
-  "pub_time": "2026-12-23T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "68b41ef404ee4ef10cbeb161ee60edb7",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "黑色持仓日报：期螺飘红，一德期货减持2万手空单",
-  "url": "https://news.mysteel.com/a/26122315/7D600AE219CD0B04.html",
+  "url": "https://news.mysteel.com/a/26122315/DD74B4E71700FC24.html",
   "summary": "",
   "pub_time": "2026-12-23T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -739,13 +739,13 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel解读：锰矿降库与现货涨价的背离及春节前后行情研判",
-  "url": "https://news.mysteel.com/a/26122314/08D15B8CE48D7340.html",
+  "title": "有色持仓日报：沪铝跌2.29%，东证期货增持超3.6千手空单",
+  "url": "https://news.mysteel.com/a/26122315/592D9F374E16AFE3.html",
   "summary": "",
-  "pub_time": "2026-12-23T06:00:00Z",
+  "pub_time": "2026-12-23T07:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "9cb7415abf88358452226d4679eacbf2",
+  "dedup_key": "68b41ef404ee4ef10cbeb161ee60edb7",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
