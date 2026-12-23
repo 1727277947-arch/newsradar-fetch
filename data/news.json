@@ -1,5 +1,114 @@
 [
  {
+  "title": "伊朗报告称，又有一艘油轮在霍尔木兹海峡附近起火",
+  "url": "",
+  "summary": "伊朗海军表示，周三凌晨，一艘油轮在霍尔木兹海峡伊朗禁止通航的区域触礁水雷后起火。这是伊朗海军在过去24小时内报告的第三起此类事件。这艘油轮在禁航区撞上海军水雷后起火。",
+  "pub_time": "2026-12-23T10:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "f8b6116c537e7f67c1a5f5c54c5df61a",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz"
+ },
+ {
+  "title": "Mysteel晚餐：印度拟年增钢铁产能2000万吨",
+  "url": "https://news.mysteel.com/a/26122317/EFE460533FBE57FD.html",
+  "summary": "",
+  "pub_time": "2026-12-23T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "2a99e1612548ed9aaac3fa7178509e81",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel晚餐：云贵市场废钢冬储调研，印度拟年增钢铁产能2000万吨",
+  "url": "https://news.mysteel.com/a/26122317/1D0912327417E747.html",
+  "summary": "",
+  "pub_time": "2026-12-23T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "c9e9a580d33a37ae18e4bc5288584c89",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "国际能源署署长警告称，伊朗战争将重塑未来25年的全球能源格局",
+  "url": "",
+  "summary": "国际能源署署长法蒂赫·比罗尔（Fatih Birol）在接受《金融时报》采访时表示，美国和以色列与伊朗之间的战争已经催生了一个“新的能源世界”，并将继续在2027年以更加明显的方式影响全球能源系统。事实上，比罗尔表示，",
+  "pub_time": "2026-12-23T08:40:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "a703473bd8da886a1e603bbeeac5f4f9",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "能源"
+  ],
+  "en_title": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years"
+ },
+ {
+  "title": "关键矿产日报：甘其毛都口岸年度过货量创新高，刚果（金）松绑铜出口",
+  "url": "https://news.mysteel.com/a/26122316/0ACF9686BC9C78E2.html",
+  "summary": "",
+  "pub_time": "2026-12-23T08:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "89d007a42fbf74e145589ad7c691987b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "伍德赛德从耗资125亿美元的斯卡伯勒项目运出首批液化天然气",
   "url": "",
   "summary": "彭博社今日援引监管文件报道称，伍德赛德能源已开始从西澳大利亚州的斯卡伯勒液化天然气项目出运液化天然气，首批货物将运往日本。该设施价值125亿美元，年液化天然气产能将达800万吨。",
@@ -23,25 +132,6 @@
    "能源"
   ],
   "en_title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project"
- },
- {
-  "title": "黑色持仓日报：一德期货减持2万手螺纹钢空单",
-  "url": "https://news.mysteel.com/a/26122315/DD74B4E71700FC24.html",
-  "summary": "",
-  "pub_time": "2026-12-23T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c9349ec95ad3583fa1076dfb39336463",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  },
  {
   "title": "有色持仓日报：沪铝跌2.29%，东证期货增持超3.6千手空单",
@@ -82,18 +172,37 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：31省份1-11月进出口排行榜出炉",
-  "url": "https://news.mysteel.com/a/26122314/9476DDAEDC67DD0E.html",
+  "title": "Mysteel日报：黑色金属期货价格震荡上涨运行",
+  "url": "https://news.mysteel.com/a/26122315/7165F19CA8048F0F.html",
+  "summary": "",
+  "pub_time": "2026-12-23T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "26df882534f5f2c8e5048ce9a1760516",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel解读：锰矿降库与现货涨价的背离及春节前后行情研判",
+  "url": "https://news.mysteel.com/a/26122314/08D15B8CE48D7340.html",
   "summary": "",
   "pub_time": "2026-12-23T06:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "32ba84353c7ffefbe17610826e504d46",
+  "dedup_key": "9cb7415abf88358452226d4679eacbf2",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/贸易外经",
+  "topic": "国内/大宗商品",
   "tags": [
-   "贸易外经",
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -113,6 +222,25 @@
   "topic": "国内/贸易外经",
   "tags": [
    "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：氧化铝现货流通收紧 短期价格小幅修复",
+  "url": "https://news.mysteel.com/a/26122314/9F70A79E7B0037C0.html",
+  "summary": "",
+  "pub_time": "2026-12-23T06:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "cc735e4eb9188d064b98a96acb1be3dc",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -206,13 +334,13 @@
   "en_title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran"
  },
  {
-  "title": "螺纹钢期货反弹，钢价稳中有涨",
-  "url": "https://news.mysteel.com/a/26122311/0428B8EB7D359131.html",
+  "title": "Mysteel午报：钢价局部上涨，黑色期货飘红",
+  "url": "https://news.mysteel.com/a/26122311/C416C2EF2A7B3E46.html",
   "summary": "",
   "pub_time": "2026-12-23T03:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "ad4cf1a84eb27b10cf2e1af5a801966e",
+  "dedup_key": "0361b7a1fd0ca5225bfe68e5599da7d4",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -225,13 +353,13 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel午报：钢价局部上涨，黑色期货飘红",
-  "url": "https://news.mysteel.com/a/26122311/C416C2EF2A7B3E46.html",
+  "title": "螺纹钢期货反弹，钢价稳中有涨",
+  "url": "https://news.mysteel.com/a/26122311/4A54176B731685EF.html",
   "summary": "",
   "pub_time": "2026-12-23T03:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "0361b7a1fd0ca5225bfe68e5599da7d4",
+  "dedup_key": "ad4cf1a84eb27b10cf2e1af5a801966e",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -773,33 +901,6 @@
   "en_title": "Brent Surges to $94 in Pre-Christmas Rally"
  },
  {
-  "title": "随着欧洲进入冬季高峰期，挪威的石油产量下降近9%",
-  "url": "",
-  "summary": "11月份，挪威的原油产量同比下降近9%，而在欧洲冬季需求高峰期到来之前，天然气供应也出现疲软，这两种大宗商品的产量均未达到挪威海上管理局的预测。挪威海上管理局发布的初步产量数据显示，",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "00f8249e72407bee8f6703e1b5e3ff4f",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "产量"
-  ],
-  "en_title": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter"
- },
- {
   "title": "【独家】节前备货陆续启动，大豆走货节奏能否加快",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3400783550.shtml",
   "summary": "",
@@ -971,44 +1072,6 @@
   "is_elite": false
  },
  {
-  "title": "担忧对华出口受限，美国大豆现货市场显著下跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/1519629262.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油大豆",
-  "_cn": true,
-  "dedup_key": "7adc1893f8a544ff7e417f55a24e0a9d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
-  "title": "周二阿根廷大豆现货价格大幅下跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/1444631236.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油大豆",
-  "_cn": true,
-  "dedup_key": "c0d19bbd6467f387cbe13c8fbcdcbabb",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
   "title": "ICE油菜籽下跌，因多头平仓",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0435831120.shtml",
   "summary": "",
@@ -1024,6 +1087,44 @@
    "中文",
    "国内",
    "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "担忧对华出口受限，美国大豆现货市场显著下跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/1519629262.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "0cf44b039b5af9150d49fc16627d6122",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "周二阿根廷大豆现货价格大幅下跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/1444631236.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "27940943e9f189ceb5652f7e6b0e801b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1908,25 +2009,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel早读：11月钢坯出口再破200万吨，山西停产煤矿增11座",
-  "url": "https://news.mysteel.com/a/26122207/AD2DB3AABBE1C41C.html",
-  "summary": "",
-  "pub_time": "2026-12-21T23:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "4ac25ef74c38e772cc793c37ea51c01d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/贸易外经",
-  "tags": [
-   "贸易外经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "巴里克公司的Fourmile项目需要进行钻探，以释放42亿美元的价值",
   "url": "",
   "summary": "该钻探计划将是对支撑巴里克计划的北美上市项目之一的至关重要的一次考验。",
@@ -2079,6 +2161,57 @@
    "贵金属"
   ],
   "en_title": "Barrick’s Fourmile needs drilling to unlock $4.2B value"
+ },
+ {
+  "title": "GEAPS基金会向GEAPS拨款198,580美元，用于专业发展课程",
+  "url": "",
+  "summary": "新资助支持合作课程开发和GEAPS教育组合的持续现代化",
+  "pub_time": "2026-12-21T18:56:00Z",
+  "source": "Grainnet",
+  "_cat": "基本金属",
+  "dedup_key": "c0fc82e2dc38904455aa5cc5a210daa7",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "GEAPS Foundation Awards $198,580 to GEAPS for Professional Development Courses"
+ },
+ {
+  "title": "CPKC将Richardson、Bartlett Grain的粮食仓储设施评为年度最佳粮仓",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-21T18:30:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "610e759877a2362bfecc935046e976d4",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "谷物"
+  ],
+  "en_title": "CPKC Names Richardson, Bartlett Grain Facilities Elevators of the Year"
  },
  {
   "title": "【独家】市场信心不足，小麦涨价乏力",
@@ -2907,25 +3040,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "18a50d977c282d312f5c1b54d0c779d8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "每日钢市：沙钢、中天螺纹钢调价，钢价或震荡磨底",
-  "url": "https://news.mysteel.com/a/26122117/37D8F8320647430A.html",
-  "summary": "",
-  "pub_time": "2026-12-21T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "da55227676bdf556554f870994fd73b3",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
