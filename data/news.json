@@ -663,32 +663,6 @@
   "is_elite": false
  },
  {
-  "title": "国际能源署署长警告称，伊朗战争将重塑未来25年的全球能源格局",
-  "url": "",
-  "summary": "国际能源署署长法蒂赫·比罗尔（Fatih Birol）在接受《金融时报》采访时表示，美国和以色列与伊朗之间的战争已经催生了一个“新的能源世界”，并将继续在2027年以更加明显的方式影响全球能源系统。事实上，比罗尔表示，",
-  "pub_time": "2026-12-23T08:40:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "a703473bd8da886a1e603bbeeac5f4f9",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "能源"
-  ],
-  "en_title": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years"
- },
- {
   "title": "关键矿产日报：甘其毛都口岸年度过货量创新高，刚果（金）松绑铜出口",
   "url": "https://news.mysteel.com/a/26122316/0ACF9686BC9C78E2.html",
   "summary": "",
@@ -706,31 +680,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "伍德赛德从耗资125亿美元的斯卡伯勒项目运出首批液化天然气",
-  "url": "",
-  "summary": "彭博社今日援引监管文件报道称，伍德赛德能源已开始从西澳大利亚州的斯卡伯勒液化天然气项目出运液化天然气，首批货物将运往日本。该设施价值125亿美元，年液化天然气产能将达800万吨。",
-  "pub_time": "2026-12-23T07:35:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "a6854c0ebad3647d43da53341752356a",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源"
-  ],
-  "en_title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project"
  },
  {
   "title": "有色持仓日报：沪铝跌2.29%，东证期货增持超3.6千手空单",
@@ -1199,9 +1148,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3400783550.shtml",
   "summary": "",
   "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油豆粕",
+  "source": "粮油首页",
   "_cn": true,
-  "dedup_key": "3bba6d833c97e5cc2f89f7c90ea4a7ce",
+  "dedup_key": "d758cec3aa18e12e7a8e1f32253e0571",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1209,102 +1158,7 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月23日大连豆粕期货低开收跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0427377741.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油豆粕",
-  "_cn": true,
-  "dedup_key": "be91aaa5ba123b76f2fa674c81cc5332",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月23日大连豆粕期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3052178859.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油豆粕",
-  "_cn": true,
-  "dedup_key": "f46798ef310368269105c567f2c3ad74",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月23日大连豆粕期货行情早报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0034507773.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油豆粕",
-  "_cn": true,
-  "dedup_key": "ea59fbf7c465b90d4c51f7b928d11d96",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
-  "title": "CBOT豆粕下跌，因多头平仓抛售",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0134333788.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油豆粕",
-  "_cn": true,
-  "dedup_key": "eae1b4ae336955fdc0c44c8b647243e5",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月23日大连玉米期货收盘高开收跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0046956835.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "50cdbb7757a11fcde508115d57502139",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1313,9 +1167,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0402895365.shtml",
   "summary": "",
   "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油大豆",
+  "source": "粮油首页",
   "_cn": true,
-  "dedup_key": "523518fb884f0145962a153e03b3af6a",
+  "dedup_key": "40777417bb83229abeeb3e2c0610e5eb",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1323,7 +1177,7 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油大豆"
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1332,9 +1186,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3034134624.shtml",
   "summary": "",
   "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油大豆",
+  "source": "粮油首页",
   "_cn": true,
-  "dedup_key": "4af364e35886fd4f56cc296d3179b3f8",
+  "dedup_key": "209e2cf262cf340004c924535ad2bf83",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1342,7 +1196,7 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油大豆"
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1351,9 +1205,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0013601529.shtml",
   "summary": "",
   "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油大豆",
+  "source": "粮油首页",
   "_cn": true,
-  "dedup_key": "d9c1f2c249d0d48d474263938a33a95e",
+  "dedup_key": "457b88d30faa5c2eee138b19d46f7ac4",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1361,26 +1215,7 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
-  "title": "ICE油菜籽下跌，因多头平仓",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0435831120.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油菜籽",
-  "_cn": true,
-  "dedup_key": "6dcb62bd145e97e22296b0ff446637bc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "粮油菜籽"
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -1651,6 +1486,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月23日大连玉米期货收盘高开收跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0046956835.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "1975f0272e67bba3ef19d8fe7de07b56",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月23日大连玉米期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/4010923311.shtml",
   "summary": "",
@@ -1727,6 +1581,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月23日大连豆粕期货低开收跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0427377741.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "c36519430e22e76a35c4de46173ae6e7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月23日郑州菜粕收盘期货低开收跌",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/5912605537.shtml",
   "summary": "",
@@ -1765,6 +1638,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月23日大连豆粕期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3052178859.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "c1b11454ad23822bb39fef52fa408c05",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月23日郑州菜粕期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3048255526.shtml",
   "summary": "",
@@ -1772,6 +1664,25 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "37fbde7711535f2755b60e9b86f65c7b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月23日大连豆粕期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0034507773.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "56c94ee9db6e61eab603746fd1129ce0",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1796,6 +1707,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT豆粕下跌，因多头平仓抛售",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0134333788.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "68d061ae948603002dcd0a50fd81f691",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "粮油首页"
@@ -1924,6 +1854,25 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "6910ce235b771ca1d3e8669df5bdae7e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "ICE油菜籽下跌，因多头平仓",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0435831120.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "9385dad84d1c40916c42dda9369292fe",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -2301,57 +2250,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "G Mining瞄准巴西9.23亿美元的第三座金矿",
-  "url": "",
-  "summary": "G Mining Ventures（多伦多证券交易所股票代码：GMIN；美国场外交易市场股票代码：GMINF）预计将利用其前两座金矿的现金流为第三个项目提供资金，该项目价值9.23亿美元……这篇文章《G Mining瞄准巴西价值9.23亿美元的第三座金矿》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-21T21:00:59Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "373c1e81737fd13374f01d40edb94036",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "G Mining eyes $923M third gold mine in Brazil"
- },
- {
-  "title": "Ero Copper面临巴西矿山延长停产",
-  "url": "",
-  "summary": "Ero Copper（多伦多证交所股票代码：ERO；纽约证交所股票代码：ERO）位于巴西北部的图库芒矿场面临长时间停产，这可能严重影响产量和盈利……这篇文章《Ero Copper面临巴西矿场长时间停产》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-21T20:55:17Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "b2081a0162dc92c71ec70ff2ec4a549c",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "Ero Copper faces extended Brazil mine shutdown"
  }
 ]
