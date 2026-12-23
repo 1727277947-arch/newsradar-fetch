@@ -1,5 +1,114 @@
 [
  {
+  "title": "尽管价格飙升，俄罗斯石油收入仍将创六年新低",
+  "url": "",
+  "summary": "尽管今年布伦特原油价格上涨了 50%，但俄罗斯有望实现 2020 年以来最低的年度石油和天然气收入。即使 2026 年最后几个月税收收入大幅回升，也未能弥补产量下降和创纪录的国内燃料补贴费用。雅高",
+  "pub_time": "2026-12-23T19:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "ae19d144b3fdef8b9b4312d135213dd7",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "大涨"
+  ],
+  "en_title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge"
+ },
+ {
+  "title": "美国石油钻井平台数量继续增加",
+  "url": "",
+  "summary": "贝克休斯周五发布的新数据显示，在最新报告期内，美国活跃的石油和天然气钻井平台总数有所增加。美国的钻机总数目前为 614 座，比去年同期增加 69 座。 The number of active oil rigs rose to 477 during",
+  "pub_time": "2026-12-23T18:53:10Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "acd3e92c9ebea198e7bb12445a3c145b",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "锡"
+  ],
+  "en_title": "U.S. Oil Rig Count Continues to Creep Up"
+ },
+ {
+  "title": "Seabridge 重新获得 KSM 批准，面临新的法律挑战",
+  "url": "",
+  "summary": "Seabridge Gold 的 KSM 金铜项目重新获得环保称号。",
+  "pub_time": "2026-12-23T17:30:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "fca6258eb4babeff00436cf5577f0b60",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "走强"
+  ],
+  "en_title": "Seabridge regains KSM approval, faces new legal challenge"
+ },
+ {
+  "title": "EIA显示美国石油库存恢复攀升",
+  "url": "",
+  "summary": "美国能源情报署(EIA)周三公布的最新数据显示，截至12月18日当周，美国原油库存增加80万桶。据政府称，这一增加使商业库存达到 4.233 亿桶",
+  "pub_time": "2026-12-23T17:05:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "c468c2b8449913f5a43c7e97b6052c89",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "石油",
+   "走高",
+   "库存"
+  ],
+  "en_title": "EIA Shows US Petroleum Inventories Resume Their Climb"
+ },
+ {
   "title": "PJM监管机构要求立即停止数据中心并网",
   "url": "",
   "summary": "PJM Interconnection的独立监管机构敦促这家美国最大的电网运营商，在没有足够容量可靠地为大型数据中心供电时，停止接入这些数据中心的负荷。该监管机构Monitoring Analytics呼吁PJM停止在没有足够可用容量的情况下接入数据中心。",
@@ -776,35 +885,6 @@
   "is_elite": false
  },
  {
-  "title": "特朗普暗示不会立即对伊朗发动袭击，油价应声下跌",
-  "url": "",
-  "summary": "在特朗普总统表示目前没有立即恢复对伊朗的打击行动的计划后，原油价格今日走低。截至发稿时，布伦特原油的交易价格为每桶 92.95 美元，西德克萨斯中质原油的交易价格为 83.73 美元，两者均低于周二收盘价，但高于",
-  "pub_time": "2026-12-23T05:38:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "e0c768dcbd33388af3f967cd91437773",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价",
-   "下跌",
-   "罢工"
-  ],
-  "en_title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran"
- },
- {
   "title": "Mysteel午报：钢价局部上涨，黑色期货飘红",
   "url": "https://news.mysteel.com/a/26122311/C416C2EF2A7B3E46.html",
   "summary": "",
@@ -841,32 +921,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "行业调查表明油价上涨的时间更长",
-  "url": "",
-  "summary": "由于有关中东出口持续增长的报道，油价再次下跌，除了能源行业高管和向该行业提供贷款的银行外，每个人似乎都在为供应过剩做好准备。他们预计更高的价格将持续到明年及以后。下p最新驱动",
-  "pub_time": "2026-12-23T01:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "c97db5aedf6a1079b808e4fa3bcb21b0",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Industry Surveys Point To Higher Oil for Longer"
  },
  {
   "title": "广发期货：短期焦炭或维持偏强运行",
@@ -1040,32 +1094,6 @@
   "is_elite": false
  },
  {
-  "title": "FGE表示，尽管美国实施封锁，伊朗石油11月仍通过伊拉克运输",
-  "url": "",
-  "summary": "据美国财政部称，尽管华盛顿夸耀其海上封锁已切断了伊朗的石油出口，但据报道，伊朗原油仍通过伊拉克偷偷运出。走私者多年来一直在将伊朗原油与伊拉克原油掺混，伪造文件并贿赂官员，将伊朗原油冒充为伊拉克原油。",
-  "pub_time": "2026-12-23T00:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "bb49f921c2f1b9e3f85d5ac555f49a20",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says"
- },
- {
   "title": "Mysteel早读：商务部回应美出口管制法案，11月全球粗钢产量同比降2.4%",
   "url": "https://news.mysteel.com/a/26122307/23C32546964BF4C7.html",
   "summary": "",
@@ -1083,59 +1111,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "BAAJA 使公用事业的利润机器承受压力",
-  "url": "",
-  "summary": "美国的新能源许可改革法案对于公用事业公司来说是一把双刃剑。新法律通过缩短审批时间并赋予联邦政府对跨州输电线路的更多控制权，在某些方面为公用事业公司提供了极大便利。然而，",
-  "pub_time": "2026-12-22T22:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "e68866ae3e40389d403faf1e54e8a3d4",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "BAAJA Puts Utilities’ Profit Machine Under Pressure"
- },
- {
-  "title": "美国石油库存大幅增加",
-  "url": "",
-  "summary": "美国石油学会 (API) 估计，截至 12 月 18 日止当周，美国原油库存增加了 248.4 万桶。前一周，美国原油库存下降了 143.2 万桶。不包括战略石油储备 (SPR) 在内的商业原油库存已减少近 4700 万桶。",
-  "pub_time": "2026-12-22T22:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "d854484c3a04266409ea5275b67f8552",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "石油",
-   "走强",
-   "库存"
-  ],
-  "en_title": "US Petroleum Inventories See Big Gains"
  },
  {
   "title": "Lloyds Metals签署条款清单，以重启巴贡纳铜金矿",
@@ -2378,56 +2353,5 @@
    "铜"
   ],
   "en_title": "Ero Copper faces extended Brazil mine shutdown"
- },
- {
-  "title": "GEAPS基金会向GEAPS拨款198,580美元，用于专业发展课程",
-  "url": "",
-  "summary": "新资助支持合作课程开发和GEAPS教育组合的持续现代化",
-  "pub_time": "2026-12-21T18:56:00Z",
-  "source": "Grainnet",
-  "_cat": "基本金属",
-  "dedup_key": "c0fc82e2dc38904455aa5cc5a210daa7",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "GEAPS Foundation Awards $198,580 to GEAPS for Professional Development Courses"
- },
- {
-  "title": "CPKC将Richardson、Bartlett Grain的粮食仓储设施评为年度最佳粮仓",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-21T18:30:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "610e759877a2362bfecc935046e976d4",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "谷物"
-  ],
-  "en_title": "CPKC Names Richardson, Bartlett Grain Facilities Elevators of the Year"
  }
 ]
