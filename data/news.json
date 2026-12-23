@@ -1,5 +1,96 @@
 [
  {
+  "title": "Mysteel早读：商务部回应美出口管制法案",
+  "url": "https://news.mysteel.com/a/26122307/2D0DE4793709C020.html",
+  "summary": "",
+  "pub_time": "2026-12-22T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "db3d26a0150cfba201ba8bf6171a56c3",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel早读：商务部回应美出口管制法案，11月全球粗钢产量同比降2.4%",
+  "url": "https://news.mysteel.com/a/26122307/4810083C2AC51C4F.html",
+  "summary": "",
+  "pub_time": "2026-12-22T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "ff1aa9f0a34f5cdad3334a2d0115656f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "BAAJA 使公用事业的利润机器承受压力",
+  "url": "",
+  "summary": "美国的新能源许可改革法案对于公用事业公司来说是一把双刃剑。新法律通过缩短审批时间并赋予联邦政府对跨州输电线路的更多控制权，在某些方面为公用事业公司提供了极大便利。然而，",
+  "pub_time": "2026-12-22T22:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "e68866ae3e40389d403faf1e54e8a3d4",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "BAAJA Puts Utilities’ Profit Machine Under Pressure"
+ },
+ {
+  "title": "美国石油库存大幅增加",
+  "url": "",
+  "summary": "美国石油学会 (API) 估计，截至 12 月 18 日止当周，美国原油库存增加了 248.4 万桶。前一周，美国原油库存下降了 143.2 万桶。不包括战略石油储备 (SPR) 在内的商业原油库存已减少近 4700 万桶。",
+  "pub_time": "2026-12-22T22:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "d854484c3a04266409ea5275b67f8552",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "石油",
+   "走强",
+   "库存"
+  ],
+  "en_title": "US Petroleum Inventories See Big Gains"
+ },
+ {
   "title": "伊朗战争后欧佩克失去对石油市场的控制",
   "url": "",
   "summary": "2026 年伊始，人们就预计石油市场将出现供应过剩，OPEC 和更广泛的 OPEC+ 集团将控制产量以防止价格下滑。 2026 年仅两个月，市场就陷入了伊朗战争，这颠覆了供需前景，削弱了 OPEC 的能力。",
@@ -476,52 +567,6 @@
    "黄金"
   ],
   "en_title": "Kinross’ Great Bear may spur new Red Lake gold boom"
- },
- {
-  "title": "美国液化天然气大量涌入，欧洲天然气价格接近四个月低点",
-  "url": "",
-  "summary": "周二早些时候，欧洲基准天然气价格徘徊在四个月低点附近，亚洲液化天然气需求下降和欧洲液化天然气运输量创纪录缓解了对当前供应的担忧。欧洲天然气交易基准荷兰产权转让基金 (TTF) 的前月价格，英寸",
-  "pub_time": "2026-12-22T11:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "6bb7697b21a6d70a74e0e3cb17021384",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气",
-   "价"
-  ],
-  "en_title": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In"
- },
- {
-  "title": "Mysteel晚餐：乌海焦企环保限产调研",
-  "url": "https://news.mysteel.com/a/26122217/0F2E1C21C59F684E.html",
-  "summary": "",
-  "pub_time": "2026-12-22T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "89530525129ff546e7c63a8186841098",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  },
  {
   "title": "Mysteel晚餐：乌海焦企环保限产调研，澳巴铁矿港库增加",
@@ -1019,7 +1064,7 @@
  },
  {
   "title": "Mysteel早读：11月钢坯出口再破200万吨，山西停产煤矿增11座",
-  "url": "https://news.mysteel.com/a/26122207/041712D0A486B449.html",
+  "url": "https://news.mysteel.com/a/26122207/AD2DB3AABBE1C41C.html",
   "summary": "",
   "pub_time": "2026-12-21T23:00:00Z",
   "source": "上海钢联Mysteel",
