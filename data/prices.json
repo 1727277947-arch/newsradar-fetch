@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:48:50",
+ "updated_at": "2026-12-25T05:14:00",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-24",
@@ -1346,12 +1346,12 @@
    "market": "国际",
    "kind": "future",
    "spot": null,
-   "future": 90.59,
+   "future": 90.8,
    "basis": null,
    "basis_pct": null,
-   "change": -0.06,
-   "change_pct": -0.07,
-   "trend": "down",
+   "change": 0.15,
+   "change_pct": 0.17,
+   "trend": "up",
    "source": "oilprice.com(期货)",
    "note": "期货价格(延迟)"
   },
