@@ -1,5 +1,43 @@
 [
  {
+  "title": "Mysteel午报：钢价涨跌互现，焦煤期货涨超2%",
+  "url": "https://news.mysteel.com/a/26122411/8A33FD3B319D20E2.html",
+  "summary": "",
+  "pub_time": "2026-12-24T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3911db2a35dd612c293b135307096c86",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "螺纹钢期货冲高回落，钢价涨跌有限",
+  "url": "https://news.mysteel.com/a/26122411/E211BF6064E6E0F0.html",
+  "summary": "",
+  "pub_time": "2026-12-24T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "5162cf5dee2e6df21ed1ac843bc54f01",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "Mysteel：各省区市电网2027年度中长期电力交易进度全览（上）",
   "url": "https://news.mysteel.com/a/26122411/6291B380833EACAB.html",
   "summary": "",
@@ -7,6 +45,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "b65b4f2c6b7d7ec932d0798e52e18782",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "最高200万元！无锡市支持企业节能降碳减污改造",
+  "url": "https://news.mysteel.com/a/26122411/6BCB54BDDB2A3C9E.html",
+  "summary": "",
+  "pub_time": "2026-12-24T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "2d9bbdfb4788a8783ce1c8c4cde352be",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -690,6 +747,25 @@
    "中文",
    "国内",
    "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月24日大连玉米期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/24/4514794040.shtml",
+  "summary": "",
+  "pub_time": "2026-12-23T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "0a5eec1681c4564320c786bcfe397f05",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
   ],
   "is_elite": false
  },
@@ -1708,25 +1784,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel午报：钢价局部上涨，黑色期货飘红",
-  "url": "https://news.mysteel.com/a/26122311/C416C2EF2A7B3E46.html",
-  "summary": "",
-  "pub_time": "2026-12-23T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "0361b7a1fd0ca5225bfe68e5599da7d4",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "螺纹钢期货反弹，钢价稳中有涨",
   "url": "https://news.mysteel.com/a/26122311/4A54176B731685EF.html",
   "summary": "",
@@ -1923,25 +1980,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月23日大连大豆期货收盘低开收跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0402895365.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油大豆",
-  "_cn": true,
-  "dedup_key": "523518fb884f0145962a153e03b3af6a",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油大豆"
-  ],
-  "is_elite": false
- },
- {
   "title": "ICE油菜籽下跌，因多头平仓",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0435831120.shtml",
   "summary": "",
@@ -1957,6 +1995,25 @@
    "中文",
    "国内",
    "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月23日大连大豆期货收盘低开收跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0402895365.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "40777417bb83229abeeb3e2c0610e5eb",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
