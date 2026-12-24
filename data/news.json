@@ -1,5 +1,24 @@
 [
  {
+  "title": "广东争取到2028年底能效基准水平以下产能基本清零",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml",
+  "summary": "记者 程景伟)广东省发展和改革委员会将争取到2028年底推动钢铁、水泥、玻璃、石化、化工、陶瓷、纺织、造纸等重点行业达到现行能效标杆水平的产能比例平均提高20个百分点，煤电行业力争提高15个百分点，数据中心平均电能利用效率降至1.3以下，能效基准水平以下产能基本清零",
+  "pub_time": "2026-12-24T14:22:14Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "0fd466ab3a163a32ef606cfb6ae545ed",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "12月中旬钢材库存1707万吨",
   "url": "https://news.mysteel.com/a/26122420/6B430875A82F29F6.html",
   "summary": "",
@@ -587,6 +606,33 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
+ },
+ {
+  "title": "2027 年后的天然气需求取决于人工智能是否能实现自给自足",
+  "url": "",
+  "summary": "华尔街对于人工智能收入是否能以足够快的速度增长来支付数据中心建设费用存在分歧，而这个问题对于未来的天然气需求来说是一个价值万亿美元的问题。超大规模企业（晨星将SpaceX归入该群体）今年将支出约9000亿美元的资本支出，而2026年是“第一个",
+  "pub_time": "2026-12-24T01:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "2c104bcab9e19792267ccae86939b5f7",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "需求"
+  ],
+  "en_title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself"
  },
  {
   "title": "美国上周EIA原油库存增加82.8万桶",
@@ -1306,34 +1352,6 @@
   "en_title": "Climate risks could cut Chile copper projects value by 58%"
  },
  {
-  "title": "两艘液化天然气运输船在霍尔木兹附近遇袭，欧洲天然气价格飙升",
-  "url": "",
-  "summary": "周二，两艘液化天然气运输船在霍尔木兹海峡附近遭到袭击。周三早间，欧洲基准天然气价格在阿姆斯特丹飙升近2%。作为欧洲天然气交易基准的荷兰所有权转让设施（TTF）的近月价格上涨了1.7%，突破70欧元。",
-  "pub_time": "2026-12-23T12:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "0c8bdddebab327221ef051cb7fe2e7be",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气",
-   "价",
-   "跳涨"
-  ],
-  "en_title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz"
- },
- {
   "title": "英美资源集团首席执行官因Los Bronces项目接受智利检察官的讯问",
   "url": "",
   "summary": "智利总统在陪同邓肯·万布拉德（Duncan Wanblad）接受质询后，呼吁该国石油公司董事长辞职。",
@@ -1630,33 +1648,6 @@
   "en_title": "Op-Ed: Who would spend billions mining asteroid gold, only to crash its price?"
  },
  {
-  "title": "AbraSilver研究提升了Diablillos的生产潜力",
-  "url": "",
-  "summary": "堆浸工艺的扩建将使白银当量年产量提高44%，并在矿山寿命期内增加50万盎司黄金当量。",
-  "pub_time": "2026-12-22T16:40:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "c2677e7cbab76e6238ecda461aca456b",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "白银",
-   "产量"
-  ],
-  "en_title": "AbraSilver study boosts Diablillos production potential"
- },
- {
   "title": "奥迈钻探为圭亚那更大规模的金矿提供了依据",
   "url": "",
   "summary": "Omai Gold Mines（多伦多创业板：OMG；美国场外交易市场：OMGGF）报告称，在其位于圭亚那的同名项目中发现了更多大范围的含金矿化带，这增强了……这篇文章《Omai钻探增强了圭亚那大型矿山的可能性》最初发表在《北方矿工》上。",
@@ -1707,32 +1698,5 @@
    "产量"
   ],
   "en_title": "AbraSilver study boosts Diablillos production potential"
- },
- {
-  "title": "力拓以2.28亿美元将McEwen Copper的持股比例翻番",
-  "url": "",
-  "summary": "力拓集团（NYSE、LSE、ASX：RIO）将其在McEwen Copper的持股比例增加了一倍多，在……之前加强了对阿根廷Los Azules项目的支持。这篇题为《力拓集团以2.28亿美元将McEwen Copper的持股比例增加一倍》的文章最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-22T14:24:44Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "b4f59ba5bf3c5ed95df4599fd387472b",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "锡"
-  ],
-  "en_title": "Rio Tinto doubles McEwen Copper stake for $228M"
  }
 ]
