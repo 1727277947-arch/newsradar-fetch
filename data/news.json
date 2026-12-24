@@ -45,18 +45,18 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel早读：云贵豫市场废钢冬储调研，中国钢材出口发运下降",
+  "title": "Mysteel早读：云贵豫市场废钢冬储调研，武安钢厂22日起加严管控",
   "url": "https://news.mysteel.com/a/26122407/598FBBDDEE69AE01.html",
   "summary": "",
   "pub_time": "2026-12-23T23:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "e5270f67251d959d9b17e8c4df11fb71",
+  "dedup_key": "d17998e66ff9126631af7c7d5befc40f",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/贸易外经",
+  "topic": "国内/财经",
   "tags": [
-   "贸易外经",
+   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -274,6 +274,139 @@
    "黄金"
   ],
   "en_title": "Alamos Gold takes the long view on mining education"
+ },
+ {
+  "title": "CBOT豆粕上涨，因出口销售改善",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/24/0254458009.shtml",
+  "summary": "",
+  "pub_time": "2026-12-23T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "d15b657f108255cb71a72f912e56c98d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT玉米上涨，因出口销售改善",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/24/0401238332.shtml",
+  "summary": "",
+  "pub_time": "2026-12-23T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "9c33fa80398cff4f368c4352be5eeb16",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT大豆上涨，因巴西天气风险显现",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/24/0220542213.shtml",
+  "summary": "",
+  "pub_time": "2026-12-23T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "0b8ba2964401ebd8bff206f98878a097",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT小麦上涨，基准期约收高1.1%",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/24/0441874674.shtml",
+  "summary": "",
+  "pub_time": "2026-12-23T16:00:00Z",
+  "source": "粮油小麦",
+  "_cn": true,
+  "dedup_key": "b2b517a9ac0eb90e4ed44a7148bed58e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油小麦"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "ICE油菜籽上涨，先抑后扬",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/24/0553431184.shtml",
+  "summary": "",
+  "pub_time": "2026-12-23T16:00:00Z",
+  "source": "粮油菜籽",
+  "_cn": true,
+  "dedup_key": "7fa0f59ab6645a72f4434988d5cab63a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油菜籽"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "马来西亚棕榈油日评：棕榈油回落，因油价大跌引发多头平仓抛售",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/24/0627501894.shtml",
+  "summary": "",
+  "pub_time": "2026-12-23T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "e6f3c536e37d60b5e15b270492a93856",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT豆油追随大豆上涨",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/24/0328329479.shtml",
+  "summary": "",
+  "pub_time": "2026-12-23T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "dfd258173dcd402585c5c1d51edb7d43",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
  },
  {
   "title": "Brightstar为1月金矿开采铺平道路",
@@ -1148,9 +1281,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3400783550.shtml",
   "summary": "",
   "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
+  "source": "粮油豆粕",
   "_cn": true,
-  "dedup_key": "d758cec3aa18e12e7a8e1f32253e0571",
+  "dedup_key": "3bba6d833c97e5cc2f89f7c90ea4a7ce",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1158,7 +1291,102 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油首页"
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月23日大连豆粕期货低开收跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0427377741.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "be91aaa5ba123b76f2fa674c81cc5332",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月23日大连豆粕期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3052178859.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "f46798ef310368269105c567f2c3ad74",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月23日大连豆粕期货行情早报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0034507773.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "ea59fbf7c465b90d4c51f7b928d11d96",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "CBOT豆粕下跌，因多头平仓抛售",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0134333788.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "eae1b4ae336955fdc0c44c8b647243e5",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月23日大连玉米期货收盘高开收跌",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0046956835.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "50cdbb7757a11fcde508115d57502139",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
   ],
   "is_elite": false
  },
@@ -1167,9 +1395,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0402895365.shtml",
   "summary": "",
   "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
+  "source": "粮油大豆",
   "_cn": true,
-  "dedup_key": "40777417bb83229abeeb3e2c0610e5eb",
+  "dedup_key": "523518fb884f0145962a153e03b3af6a",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1177,7 +1405,7 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油首页"
+   "粮油大豆"
   ],
   "is_elite": false
  },
@@ -1186,9 +1414,9 @@
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3034134624.shtml",
   "summary": "",
   "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
+  "source": "粮油大豆",
   "_cn": true,
-  "dedup_key": "209e2cf262cf340004c924535ad2bf83",
+  "dedup_key": "4af364e35886fd4f56cc296d3179b3f8",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1196,7 +1424,26 @@
    "大宗商品",
    "中文",
    "国内",
-   "粮油首页"
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "ICE油菜籽下跌，因多头平仓",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0435831120.shtml",
+  "summary": "",
+  "pub_time": "2026-12-22T16:00:00Z",
+  "source": "粮油菜籽",
+  "_cn": true,
+  "dedup_key": "6dcb62bd145e97e22296b0ff446637bc",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "粮油菜籽"
   ],
   "is_elite": false
  },
@@ -1486,25 +1733,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月23日大连玉米期货收盘高开收跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0046956835.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "1975f0272e67bba3ef19d8fe7de07b56",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月23日大连玉米期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/4010923311.shtml",
   "summary": "",
@@ -1581,25 +1809,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月23日大连豆粕期货低开收跌",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0427377741.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "c36519430e22e76a35c4de46173ae6e7",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月23日郑州菜粕收盘期货低开收跌",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/5912605537.shtml",
   "summary": "",
@@ -1638,25 +1847,6 @@
   "is_elite": false
  },
  {
-  "title": "2026年12月23日大连豆粕期货行情午报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3052178859.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "c1b11454ad23822bb39fef52fa408c05",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
   "title": "2026年12月23日郑州菜粕期货行情午报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/3048255526.shtml",
   "summary": "",
@@ -1664,25 +1854,6 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "37fbde7711535f2755b60e9b86f65c7b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月23日大连豆粕期货行情早报",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0034507773.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "56c94ee9db6e61eab603746fd1129ce0",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1707,25 +1878,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "CBOT豆粕下跌，因多头平仓抛售",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0134333788.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "68d061ae948603002dcd0a50fd81f691",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "粮油首页"
@@ -1854,25 +2006,6 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "6910ce235b771ca1d3e8669df5bdae7e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "ICE油菜籽下跌，因多头平仓",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/23/0435831120.shtml",
-  "summary": "",
-  "pub_time": "2026-12-22T16:00:00Z",
-  "source": "粮油首页",
-  "_cn": true,
-  "dedup_key": "9385dad84d1c40916c42dda9369292fe",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -2188,63 +2321,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "12月21日SPDR黄金持仓量较前一日减少1.424吨",
-  "url": "https://news.mysteel.com/a/26122208/08415D1B74143F69.html",
-  "summary": "",
-  "pub_time": "2026-12-22T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d67fa433486c4957649ff9c28f81f508",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "12月21日iShares白银持仓量较前一日增加171.15吨",
-  "url": "https://news.mysteel.com/a/26122208/B33B7835492555EC.html",
-  "summary": "",
-  "pub_time": "2026-12-22T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "4b3cae047b67bed5b9f16c7247378fb0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "纽约金价21日下跌",
-  "url": "https://news.mysteel.com/a/26122208/9621ECBEE1312C84.html",
-  "summary": "",
-  "pub_time": "2026-12-22T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "8a2fdbca409a975978dd4d5d4f4ef199",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
