@@ -1,50 +1,12 @@
 [
  {
-  "title": "国家粮食和物资储备局：国内市场粮价波幅小于国际市场",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754258.shtml",
-  "summary": "记者 谢艺观)“我国谷物市场供需宽松，库存充裕，为应对国际市场风险挑战冲击、粮食市场波动提供了充足的缓冲空间，2026年1—11月我国玉米、小麦、稻谷价格波幅均远小于同期国际市场价格波幅。”国家粮食和物资储备数据中心主任王晓辉表示",
-  "pub_time": "2026-12-24T11:18:54Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "878ecb6d1143603402b00c62506bc595",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/贸易外经",
-  "tags": [
-   "贸易外经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
-  "title": "中国成品油价迎年内“第八降” 2026年调价收官",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754261.shtml",
-  "summary": "中新社北京12月24日电 (记者 庞无忌)12月24日24时，中国汽、柴油价格将下调。这一轮调价落地后，2026年国内成品油调价也将就此收官",
-  "pub_time": "2026-12-24T11:06:01Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "65ceaf8f08cb92af423954f95f38377f",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel晚餐：山西部分钢厂计划检修",
-  "url": "https://news.mysteel.com/a/26122417/557D605E718282E7.html",
+  "title": "12月中旬钢材库存1707万吨",
+  "url": "https://news.mysteel.com/a/26122420/6B430875A82F29F6.html",
   "summary": "",
-  "pub_time": "2026-12-24T09:00:00Z",
+  "pub_time": "2026-12-24T12:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "29dc12105b47f5e09b87a7777eaa7b0e",
+  "dedup_key": "f4be0034efc655aa68d4481e5ca5a2e6",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -57,13 +19,32 @@
   "is_elite": false
  },
  {
-  "title": "关键矿产日报：国内油价下调",
-  "url": "https://news.mysteel.com/a/26122417/4C22E295A6DB5AE0.html",
+  "title": "中钢协：12月中旬重点钢企钢材库存量1707万吨",
+  "url": "https://news.mysteel.com/a/26122420/6075D41AE5573D15.html",
+  "summary": "",
+  "pub_time": "2026-12-24T12:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "48039a32e9673a14b93a81e58a2de690",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel晚餐：山西部分钢厂计划检修",
+  "url": "https://news.mysteel.com/a/26122417/557D605E718282E7.html",
   "summary": "",
   "pub_time": "2026-12-24T09:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "1779556b4a38a743bb810cf063aa276f",
+  "dedup_key": "29dc12105b47f5e09b87a7777eaa7b0e",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -171,27 +152,8 @@
   "is_elite": false
  },
  {
-  "title": "有色持仓日报：沪铜涨0.97%，东证期货减持超1.6千手空单",
-  "url": "https://news.mysteel.com/a/26122415/8B859CB2BE5B24C5.html",
-  "summary": "",
-  "pub_time": "2026-12-24T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d8ca8376acb2ad38442a98a180974263",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "黑色持仓日报：期螺飘绿，一德期货增持近1.9万手空单",
-  "url": "https://news.mysteel.com/a/26122415/A325D30232D999C6.html",
+  "url": "https://news.mysteel.com/a/26122415/1D2921E0C0AF6A5D.html",
   "summary": "",
   "pub_time": "2026-12-24T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -216,6 +178,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "b50e407823c318fc1bf95bfdc004d8e2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "有色持仓日报：沪铜涨0.97%，东证期货减持超1.6千手空单",
+  "url": "https://news.mysteel.com/a/26122415/E86077A7C996EBCE.html",
+  "summary": "",
+  "pub_time": "2026-12-24T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "d8ca8376acb2ad38442a98a180974263",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1699,32 +1680,6 @@
    "贵金属"
   ],
   "en_title": "Omai drilling bolsters case for bigger Guyana mine"
- },
- {
-  "title": "刚果允许八家矿业公司恢复铜矿石出口",
-  "url": "",
-  "summary": "一项燃料使用审查最初影响了45家公司，同时一项单独的全国钴出口暂停令也已生效。",
-  "pub_time": "2026-12-22T15:23:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "0440b42ebb5a94c7ba074efa0c646af0",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "Congo clears eight miners to resume copper shipments"
  },
  {
   "title": "AbraSilver研究提升了Diablillos的生产潜力",
