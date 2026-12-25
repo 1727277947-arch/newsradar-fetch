@@ -1,22 +1,73 @@
 [
  {
-  "title": "2026年中国棉花产量稳中略降",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754881.shtml",
-  "summary": "中新社北京12月25日电 (记者 王恩博)中国国家统计局25日公布，2026年中国棉花产量658.4万吨，比上年减少5.7万吨，下降0.9%，总体保持稳定",
-  "pub_time": "2026-12-25T12:42:13Z",
+  "title": "观点：Reko Diq项目揭示了矿产财富的局限性",
+  "url": "",
+  "summary": "Reko Diq尚未运出第一吨商业铜，但它已经凸显了采矿业面临的最大挑战之一：将不断增长的……这篇文章《观点：Reko Diq揭示了矿产财富的局限性》最初发表在《北方矿工报》上。",
+  "pub_time": "2026-12-25T15:00:04Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "43f4461f05c77ba56b670b7023951d33",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "Opinion: Reko Diq exposes limits of mineral wealth"
+ },
+ {
+  "title": "通车二十年 杭徽高速“载”沿线山区发展一路向新",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754998.shtml",
+  "summary": "蓝伊旎 王小乙)12月25日，杭徽高速迎来全线通车二十周年。这条黄金通道联通浙皖、辐射赣闽，终结了临安不通高速的历史，如今已成长为畅通物流、带动文旅、暖心惠民、数智升级的民生大道",
+  "pub_time": "2026-12-25T14:10:16Z",
   "source": "中国新闻网-财经",
   "_cn": true,
-  "dedup_key": "5299a1c19de92ba058bd8a39b014496c",
+  "dedup_key": "3181abe1ac2ed935a04c243fea8e5342",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/大宗商品",
+  "topic": "国内/财经",
   "tags": [
-   "大宗商品",
+   "财经",
    "中文",
    "国内",
    "中国新闻网-财经"
   ],
   "is_elite": false
+ },
+ {
+  "title": "伦敦研讨会视频：Boyd如何打造黄金巨头Agnico",
+  "url": "",
+  "summary": "Agnico Eagle Mines（多伦多证交所、纽约证交所股票代码：AEM）从魁北克的一座矿山发展成为全球最大的黄金生产商之一，其发展历程得益于对地质和……这篇文章《伦敦研讨会视频：Boyd如何打造黄金巨头Agnico》最初发表在《北方矿工报》上。",
+  "pub_time": "2026-12-25T13:30:00Z",
+  "source": "NorthernMiner",
+  "_cat": "贵金属",
+  "dedup_key": "11b436409ac4f518db96a9a1a9eada64",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金"
+  ],
+  "en_title": "London Symposium video: How Boyd built gold giant Agnico"
  },
  {
   "title": "每日钢市：钢厂亏损减产，成本托底，钢价或涨跌有限",
@@ -34,25 +85,6 @@
    "中文",
    "国内",
    "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "甘肃民勤：沙地“捂”出软黄金",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754851.shtml",
-  "summary": "马爱彬)寒冬时节，甘肃省武威市民勤县蔡旗镇韭黄种植基地暖意融融。农户手持专用镰刀，俯身沿垄采收，一簇簇金黄韭黄从松软土垄间显露出来",
-  "pub_time": "2026-12-25T09:56:14Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "d894b876ccef093885d5fd4b94f9cfe0",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
   ],
   "is_elite": false
  },
@@ -1587,268 +1619,5 @@
    "走强"
   ],
   "en_title": "Seabridge regains KSM approval, faces new legal challenge"
- },
- {
-  "title": "EIA显示美国石油库存恢复攀升",
-  "url": "",
-  "summary": "美国能源情报署(EIA)周三公布的最新数据显示，截至12月18日当周，美国原油库存增加80万桶。据政府称，这一增加使商业库存达到 4.233 亿桶",
-  "pub_time": "2026-12-23T17:05:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "c468c2b8449913f5a43c7e97b6052c89",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "石油",
-   "走高",
-   "库存"
-  ],
-  "en_title": "EIA Shows US Petroleum Inventories Resume Their Climb"
- },
- {
-  "title": "PJM监管机构要求立即停止数据中心并网",
-  "url": "",
-  "summary": "PJM Interconnection的独立监管机构敦促这家美国最大的电网运营商，在没有足够容量可靠地为大型数据中心供电时，停止接入这些数据中心的负荷。该监管机构Monitoring Analytics呼吁PJM停止在没有足够可用容量的情况下接入数据中心。",
-  "pub_time": "2026-12-23T16:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "27de156cab5e035ad888762ea1b3ffde",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "PJM Watchdog Wants Data Center Hookups Stopped Immediately"
- },
- {
-  "title": "Seabridge重获KSM项目批准，面临新挑战",
-  "url": "",
-  "summary": "尽管……Seabridge Gold（多伦多证券交易所股票代码：SEA；纽约证券交易所股票代码：SA）已为其位于不列颠哥伦比亚省西北部的大型KSM金铜项目重新获得一项关键的环境认定。这篇文章《Seabridge重新获得KSM项目批准，面临新挑战》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-23T16:09:42Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "f2b72c2eac99c77aca60db6b93eeb47d",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "走强"
-  ],
-  "en_title": "Seabridge regains KSM approval, faces new challenge"
- },
- {
-  "title": "壳牌与英国石油公司联手推进委内瑞拉海上天然气资源的开发",
-  "url": "",
-  "summary": "壳牌已在委内瑞拉获得新的海上天然气勘探和生产许可证，巩固了其在该南美国家的地位，与此同时，国际能源巨头正在加速重返该国长期被忽视的油气行业。该许可证覆盖的面积超过2500平方公里。",
-  "pub_time": "2026-12-23T16:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "ef6ea932b18ba9bb3607e93c99505310",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气"
-  ],
-  "en_title": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth"
- },
- {
-  "title": "Alamos Gold着眼于采矿教育的长期发展",
-  "url": "",
-  "summary": "20世纪80年代初，约翰·麦克卢斯基（John McCluskey）刚毕业不久，就开始为加拿大采矿企业家切斯特·米勒（Chester Millar）工作。2024年9月……这篇文章《Alamos Gold对采矿教育采取长远眼光》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-23T16:00:00Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "4aa0bc91333116004fcfd8c0ced5c7d4",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Alamos Gold takes the long view on mining education"
- },
- {
-  "title": "Brightstar为1月金矿开采铺平道路",
-  "url": "",
-  "summary": "Brightstar Resources（ASX：BTR）已在西澳大利亚州的Lord Byron露天矿场完成了首次爆破，为采矿的开始铺平了道路……这篇文章《Brightstar为1月份的黄金开采铺平道路》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-23T15:30:02Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "e565834e8dbd51842263c427bc2f4138",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Brightstar clears way for January gold mining start"
- },
- {
-  "title": "Nevada King在亚特兰大扩大金矿化范围",
-  "url": "",
-  "summary": "矿化作用发生在岩石中，在潜在的露天采矿作业中，这些岩石目前将被归类为废弃物。",
-  "pub_time": "2026-12-23T15:30:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "564ec6aae98e6a564771f7abae79935d",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Nevada King extends gold mineralization at Atlanta"
- },
- {
-  "title": "McEwen 开采斯托克矿山，目标是将黄金产量提高两倍",
-  "url": "",
-  "summary": "预计2027年的产量将达到30,000至35,000盎司黄金当量（GEO），而2026年的产量为20,000至23,000盎司GEO。",
-  "pub_time": "2026-12-23T15:20:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "2581301d91c6a0d8391c815fe36b25c8",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金",
-   "库存",
-   "产量"
-  ],
-  "en_title": "McEwen opens Stock Mine, targets tripling gold production"
- },
- {
-  "title": "Nevada King在亚特兰大扩大金矿化范围",
-  "url": "",
-  "summary": "Nevada King Gold（TSXV：NKG；US-OTC：NKGFF）在其位于内华达州的主要Atlanta项目现有资源之外发现了近地表金矿化，这可能会……这篇文章《Nevada King在Atlanta发现了金矿化范围的扩大》最初发表在《北方矿工》上。",
-  "pub_time": "2026-12-23T15:03:39Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "ab319be9e8dd6f6a0c750d1db2cb5034",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Nevada King extends gold mineralization at Atlanta"
- },
- {
-  "title": "Gunnison Copper设定亚利桑那州开发目标",
-  "url": "",
-  "summary": "Gunnison Copper（多伦多证券交易所股票代码：GCU；纽约证券交易所美国股票代码：GUNN）计划更新其同名亚利桑那州项目的资源估算，并扩大对一种新型铜处理技术的测试……这篇题为《Gunnison Copper设定亚利桑那州开发目标》的文章最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-23T14:39:18Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "65bd90753a733eab6c5cc777ef15e55c",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "Gunnison Copper sets Arizona development targets"
  }
 ]
