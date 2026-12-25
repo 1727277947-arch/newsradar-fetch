@@ -1,30 +1,5 @@
 [
  {
-  "title": "观点：Reko Diq项目揭示了矿产财富的局限性",
-  "url": "",
-  "summary": "Reko Diq尚未运出第一吨商业铜，但它已经凸显了采矿业面临的最大挑战之一：将不断增长的……这篇文章《观点：Reko Diq揭示了矿产财富的局限性》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-25T15:00:04Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "43f4461f05c77ba56b670b7023951d33",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Opinion: Reko Diq exposes limits of mineral wealth"
- },
- {
   "title": "通车二十年 杭徽高速“载”沿线山区发展一路向新",
   "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754998.shtml",
   "summary": "蓝伊旎 王小乙)12月25日，杭徽高速迎来全线通车二十周年。这条黄金通道联通浙皖、辐射赣闽，终结了临安不通高速的历史，如今已成长为畅通物流、带动文旅、暖心惠民、数智升级的民生大道",
@@ -68,6 +43,31 @@
    "黄金"
   ],
   "en_title": "London Symposium video: How Boyd built gold giant Agnico"
+ },
+ {
+  "title": "观点：Reko Diq项目揭示了矿产财富的局限性",
+  "url": "",
+  "summary": "Reko Diq尚未运出第一吨商业铜，但它已经凸显了采矿业面临的最大挑战之一：将不断增长的……这篇文章《观点：Reko Diq揭示了矿产财富的局限性》最初发表在《北方矿工报》上。",
+  "pub_time": "2026-12-25T13:00:04Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "43f4461f05c77ba56b670b7023951d33",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属"
+  ],
+  "en_title": "Opinion: Reko Diq exposes limits of mineral wealth"
  },
  {
   "title": "每日钢市：钢厂亏损减产，成本托底，钢价或涨跌有限",
@@ -1593,31 +1593,5 @@
    "锡"
   ],
   "en_title": "U.S. Oil Rig Count Continues to Creep Up"
- },
- {
-  "title": "Seabridge 重新获得 KSM 批准，面临新的法律挑战",
-  "url": "",
-  "summary": "Seabridge Gold 的 KSM 金铜项目重新获得环保称号。",
-  "pub_time": "2026-12-23T17:30:00Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "fca6258eb4babeff00436cf5577f0b60",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "走强"
-  ],
-  "en_title": "Seabridge regains KSM approval, faces new legal challenge"
  }
 ]
