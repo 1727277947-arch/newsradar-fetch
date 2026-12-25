@@ -1,5 +1,24 @@
 [
  {
+  "title": "2026年中国棉花产量稳中略降",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754881.shtml",
+  "summary": "中新社北京12月25日电 (记者 王恩博)中国国家统计局25日公布，2026年中国棉花产量658.4万吨，比上年减少5.7万吨，下降0.9%，总体保持稳定",
+  "pub_time": "2026-12-25T12:42:13Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "5299a1c19de92ba058bd8a39b014496c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "每日钢市：钢厂亏损减产，成本托底，钢价或涨跌有限",
   "url": "https://news.mysteel.com/a/26122518/5272F6DAE0DAAC09.html",
   "summary": "",
@@ -1831,159 +1850,5 @@
    "铜"
   ],
   "en_title": "Gunnison Copper sets Arizona development targets"
- },
- {
-  "title": "伦敦研讨会：加拿大东部省份凸显关键矿产潜力",
-  "url": "",
-  "summary": "政府代表上个月表示，加拿大大西洋各省正通过加快审批、扩大矿产加工能力和加强区域合作来吸引采矿投资……文章《伦敦研讨会：加拿大大西洋各省重点介绍关键矿产潜力》",
-  "pub_time": "2026-12-23T13:00:24Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "11e72f9976f4609c0ccf966a581fd4fe",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "London Symposium: Atlantic Canada highlights critical minerals potential"
- },
- {
-  "title": "Brightstar为1月金矿开采铺平道路",
-  "url": "",
-  "summary": "Brightstar已在Lord Byron完成首次爆破，为下个月的黄金开采和6月份的生产做好准备。",
-  "pub_time": "2026-12-23T12:34:55Z",
-  "source": "Mining.com",
-  "_cat": "贵金属",
-  "dedup_key": "5dd2dd8b6ffc8f1313fa3374fe7d432b",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Brightstar clears way for January gold mining start"
- },
- {
-  "title": "Gunnison Copper设定2027年亚利桑那州开发目标",
-  "url": "",
-  "summary": "Gunnison Copper将于明年更新其资源估算，并扩大对新型铜加工技术的测试。",
-  "pub_time": "2026-12-23T12:30:47Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "dd2ca30d5eae21e919f0203d57472d75",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "Gunnison Copper sets 2027 Arizona development targets"
- },
- {
-  "title": "气候风险可能使智利铜矿项目的价值下降58%",
-  "url": "",
-  "summary": "GEM的模型显示，更严格的排放法规导致最大的损失，而扩大海水淡化在所有情景下都有回报。",
-  "pub_time": "2026-12-23T12:00:00Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "50f57f27fe76cb21eacb83e3fc9a4b05",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "Climate risks could cut Chile copper projects value by 58%"
- },
- {
-  "title": "英美资源集团首席执行官因Los Bronces项目接受智利检察官的讯问",
-  "url": "",
-  "summary": "智利总统在陪同邓肯·万布拉德（Duncan Wanblad）接受质询后，呼吁该国石油公司董事长辞职。",
-  "pub_time": "2026-12-23T11:45:00Z",
-  "source": "Mining.com",
-  "_cat": "能源",
-  "dedup_key": "03398e9b92c3297d513c395cc0f2d11e",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源"
-  ],
-  "en_title": "Anglo American CEO faces Chile prosecutors over Los Bronces"
- },
- {
-  "title": "拉丁美洲矿业将在2027年面临执行考验",
-  "url": "",
-  "summary": "随着华盛顿和北京争夺供应，以及阿根廷推进其旗舰项目，铜吸引了最多的资本。",
-  "pub_time": "2026-12-23T11:43:44Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "8f2b611bb67e9e893ff3b24c5e0d12d5",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "锡"
-  ],
-  "en_title": "Latin American mining faces an execution test in 2027"
  }
 ]
