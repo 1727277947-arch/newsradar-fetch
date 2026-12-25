@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T19:21:04",
+ "updated_at": "2026-12-25T19:31:59",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-25",
@@ -5206,6 +5206,60 @@
     "tested": 60
    },
    "reason": "豆粕今开2944 vs 昨结2955，-0.37%偏弱看空；打板分15(一般/观望)：涨-1.46%/收高31%/放量1.24x/连涨0日；预测次日开盘≈2900.66，区间[2874.14, 2927.19]"
+  },
+  {
+   "symbol": "nf_J0",
+   "name": "焦炭",
+   "category": "黑色系",
+   "date": "2026-12-25",
+   "today_open": 2009.5,
+   "prev_close": 2031.0,
+   "gap_pct": -1.06,
+   "session": "day",
+   "has_night": false,
+   "direction": -1,
+   "label": "做空",
+   "strength": 3,
+   "mean_gap": -0.27,
+   "std_gap": 1.44,
+   "today_close": 2002.0,
+   "pred_next_open": 1987.086,
+   "pred_low": 1972.719,
+   "pred_high": 2001.453,
+   "limit_score": 14,
+   "board": "一般/观望",
+   "limit_ru": -1.43,
+   "limit_pos": 0.56,
+   "limit_vol": 0.61,
+   "limit_streak": 0,
+   "day_ma": [
+    2024.5,
+    2119.68,
+    2003.5
+   ],
+   "day_bias": "mix",
+   "atr": 48.79,
+   "sl_long_pct": 1.94,
+   "sl_short_pct": 2.43,
+   "hit_long": 0.167,
+   "hit_short": 0.083,
+   "stop_detail_long": {
+    "atr": 48.79,
+    "k": 0.8,
+    "stop": 1970.471,
+    "stop_pct": 1.94,
+    "hit_rate": 0.167,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 48.79,
+    "k": 1.0,
+    "stop": 2058.286,
+    "stop_pct": 2.43,
+    "hit_rate": 0.083,
+    "tested": 60
+   },
+   "reason": "焦炭今开2009.5 vs 昨结2031，-1.06%偏弱看空；打板分14(一般/观望)：涨-1.43%/收高56%/放量0.61x/连涨0日；预测次日开盘≈1987.09，区间[1972.72, 2001.45]"
   },
   {
    "symbol": "nf_SR0",
