@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T07:56:59",
+ "updated_at": "2026-12-26T10:02:47",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-25",
@@ -6758,10 +6758,7 @@
    "reason": "今日打板 · 方向做多 · 实时+0.84% / 波幅1.43% / 打板分41: 二档回踩承接≈3209、进场≈3261.29, 止损3186.93, 止盈3391.95",
    "tier": 1,
    "rank": 1,
-   "is_today": true,
-   "contract_value": 32430.0,
-   "last_settle": 3216.0,
-   "change_pct": 0.84
+   "is_today": true
   }
  ],
  "hf_pool": [
@@ -6834,8 +6831,68 @@
   "date": "2026-12-26",
   "session": "afternoon",
   "ruleset": 3,
-  "name": "",
-  "symbol": ""
+  "symbol": "MA0",
+  "name": "甲醇",
+  "category": "化工",
+  "unit": "元/吨",
+  "price": 3243.0,
+  "direct": 1,
+  "dir_label": "做多",
+  "day_range_pct": 1.43,
+  "limit_score": 41,
+  "board": "一般/观望",
+  "dual": {
+   "st": "break_a",
+   "ref": 3209.0
+  },
+  "plan": {
+   "dir": "long",
+   "dir_label": "做多",
+   "entry": 3261.286,
+   "entry_alt": null,
+   "entry_alt_kind": null,
+   "sl": 3169.857,
+   "tp": 3391.955,
+   "sl_pct": 2.26,
+   "rr": 2.0,
+   "basis": "afternoon_last",
+   "k": 0.8,
+   "hit_rate": 0.25,
+   "note": "午后重算·转强确认进多; 止损ATR自适应, 2R落袋; 进场后立刻反向即离场"
+  },
+  "real_open": 3209.0,
+  "day_bias": "bull",
+  "day_ma": [
+   3217.8,
+   3103.35,
+   3040.25
+  ],
+  "est_margin": 3243.0,
+  "hands_in_100k": 30,
+  "volume": 1193640,
+  "open_interest": 698034,
+  "mode": "追强做多",
+  "anchor": 3243.0,
+  "tp": 3391.955,
+  "sl": 3169.857,
+  "pullback": null,
+  "src_conflict": false,
+  "board_score": 0.59,
+  "day_conflict": null,
+  "reason": "午后重算 · 方向做多 · 现价3243: 进场≈3261.29, 止损3169.86, 止盈3391.95",
+  "tier": 1,
+  "rank": 1,
+  "is_today": true,
+  "plan_basis": "afternoon_last",
+  "afternoon_meta": {
+   "basis_price": 3243.0,
+   "atr": 91.43,
+   "k": 0.8,
+   "hit_rate": 0.25
+  },
+  "contract_value": 32430.0,
+  "last_settle": 3216.0,
+  "change_pct": 0.84
  },
  "trading_rules": [
   {
