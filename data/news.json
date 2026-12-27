@@ -19,25 +19,6 @@
   "is_elite": false
  },
  {
-  "title": "从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755590.shtml",
-  "summary": "记者从中国钢铁工业协会了解到，今年以来，我国钢铁行业持续调整生产结构，加快向高端化、智能化、绿色化转型，制造业用钢需求占比进一步提升",
-  "pub_time": "2026-12-27T08:27:00Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "a4371907eb2a7de8a1013308b7becebc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
   "title": "国家统计局：1-11月钢铁行业实现盈利760.1亿元",
   "url": "https://news.mysteel.com/a/26122709/F930B8539B88F0FD.html",
   "summary": "",
@@ -628,56 +609,5 @@
    "铅"
   ],
   "en_title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?"
- },
- {
-  "title": "伦敦研讨会视频：Boyd如何打造黄金巨头Agnico",
-  "url": "",
-  "summary": "Agnico Eagle Mines（多伦多证交所、纽约证交所股票代码：AEM）从魁北克的一座矿山发展成为全球最大的黄金生产商之一，其发展历程得益于对地质和……这篇文章《伦敦研讨会视频：Boyd如何打造黄金巨头Agnico》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-25T13:30:00Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "11b436409ac4f518db96a9a1a9eada64",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "London Symposium video: How Boyd built gold giant Agnico"
- },
- {
-  "title": "观点：Reko Diq项目揭示了矿产财富的局限性",
-  "url": "",
-  "summary": "Reko Diq尚未运出第一吨商业铜，但它已经凸显了采矿业面临的最大挑战之一：将不断增长的……这篇文章《观点：Reko Diq揭示了矿产财富的局限性》最初发表在《北方矿工报》上。",
-  "pub_time": "2026-12-25T13:00:04Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "43f4461f05c77ba56b670b7023951d33",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "Opinion: Reko Diq exposes limits of mineral wealth"
  }
 ]
