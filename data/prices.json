@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T09:12:17",
+ "updated_at": "2026-12-27T16:07:59",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-25",
@@ -4870,60 +4870,6 @@
    "reason": "郑糖今开5097 vs 昨结5105，-0.16%偏强看多（含夜盘：夜盘开盘5097 vs 昨结5105）；打板分29(一般/观望)：涨0.29%/收高91%/放量1.08x/连涨0日；预测次日开盘≈5116.79，区间[5110.99, 5122.59]"
   },
   {
-   "symbol": "nf_HC0",
-   "name": "热卷",
-   "category": "黑色系",
-   "date": "2026-12-25",
-   "today_open": 3117.0,
-   "prev_close": 3115.0,
-   "gap_pct": 0.06,
-   "session": "night",
-   "has_night": true,
-   "direction": 1,
-   "label": "做多",
-   "strength": 1,
-   "mean_gap": 0.02,
-   "std_gap": 0.14,
-   "today_close": 3127.0,
-   "pred_next_open": 3128.428,
-   "pred_low": 3126.253,
-   "pred_high": 3130.603,
-   "limit_score": 29,
-   "board": "一般/观望",
-   "limit_ru": 0.39,
-   "limit_pos": 1.0,
-   "limit_vol": 0.62,
-   "limit_streak": 0,
-   "day_ma": [
-    3112.0,
-    3145.1,
-    3179.63
-   ],
-   "day_bias": "bear",
-   "atr": 27.86,
-   "sl_long_pct": 0.89,
-   "sl_short_pct": 0.71,
-   "hit_long": 0.167,
-   "hit_short": 0.217,
-   "stop_detail_long": {
-    "atr": 27.86,
-    "k": 1.0,
-    "stop": 3089.143,
-    "stop_pct": 0.89,
-    "hit_rate": 0.167,
-    "tested": 60
-   },
-   "stop_detail_short": {
-    "atr": 27.86,
-    "k": 0.8,
-    "stop": 3139.286,
-    "stop_pct": 0.71,
-    "hit_rate": 0.217,
-    "tested": 60
-   },
-   "reason": "热卷今开3117 vs 昨结3115，+0.06%偏强看多（含夜盘：夜盘开盘3117 vs 昨结3115）；打板分29(一般/观望)：涨0.39%/收高100%/放量0.62x/连涨0日；预测次日开盘≈3128.43，区间[3126.25, 3130.6]"
-  },
-  {
    "symbol": "nf_L0",
    "name": "塑料",
    "category": "化工",
@@ -6650,60 +6596,6 @@
     "tested": 60
    },
    "reason": "生猪今开8600 vs 昨结8675，-0.86%偏弱看空；打板分2(一般/观望)：涨-1.61%/收高5%/放量0.84x/连涨0日；预测次日开盘≈8490.31，区间[8472.73, 8507.88]"
-  },
-  {
-   "symbol": "nf_PB0",
-   "name": "沪铅",
-   "category": "基本金属",
-   "date": "2026-12-25",
-   "today_open": 15480.0,
-   "prev_close": 15545.0,
-   "gap_pct": -0.42,
-   "session": "night",
-   "has_night": true,
-   "direction": -1,
-   "label": "做空",
-   "strength": 1,
-   "mean_gap": 0.03,
-   "std_gap": 0.28,
-   "today_close": 15485.0,
-   "pred_next_open": 15447.739,
-   "pred_low": 15426.372,
-   "pred_high": 15469.107,
-   "limit_score": 2,
-   "board": "一般/观望",
-   "limit_ru": -0.39,
-   "limit_pos": 0.1,
-   "limit_vol": 0.8,
-   "limit_streak": 0,
-   "day_ma": [
-    15509.0,
-    15438.75,
-    15770.75
-   ],
-   "day_bias": "mix",
-   "atr": 205.0,
-   "sl_long_pct": 1.06,
-   "sl_short_pct": 1.06,
-   "hit_long": 0.167,
-   "hit_short": 0.183,
-   "stop_detail_long": {
-    "atr": 205.0,
-    "k": 0.8,
-    "stop": 15316.0,
-    "stop_pct": 1.06,
-    "hit_rate": 0.167,
-    "tested": 60
-   },
-   "stop_detail_short": {
-    "atr": 205.0,
-    "k": 0.8,
-    "stop": 15644.0,
-    "stop_pct": 1.06,
-    "hit_rate": 0.183,
-    "tested": 60
-   },
-   "reason": "沪铅今开15480 vs 昨结15545，-0.42%偏弱看空（含夜盘：夜盘开盘15480 vs 昨结15545）；打板分2(一般/观望)：涨-0.39%/收高10%/放量0.80x/连涨0日；预测次日开盘≈15447.7，区间[15426.4, 15469.1]"
   }
  ],
  "hf_picks": [
@@ -6758,10 +6650,7 @@
    "reason": "今日打板 · 方向做多 · 实时+0.84% / 波幅1.43% / 打板分41: 二档回踩承接≈3209、进场≈3261.29, 止损3186.93, 止盈3391.95",
    "tier": 1,
    "rank": 1,
-   "is_today": true,
-   "contract_value": 32430.0,
-   "last_settle": 3216.0,
-   "change_pct": 0.84
+   "is_today": true
   }
  ],
  "hf_pool": [
@@ -6834,8 +6723,68 @@
   "date": "2026-12-27",
   "session": "afternoon",
   "ruleset": 3,
-  "name": "",
-  "symbol": ""
+  "symbol": "MA0",
+  "name": "甲醇",
+  "category": "化工",
+  "unit": "元/吨",
+  "price": 3243.0,
+  "direct": 1,
+  "dir_label": "做多",
+  "day_range_pct": 1.43,
+  "limit_score": 41,
+  "board": "一般/观望",
+  "dual": {
+   "st": "break_a",
+   "ref": 3209.0
+  },
+  "plan": {
+   "dir": "long",
+   "dir_label": "做多",
+   "entry": 3261.286,
+   "entry_alt": null,
+   "entry_alt_kind": null,
+   "sl": 3169.857,
+   "tp": 3391.955,
+   "sl_pct": 2.26,
+   "rr": 2.0,
+   "basis": "afternoon_last",
+   "k": 0.8,
+   "hit_rate": 0.25,
+   "note": "午后重算·转强确认进多; 止损ATR自适应, 2R落袋; 进场后立刻反向即离场"
+  },
+  "real_open": 3209.0,
+  "day_bias": "bull",
+  "day_ma": [
+   3217.8,
+   3103.35,
+   3040.25
+  ],
+  "est_margin": 3243.0,
+  "hands_in_100k": 30,
+  "volume": 1193640,
+  "open_interest": 698034,
+  "mode": "追强做多",
+  "anchor": 3243.0,
+  "tp": 3391.955,
+  "sl": 3169.857,
+  "pullback": null,
+  "src_conflict": false,
+  "board_score": 0.59,
+  "day_conflict": null,
+  "reason": "午后重算 · 方向做多 · 现价3243: 进场≈3261.29, 止损3169.86, 止盈3391.95",
+  "tier": 1,
+  "rank": 1,
+  "is_today": true,
+  "plan_basis": "afternoon_last",
+  "afternoon_meta": {
+   "basis_price": 3243.0,
+   "atr": 91.43,
+   "k": 0.8,
+   "hit_rate": 0.25
+  },
+  "contract_value": 32430.0,
+  "last_settle": 3216.0,
+  "change_pct": 0.84
  },
  "trading_rules": [
   {
