@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T00:49:19",
+ "updated_at": "2026-12-28T02:10:21",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-25",
@@ -14,7 +14,7 @@
    "category": "贵金属",
    "market": "国际",
    "kind": "spot",
-   "spot": 3638.1001,
+   "spot": 3636.99,
    "future": null,
    "basis": null,
    "basis_pct": null,
@@ -32,7 +32,7 @@
    "category": "贵金属",
    "market": "国际",
    "kind": "spot",
-   "spot": 42.75,
+   "spot": 42.622,
    "future": null,
    "basis": null,
    "basis_pct": null,
@@ -68,7 +68,7 @@
    "category": "贵金属",
    "market": "国际",
    "kind": "spot",
-   "spot": 929.5,
+   "spot": 928.0,
    "future": null,
    "basis": null,
    "basis_pct": null,
