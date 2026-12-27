@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T18:49:34",
+ "updated_at": "2026-12-27T19:12:07",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-25",
@@ -5894,6 +5894,60 @@
     "tested": 60
    },
    "reason": "焦炭今开2003 vs 昨结2000.5，+0.12%观望（含夜盘：夜盘开盘2003 vs 昨结2000.5）；打板分13(一般/观望)：涨0.02%/收高53%/放量0.61x/连涨0日；预测次日开盘≈2000.3，区间[1985.94, 2014.66]"
+  },
+  {
+   "symbol": "nf_AL0",
+   "name": "沪铝",
+   "category": "基本金属",
+   "date": "2026-12-25",
+   "today_open": 18165.0,
+   "prev_close": 18330.0,
+   "gap_pct": -0.9,
+   "session": "night",
+   "has_night": true,
+   "direction": -1,
+   "label": "做空",
+   "strength": 1,
+   "mean_gap": -0.1,
+   "std_gap": 0.76,
+   "today_close": 18230.0,
+   "pred_next_open": 18124.111,
+   "pred_low": 18055.022,
+   "pred_high": 18193.2,
+   "limit_score": 12,
+   "board": "一般/观望",
+   "limit_ru": -0.55,
+   "limit_pos": 0.24,
+   "limit_vol": 1.2,
+   "limit_streak": 0,
+   "day_ma": [
+    18945.0,
+    19843.5,
+    21831.75
+   ],
+   "day_bias": "bear",
+   "atr": 460.0,
+   "sl_long_pct": 2.03,
+   "sl_short_pct": 1.52,
+   "hit_long": 0.15,
+   "hit_short": 0.167,
+   "stop_detail_long": {
+    "atr": 460.0,
+    "k": 0.8,
+    "stop": 17797.0,
+    "stop_pct": 2.03,
+    "hit_rate": 0.15,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 460.0,
+    "k": 0.6,
+    "stop": 18441.0,
+    "stop_pct": 1.52,
+    "hit_rate": 0.167,
+    "tested": 60
+   },
+   "reason": "沪铝今开18165 vs 昨结18330，-0.90%偏弱看空（含夜盘：夜盘开盘18165 vs 昨结18330）；打板分12(一般/观望)：涨-0.55%/收高24%/放量1.20x/连涨0日；预测次日开盘≈18124.1，区间[18055, 18193.2]"
   },
   {
    "symbol": "nf_PX0",
