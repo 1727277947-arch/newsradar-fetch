@@ -1,7 +1,45 @@
 [
  {
+  "title": "阳春新钢铁二高线及4号连铸机正式投产",
+  "url": "https://news.mysteel.com/a/26122717/CE6E7BA7ED8905DC.html",
+  "summary": "",
+  "pub_time": "2026-12-27T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4ab05305f577d9479a51a7a10fcdfd9b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755590.shtml",
+  "summary": "记者从中国钢铁工业协会了解到，今年以来，我国钢铁行业持续调整生产结构，加快向高端化、智能化、绿色化转型，制造业用钢需求占比进一步提升",
+  "pub_time": "2026-12-27T08:27:00Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "a4371907eb2a7de8a1013308b7becebc",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "国家统计局：1-11月钢铁行业实现盈利760.1亿元",
-  "url": "https://news.mysteel.com/a/26122709/329BA78E4D2812B3.html",
+  "url": "https://news.mysteel.com/a/26122709/F930B8539B88F0FD.html",
   "summary": "",
   "pub_time": "2026-12-27T01:00:00Z",
   "source": "上海钢联Mysteel",
@@ -641,43 +679,5 @@
    "基本金属"
   ],
   "en_title": "Opinion: Reko Diq exposes limits of mineral wealth"
- },
- {
-  "title": "每日钢市：钢厂亏损减产，成本托底，钢价或涨跌有限",
-  "url": "https://news.mysteel.com/a/26122518/2D5F1DBF20F1AD97.html",
-  "summary": "",
-  "pub_time": "2026-12-25T10:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a849c8bb93cb328d639a37b305e08c98",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel晚餐：钢厂盈利率仅7.36%，高炉铁水产量减少",
-  "url": "https://news.mysteel.com/a/26122517/D4AC9FDA7B845423.html",
-  "summary": "",
-  "pub_time": "2026-12-25T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "ed377e74e21c4ef61209fa463d7bdcdd",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/金融政策",
-  "tags": [
-   "金融政策",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  }
 ]

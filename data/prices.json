@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T16:07:59",
+ "updated_at": "2026-12-27T18:49:34",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-25",
@@ -4870,6 +4870,60 @@
    "reason": "郑糖今开5097 vs 昨结5105，-0.16%偏强看多（含夜盘：夜盘开盘5097 vs 昨结5105）；打板分29(一般/观望)：涨0.29%/收高91%/放量1.08x/连涨0日；预测次日开盘≈5116.79，区间[5110.99, 5122.59]"
   },
   {
+   "symbol": "nf_HC0",
+   "name": "热卷",
+   "category": "黑色系",
+   "date": "2026-12-25",
+   "today_open": 3117.0,
+   "prev_close": 3115.0,
+   "gap_pct": 0.06,
+   "session": "night",
+   "has_night": true,
+   "direction": 1,
+   "label": "做多",
+   "strength": 1,
+   "mean_gap": 0.02,
+   "std_gap": 0.14,
+   "today_close": 3127.0,
+   "pred_next_open": 3128.428,
+   "pred_low": 3126.253,
+   "pred_high": 3130.603,
+   "limit_score": 29,
+   "board": "一般/观望",
+   "limit_ru": 0.39,
+   "limit_pos": 1.0,
+   "limit_vol": 0.62,
+   "limit_streak": 0,
+   "day_ma": [
+    3112.0,
+    3145.1,
+    3179.63
+   ],
+   "day_bias": "bear",
+   "atr": 27.86,
+   "sl_long_pct": 0.89,
+   "sl_short_pct": 0.71,
+   "hit_long": 0.167,
+   "hit_short": 0.217,
+   "stop_detail_long": {
+    "atr": 27.86,
+    "k": 1.0,
+    "stop": 3089.143,
+    "stop_pct": 0.89,
+    "hit_rate": 0.167,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 27.86,
+    "k": 0.8,
+    "stop": 3139.286,
+    "stop_pct": 0.71,
+    "hit_rate": 0.217,
+    "tested": 60
+   },
+   "reason": "热卷今开3117 vs 昨结3115，+0.06%偏强看多（含夜盘：夜盘开盘3117 vs 昨结3115）；打板分29(一般/观望)：涨0.39%/收高100%/放量0.62x/连涨0日；预测次日开盘≈3128.43，区间[3126.25, 3130.6]"
+  },
+  {
    "symbol": "nf_L0",
    "name": "塑料",
    "category": "化工",
@@ -5842,60 +5896,6 @@
    "reason": "焦炭今开2003 vs 昨结2000.5，+0.12%观望（含夜盘：夜盘开盘2003 vs 昨结2000.5）；打板分13(一般/观望)：涨0.02%/收高53%/放量0.61x/连涨0日；预测次日开盘≈2000.3，区间[1985.94, 2014.66]"
   },
   {
-   "symbol": "nf_AL0",
-   "name": "沪铝",
-   "category": "基本金属",
-   "date": "2026-12-25",
-   "today_open": 18165.0,
-   "prev_close": 18330.0,
-   "gap_pct": -0.9,
-   "session": "night",
-   "has_night": true,
-   "direction": -1,
-   "label": "做空",
-   "strength": 1,
-   "mean_gap": -0.1,
-   "std_gap": 0.76,
-   "today_close": 18230.0,
-   "pred_next_open": 18124.111,
-   "pred_low": 18055.022,
-   "pred_high": 18193.2,
-   "limit_score": 12,
-   "board": "一般/观望",
-   "limit_ru": -0.55,
-   "limit_pos": 0.24,
-   "limit_vol": 1.2,
-   "limit_streak": 0,
-   "day_ma": [
-    18945.0,
-    19843.5,
-    21831.75
-   ],
-   "day_bias": "bear",
-   "atr": 460.0,
-   "sl_long_pct": 2.03,
-   "sl_short_pct": 1.52,
-   "hit_long": 0.15,
-   "hit_short": 0.167,
-   "stop_detail_long": {
-    "atr": 460.0,
-    "k": 0.8,
-    "stop": 17797.0,
-    "stop_pct": 2.03,
-    "hit_rate": 0.15,
-    "tested": 60
-   },
-   "stop_detail_short": {
-    "atr": 460.0,
-    "k": 0.6,
-    "stop": 18441.0,
-    "stop_pct": 1.52,
-    "hit_rate": 0.167,
-    "tested": 60
-   },
-   "reason": "沪铝今开18165 vs 昨结18330，-0.90%偏弱看空（含夜盘：夜盘开盘18165 vs 昨结18330）；打板分12(一般/观望)：涨-0.55%/收高24%/放量1.20x/连涨0日；预测次日开盘≈18124.1，区间[18055, 18193.2]"
-  },
-  {
    "symbol": "nf_PX0",
    "name": "对二甲苯",
    "category": "化工",
@@ -6596,6 +6596,60 @@
     "tested": 60
    },
    "reason": "生猪今开8600 vs 昨结8675，-0.86%偏弱看空；打板分2(一般/观望)：涨-1.61%/收高5%/放量0.84x/连涨0日；预测次日开盘≈8490.31，区间[8472.73, 8507.88]"
+  },
+  {
+   "symbol": "nf_PB0",
+   "name": "沪铅",
+   "category": "基本金属",
+   "date": "2026-12-25",
+   "today_open": 15480.0,
+   "prev_close": 15545.0,
+   "gap_pct": -0.42,
+   "session": "night",
+   "has_night": true,
+   "direction": -1,
+   "label": "做空",
+   "strength": 1,
+   "mean_gap": 0.03,
+   "std_gap": 0.28,
+   "today_close": 15485.0,
+   "pred_next_open": 15447.739,
+   "pred_low": 15426.372,
+   "pred_high": 15469.107,
+   "limit_score": 2,
+   "board": "一般/观望",
+   "limit_ru": -0.39,
+   "limit_pos": 0.1,
+   "limit_vol": 0.8,
+   "limit_streak": 0,
+   "day_ma": [
+    15509.0,
+    15438.75,
+    15770.75
+   ],
+   "day_bias": "mix",
+   "atr": 205.0,
+   "sl_long_pct": 1.06,
+   "sl_short_pct": 1.06,
+   "hit_long": 0.167,
+   "hit_short": 0.183,
+   "stop_detail_long": {
+    "atr": 205.0,
+    "k": 0.8,
+    "stop": 15316.0,
+    "stop_pct": 1.06,
+    "hit_rate": 0.167,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 205.0,
+    "k": 0.8,
+    "stop": 15644.0,
+    "stop_pct": 1.06,
+    "hit_rate": 0.183,
+    "tested": 60
+   },
+   "reason": "沪铅今开15480 vs 昨结15545，-0.42%偏弱看空（含夜盘：夜盘开盘15480 vs 昨结15545）；打板分2(一般/观望)：涨-0.39%/收高10%/放量0.80x/连涨0日；预测次日开盘≈15447.7，区间[15426.4, 15469.1]"
   }
  ],
  "hf_picks": [
