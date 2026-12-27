@@ -1,5 +1,50 @@
 [
  {
+  "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+  "summary": "马佳欣)26日，装载两个锂电池储能柜的列车从重庆出发，驶往福建省厦门市东孚站，储能柜抵达后将转海运发往中东地区",
+  "pub_time": "2026-12-27T01:04:06Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "a76d720fbfbcbdbfeb8bc9f0df4ce02e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "美国石油公司内部解锁伊拉克每日 1200 万桶的巨型油田重置",
+  "url": "",
+  "summary": "随着伊拉克推动 OPEC+ 将其配额提高到 590 万桶/日，同时追求到 2030 年至 2032 年实现 1000 万桶/日的长期国内产能目标，巴格达上周与美国石油巨头埃克森美孚和雪佛龙签署了协议，分别开发巨型 Majnoon 和 West Qurna 2 油田。",
+  "pub_time": "2026-12-27T00:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "ddde5f862c826ec84b5f9afcd480ac28",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset"
+ },
+ {
   "title": "可能阻碍清洁能源蓬勃发展的7种大宗商品",
   "url": "",
   "summary": "我们都知道，锂对于清洁能源转型至关重要，但它绝非唯一一种日益支撑全球能源部门的成败关键性矿产。如今，各种鲜为人知的金属已成为摇钱树，在全球经济中影响力与日俱增。“能源转型可能",
@@ -84,7 +129,7 @@
  },
  {
   "title": "每日钢市：螺纹钢周跌16元，钢坯亏损增加，钢价反弹乏力",
-  "url": "https://news.mysteel.com/a/26122611/B847696124FCD284.html",
+  "url": "https://news.mysteel.com/a/26122611/5B3E277FF3A52731.html",
   "summary": "",
   "pub_time": "2026-12-26T03:00:00Z",
   "source": "上海钢联Mysteel",
@@ -591,386 +636,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "广东桂鑫钢铁产能置换方案",
-  "url": "https://news.mysteel.com/a/26122509/B5A2C396E28E8315.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "b5bab025981fb20f7635c2998eafa4bf",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "三亚加速布局黄金产业链，打造国际化高端化珠宝产业高地",
-  "url": "https://news.mysteel.com/a/26122509/C3C3F34A84F0768F.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "43d52b00843be0bd18a99007a8fc666e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "波黑央行黄金储备创历史新高",
-  "url": "https://news.mysteel.com/a/26122509/D0F8334B412919C4.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "1d755c4cf51929f87dcb6d1cf2fda45a",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/金融政策",
-  "tags": [
-   "金融政策",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "大有期货：美联储政策预期主导定价 白银修复行情可期",
-  "url": "https://news.mysteel.com/a/26122509/001D4AC170243908.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "7c47c23dcb019cd44e22ed27563134bd",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "期货日报：贵金属板块探底回升 金银比阶段性回落",
-  "url": "https://news.mysteel.com/a/26122509/E5B2D9B6D3F767B3.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d597919abfe176f10b3cace0d70b2d1a",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "吉尔吉斯斯坦央行黄金储备量5年增长2.5倍",
-  "url": "https://news.mysteel.com/a/26122509/17EAA3359A98EAA4.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a1fc82e82adb490144a15290722344a7",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/金融政策",
-  "tags": [
-   "金融政策",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "纽约金价24日上涨",
-  "url": "https://news.mysteel.com/a/26122509/8A4734DB2BA06613.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "9e89f724f64877c10871324f58df3e03",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：热卷短期维持弱势震荡",
-  "url": "https://news.mysteel.com/a/26122509/20917488AEE45CE7.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "05716cf8f748b9d03cefbef6766bd287",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：焦煤主力2705合约震荡走弱",
-  "url": "https://news.mysteel.com/a/26122509/18FD13D5CDA14362.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "978903c15369846b04efbcf214ee8ace",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：锰硅2703合约冲高回落",
-  "url": "https://news.mysteel.com/a/26122509/038F705714323A1C.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "227b7352b838fddc66bb4eb4ae460ba1",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "中州期货：焦煤现阶段停产增多，震荡运行",
-  "url": "https://news.mysteel.com/a/26122509/DC073C67DB367488.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "9d6eb6326267b01ede7b41089d8c5d35",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "中州期货：高炉铁水回落，钢矿震荡",
-  "url": "https://news.mysteel.com/a/26122509/6780B6A6B5FD4043.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "120152ec19192618ac007c9300a2b0ba",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "弘业期货黑色观点12月25日",
-  "url": "https://news.mysteel.com/a/26122509/AC5CD5FA29DFDA51.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "50828a1d5513e340c08a016e870663c8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "黑色期货早报：全部下跌，多机构料螺纹钢震荡运行",
-  "url": "https://news.mysteel.com/a/26122509/36C6837CAA61AE8B.html",
-  "summary": "",
-  "pub_time": "2026-12-25T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "7a1c21874dbb0e70746910d5f115afd5",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "美拟长期向欧出口天然气",
-  "url": "https://news.mysteel.com/a/26122508/5283115FDB80DA8D.html",
-  "summary": "",
-  "pub_time": "2026-12-25T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "0be84b6dfda9ffe24054530ed5e183a1",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "高明基业热镀锌机组投产",
-  "url": "https://news.mysteel.com/a/26122508/35C127A962D257CF.html",
-  "summary": "",
-  "pub_time": "2026-12-25T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "7a252c206cd0e6cff205aa70e2796790",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "美拟长期向欧出口天然气，填补俄气缺口",
-  "url": "https://news.mysteel.com/a/26122508/5283115FDB80DA8D.html",
-  "summary": "",
-  "pub_time": "2026-12-25T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "ae75218e832e714d9a43f07e44417a70",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "中澳钢铁减碳如何跨越现实断层？",
-  "url": "https://news.mysteel.com/a/26122508/310452F84A061013.html",
-  "summary": "",
-  "pub_time": "2026-12-25T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c1dcf1b584bb93fd668fe6bb47e76f3c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "中钢协2026年钢铁行业智能制造解决方案推荐目录评选结果公示",
-  "url": "https://news.mysteel.com/a/26122508/7528F6835A2462B6.html",
-  "summary": "",
-  "pub_time": "2026-12-25T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "f9aa026529cd2e7e591d55d62283e4dd",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：2026年汽车行业年终盘点（十大话题）",
-  "url": "https://news.mysteel.com/a/26122508/62B6B16DE1664BAE.html",
-  "summary": "",
-  "pub_time": "2026-12-25T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "f378b1369093a6426418516cc2c5e2a5",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
    "中文",
    "国内",
    "上海钢联Mysteel"
