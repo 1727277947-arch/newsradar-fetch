@@ -1,12 +1,89 @@
 [
  {
-  "title": "2027年关税调整方案：铝产品类",
-  "url": "https://news.mysteel.com/a/26122817/F5B7AE389FABCC2D.html",
+  "title": "特朗普在石油封锁近一年后攻击古巴",
+  "url": "",
+  "summary": "唐纳德·特朗普总统周一早些时候对古巴发动了军事打击，距华盛顿切断该岛对委内瑞拉石油的供应近一年后，并开始向其他国家施压，要求其停止燃料运输，以迫使哈瓦那发生政治变革。特朗普声称空袭摧毁了一英里",
+  "pub_time": "2026-12-28T10:31:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "0d8d9704de70ef53dcbdc3aaeee31794",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade"
+ },
+ {
+  "title": "伊朗加大对中东船只的攻击力度",
+  "url": "",
+  "summary": "自12月24日以来，由于伊朗继续瞄准来自中东的石油运输，波斯湾、霍尔木兹海峡和阿曼湾共有七艘船只受到攻击，令市场对潜在的大规模供应中断保持警惕。截至周一早些时候，最新建议",
+  "pub_time": "2026-12-28T10:25:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "8233fc20232fb75068b94a5463d842ae",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源"
+  ],
+  "en_title": "Iran Steps Up Attacks on Ships in the Middle East"
+ },
+ {
+  "title": "80 美元的油价可能成为 2027 年的新常态",
+  "url": "",
+  "summary": "Vanda Insights 创始人 Vandana Hari 周一对 CNBC 表示，如果伊朗战争的紧张僵局持续到明年大部分时间，布伦特原油价格可能会在 2027 年保持在每桶 80 至 90 美元的范围内。如果流量正常化，布伦特原油价格不会比当前水平低很多，因为原油价格将上涨",
+  "pub_time": "2026-12-28T10:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "a445d379726d89136f7bd7a7c62f820d",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "$80 Oil Could Be the New Normal in 2027"
+ },
+ {
+  "title": "每日钢市：黑色期货涨跌互现，冬储意愿较低，钢价低位震荡",
+  "url": "https://news.mysteel.com/a/26122818/3E2C38D28A201481.html",
   "summary": "",
-  "pub_time": "2026-12-28T09:00:00Z",
+  "pub_time": "2026-12-28T10:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "a6beadb741cd05c5f9d12b73ecf54404",
+  "dedup_key": "918ec02916550377ba9e8c70c6a1422c",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -19,13 +96,108 @@
   "is_elite": false
  },
  {
+  "title": "Mysteel晚餐：春节前后建筑企业停工复工调研，山西煤矿停产64座",
+  "url": "https://news.mysteel.com/a/26122817/EF22AB33B6D20E4B.html",
+  "summary": "",
+  "pub_time": "2026-12-28T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "230acd1545cff54addec8ed371406e4f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2027年关税调整方案：锡产品类",
+  "url": "https://news.mysteel.com/a/26122817/84EFB696E018E6A8.html",
+  "summary": "",
+  "pub_time": "2026-12-28T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "e285420d4a1b85386705e4a0b0017663",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2027年关税调整方案：锌产品类",
+  "url": "https://news.mysteel.com/a/26122817/1C2EE81341F5141C.html",
+  "summary": "",
+  "pub_time": "2026-12-28T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "70d5a33e069c0377fbebea1431f271e6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2027年关税调整方案：铅产品类",
+  "url": "https://news.mysteel.com/a/26122817/DF900799457E78D9.html",
+  "summary": "",
+  "pub_time": "2026-12-28T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "712eb2313c2b19e36c20a946683bae0a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2027年关税调整方案：钢铁类",
-  "url": "https://news.mysteel.com/a/26122817/C8284BA2EC6D6B75.html",
+  "url": "https://news.mysteel.com/a/26122817/D7350CE0903C980B.html",
   "summary": "",
   "pub_time": "2026-12-28T09:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "d5ae5f9aa47b63cd773435be9d756766",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel日报：黑色金属期货震荡下跌运行",
+  "url": "https://news.mysteel.com/a/26122817/8EC71589BEF96D40.html",
+  "summary": "",
+  "pub_time": "2026-12-28T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "35e731dc1bfbf7b43450d8d00de0dc41",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -84,7 +256,7 @@
  },
  {
   "title": "冷水江钢铁转型升级项目产能置换方案公示",
-  "url": "https://news.mysteel.com/a/26122816/EBA25F48601309AF.html",
+  "url": "https://news.mysteel.com/a/26122816/608C5F817B62E542.html",
   "summary": "",
   "pub_time": "2026-12-28T08:00:00Z",
   "source": "上海钢联Mysteel",
@@ -129,27 +301,8 @@
   "en_title": "India’s LPG Imports Could Surge 30% by 2030"
  },
  {
-  "title": "黑色持仓日报：东证期货增持近1.4万手螺纹钢空单",
-  "url": "https://news.mysteel.com/a/26122815/230F9B314E62037D.html",
-  "summary": "",
-  "pub_time": "2026-12-28T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d1c592e742be029bfccc4a033260c4ef",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel：2026年宏观年终盘点（大事记）",
-  "url": "https://news.mysteel.com/a/26122815/4780B7546BB40FA3.html",
+  "url": "https://news.mysteel.com/a/26122815/B0B895A630D88E94.html",
   "summary": "",
   "pub_time": "2026-12-28T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -167,13 +320,13 @@
   "is_elite": false
  },
  {
-  "title": "有色持仓日报：沪铜涨1.13%，东证期货增持超2千手空单",
-  "url": "https://news.mysteel.com/a/26122815/9DB214D79F4C5817.html",
+  "title": "黑色持仓日报：期螺飘红，东证期货增持近1.4万手空单",
+  "url": "https://news.mysteel.com/a/26122815/230F9B314E62037D.html",
   "summary": "",
   "pub_time": "2026-12-28T07:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "85be4f6faebb579307421f9c24764fb7",
+  "dedup_key": "9dd8817fe6d1c71ae5099a0ebb8f135f",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -186,13 +339,13 @@
   "is_elite": false
  },
  {
-  "title": "黑色持仓日报：期螺飘红，东证期货增持近1.4万手空单",
-  "url": "https://news.mysteel.com/a/26122815/230F9B314E62037D.html",
+  "title": "有色持仓日报：沪铜涨1.13%，东证期货增持超2千手空单",
+  "url": "https://news.mysteel.com/a/26122815/852A2424935E26E3.html",
   "summary": "",
   "pub_time": "2026-12-28T07:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "9dd8817fe6d1c71ae5099a0ebb8f135f",
+  "dedup_key": "85be4f6faebb579307421f9c24764fb7",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -822,7 +975,7 @@
  },
  {
   "title": "Mysteel早读：多部委部署2027年工作，山西晋中新增复产煤矿",
-  "url": "https://news.mysteel.com/a/26122807/EAA38458B8DD1D53.html",
+  "url": "https://news.mysteel.com/a/26122807/7D657992DB047C78.html",
   "summary": "",
   "pub_time": "2026-12-27T23:00:00Z",
   "source": "上海钢联Mysteel",
