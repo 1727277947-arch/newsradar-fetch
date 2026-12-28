@@ -1,17 +1,253 @@
 [
  {
-  "title": "黑色期货早报：各品种多数上涨，多机构料螺纹钢震荡运行",
-  "url": "https://news.mysteel.com/a/26122809/D589AB64A61747E3.html",
+  "title": "美国推动与伊朗直接对话，油价保持稳定",
+  "url": "",
+  "summary": "路透社报道援引伊朗政府官员的话说，美国副总统万斯提议重启直接和谈，周一原油价格几乎没有变化。 At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%, while West Texas Interm",
+  "pub_time": "2026-12-28T05:55:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "8fdcb975dacb7af75b98c6052da18e99",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价"
+  ],
+  "en_title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran"
+ },
+ {
+  "title": "钢铁行业产业政策年终盘点",
+  "url": "https://news.mysteel.com/a/26122813/1757FBDA227666DB.html",
   "summary": "",
-  "pub_time": "2026-12-28T01:00:00Z",
+  "pub_time": "2026-12-28T05:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "d96ca2c22cbddc0d8869575bbbfbd99c",
+  "dedup_key": "63191db305ce82e7003f41fcb0caebf5",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026年钢铁行业年终盘点（产业政策）",
+  "url": "https://news.mysteel.com/a/26122813/8B7B5CEBFDA920C2.html",
+  "summary": "",
+  "pub_time": "2026-12-28T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "6f12a439e9724be2e9ed34c55d17867f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel 周报：机械制造业原材料价格监测（12.21-12.25）",
+  "url": "https://news.mysteel.com/a/26122813/50AC655311CF30EA.html",
+  "summary": "",
+  "pub_time": "2026-12-28T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "5531e1578a4d7f261ff6ae3a532d17f2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "粤见先进制造：从工具到原生 AI重塑制造业生产逻辑",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755866.shtml",
+  "summary": "记者 蔡敏婕)在广州，平均每7秒就有一台空调从位于南沙区的AI原生工厂下线，近两公里的产线贯通铜管加工、整机装配、成品入库与发货全流程；实验室里，智算平台把新药苗头化合物筛选周期从传统12至18个月压缩至1至3个月；服装产业链上，不少中小工厂依托链主企业开放的数字化工具，由被动接单转向数据驱动生产……多点落地的AI应用，正推动广东制造向“智能原生”演进",
+  "pub_time": "2026-12-28T03:28:00Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "093515d82624a3396fcad30667553a9d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel午报：钢价局部下跌，焦炭期货跌逾1%",
+  "url": "https://news.mysteel.com/a/26122811/8167EBBDD0C521C6.html",
+  "summary": "",
+  "pub_time": "2026-12-28T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4df871aebb44d7b5803947c639698d76",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "螺纹钢期货翻绿，钢价或低位震荡",
+  "url": "https://news.mysteel.com/a/26122811/908B204AE683D2D3.html",
+  "summary": "",
+  "pub_time": "2026-12-28T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "1d735d3d1d5ca1ff3977b98f0c63d5c1",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黄金业务仍受银行青睐，有城商行计划明年开展积存金业务",
+  "url": "https://news.mysteel.com/a/26122811/2945B8BA76AC4726.html",
+  "summary": "",
+  "pub_time": "2026-12-28T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "fb2b1dd79d44e3adfb07c91e0189521a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/金融政策",
+  "tags": [
+   "金融政策",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel周报：汽车原材料价格（12.21-12.27）",
+  "url": "https://news.mysteel.com/a/26122811/E3B1DD9D8A6F09EE.html",
+  "summary": "",
+  "pub_time": "2026-12-28T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4af76b2bd35e9d88fbd60823342867b1",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：七日洞见——黑色金属市场一周热点回顾（12.21-12.25）",
+  "url": "https://news.mysteel.com/a/26122810/4DCE2E062C230F44.html",
+  "summary": "",
+  "pub_time": "2026-12-28T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "eb52296780ac2d9e4a9d893d6c1fc189",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel周报：船舶原材料价格（12.19-12.25）",
+  "url": "https://news.mysteel.com/a/26122810/C849EBFD165F0762.html",
+  "summary": "",
+  "pub_time": "2026-12-28T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "104bb57d15e3e65f9411e5f99d980856",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "【证券日报】上海钢联董事长朱军红：让数据和AI成为大宗商品企业经营的“超级特助”",
+  "url": "https://news.mysteel.com/a/26122810/A22E464B8B0752CF.html",
+  "summary": "",
+  "pub_time": "2026-12-28T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3c1551877a6c6193724153ebd2ee81a3",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/金融政策",
+  "tags": [
+   "金融政策",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "【证券日报】“上海钢联大宗商品产业生态大会·2027钢铁市场展望暨‘我的钢铁’年会”召开",
+  "url": "https://news.mysteel.com/a/26122810/A8811BBCA75CF781.html",
+  "summary": "",
+  "pub_time": "2026-12-28T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "2374c44e515b91b9e32ef841d15e1476",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/金融政策",
+  "tags": [
+   "金融政策",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -76,32 +312,13 @@
   "is_elite": false
  },
  {
-  "title": "加纳每年钢铁进口支出达10亿美元",
-  "url": "https://news.mysteel.com/a/26122809/C6E54578A1846CEF.html",
+  "title": "怀化市与中国黄金集团有限公司签署战略合作协议",
+  "url": "https://news.mysteel.com/a/26122809/DEBFE6255F497203.html",
   "summary": "",
   "pub_time": "2026-12-28T01:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "45caf285b1158f1ab6697f997310fb10",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "淮南市宏泰钢铁海工装备特钢及不锈钢新材料升级改造项目生态环境影响评价第二次公示（征求意见稿公示）",
-  "url": "https://news.mysteel.com/a/26122809/0E636CB50A094DF2.html",
-  "summary": "",
-  "pub_time": "2026-12-28T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "d2c4e6ee3c4a23a0d9c236e1690fdc46",
+  "dedup_key": "116f6aafb68b9b3f175353752784454d",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -140,6 +357,44 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "2280e6f0b5eec3409a8a0ea4a950877d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "广州期货：螺纹钢基本面整体偏弱运行",
+  "url": "https://news.mysteel.com/a/26122809/8E980E0026248764.html",
+  "summary": "",
+  "pub_time": "2026-12-28T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "0c1456d21dfa65f858ffe43cc8ec4f3e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中州期货：双焦宽幅震荡",
+  "url": "https://news.mysteel.com/a/26122809/04344D43B7FD7834.html",
+  "summary": "",
+  "pub_time": "2026-12-28T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "66308ba9442dd820c7022db47859be68",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -285,18 +540,18 @@
   "is_elite": false
  },
  {
-  "title": "酒钢难选铁矿高效利用关键技术达到国际领先水平",
-  "url": "https://news.mysteel.com/a/26122808/D2C6B1C7E37D4D8D.html",
+  "title": "黑色期货早报：各品种多数上涨，多机构料螺纹钢震荡运行",
+  "url": "https://news.mysteel.com/a/26122809/D758736D579E4CBF.html",
   "summary": "",
-  "pub_time": "2026-12-28T00:00:00Z",
+  "pub_time": "2026-12-28T01:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "f177c170fb68a6e100a8388c67fddb4e",
+  "dedup_key": "d96ca2c22cbddc0d8869575bbbfbd99c",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/贸易外经",
+  "topic": "国内/大宗商品",
   "tags": [
-   "贸易外经",
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -316,44 +571,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "金价大幅回落，水贝柜台前人挤人！商户：忙到没空吃饭",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml",
-  "summary": "广东深圳水贝市场是我国最大的黄金珠宝集散地。元旦、春节双节临近，婚庆、礼赠等需求集中释放，叠加金价从高位回落，金饰柜台前人气旺盛。有商户表示，忙起来时早餐和午餐都没时间吃",
-  "pub_time": "2026-12-27T23:50:18Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "7424620a84a5a04d5c85c8381e675e3d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel早读：多部委部署2027年工作",
-  "url": "https://news.mysteel.com/a/26122807/7D657992DB047C78.html",
-  "summary": "",
-  "pub_time": "2026-12-27T23:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "6f715d7bd65fdba8007a29ca97e2b09d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -399,6 +616,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月28日大连豆粕期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/0335810145.shtml",
+  "summary": "",
+  "pub_time": "2026-12-27T16:00:00Z",
+  "source": "粮油豆粕",
+  "_cn": true,
+  "dedup_key": "946fd5f96932411f6bb4106a5015b223",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月28日大连豆粕期货行情早报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/0410289839.shtml",
   "summary": "",
@@ -414,6 +650,25 @@
    "中文",
    "国内",
    "粮油豆粕"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月28日大连玉米期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/3347435729.shtml",
+  "summary": "",
+  "pub_time": "2026-12-27T16:00:00Z",
+  "source": "粮油玉米",
+  "_cn": true,
+  "dedup_key": "58baba46df6245537004ca952c87827f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油玉米"
   ],
   "is_elite": false
  },
@@ -437,6 +692,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月28日大连大豆期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/0440348527.shtml",
+  "summary": "",
+  "pub_time": "2026-12-27T16:00:00Z",
+  "source": "粮油大豆",
+  "_cn": true,
+  "dedup_key": "a0123219eeb80c29609d536aef93ef12",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月28日大连大豆期货行情早报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/0345359949.shtml",
   "summary": "",
@@ -452,6 +726,63 @@
    "中文",
    "国内",
    "粮油大豆"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月28日大连棕榈油期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/0503396417.shtml",
+  "summary": "",
+  "pub_time": "2026-12-27T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "e9eb0053bab346a300c95d024aa3583d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月28日郑州菜油期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/3441317831.shtml",
+  "summary": "",
+  "pub_time": "2026-12-27T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "01cf7a998163c21784861bbd38e7924f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月28日大连豆油期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/3246793100.shtml",
+  "summary": "",
+  "pub_time": "2026-12-27T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "ef1f081c2ec22bd7a83ce6fd52083157",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
   ],
   "is_elite": false
  },
@@ -513,6 +844,25 @@
   "is_elite": false
  },
  {
+  "title": "2026年12月28日郑州菜粕期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/3524309962.shtml",
+  "summary": "",
+  "pub_time": "2026-12-27T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "867d967d04240d25432b7478e7079df3",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "2026年12月28日郑州菜粕期货行情早报",
   "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/0211203120.shtml",
   "summary": "",
@@ -520,6 +870,25 @@
   "source": "粮油首页",
   "_cn": true,
   "dedup_key": "6e10c102f6f1d05e00e4859a3d8ec9a6",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月25日大连粳米期货行情午报",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/28/4131623215.shtml",
+  "summary": "",
+  "pub_time": "2026-12-27T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "3e79d2b20e8c2acf11bccdd2b9634f46",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -547,44 +916,6 @@
    "中文",
    "国内",
    "粮油首页"
-  ],
-  "is_elite": false
- },
- {
-  "title": "阳春新钢铁连铸机正式投产",
-  "url": "https://news.mysteel.com/a/26122717/88B86E7260182F70.html",
-  "summary": "",
-  "pub_time": "2026-12-27T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "ffc24e17d3d63cfef5dc8ea5806961d8",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "阳春新钢铁二高线及4号连铸机正式投产",
-  "url": "https://news.mysteel.com/a/26122717/88B86E7260182F70.html",
-  "summary": "",
-  "pub_time": "2026-12-27T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "4ab05305f577d9479a51a7a10fcdfd9b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
   ],
   "is_elite": false
  },
@@ -656,101 +987,6 @@
    "中文",
    "国内",
    "粮油豆粕"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月27日河南商丘新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4335790956.shtml",
-  "summary": "",
-  "pub_time": "2026-12-26T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "1a7f880eb3fdd462ab28b7b9e990404c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月27日河北邯郸新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4316741805.shtml",
-  "summary": "",
-  "pub_time": "2026-12-26T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "92d1fce9d8256f6f925c7fb9a9e05a15",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月27日山东菏泽新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4259522561.shtml",
-  "summary": "",
-  "pub_time": "2026-12-26T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "f4a7b77c4b18bb3e399ba12d68c5717c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月27日内蒙古赤峰新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4241951038.shtml",
-  "summary": "",
-  "pub_time": "2026-12-26T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "10436c8ace5128089b5805e4c0da09fe",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年12月27日辽宁铁岭新季玉米价格行情",
-  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4221227867.shtml",
-  "summary": "",
-  "pub_time": "2026-12-26T16:00:00Z",
-  "source": "粮油玉米",
-  "_cn": true,
-  "dedup_key": "95e9b8a079f8c2e5f4539f6d59c3a7c5",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "粮油玉米"
   ],
   "is_elite": false
  },
@@ -843,6 +1079,101 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月27日河南商丘新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4335790956.shtml",
+  "summary": "",
+  "pub_time": "2026-12-26T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "7aedfc2c2ee2c5751716049fc12a92df",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月27日河北邯郸新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4316741805.shtml",
+  "summary": "",
+  "pub_time": "2026-12-26T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "f8a8d94449689cc02b7911f3c84e2540",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月27日山东菏泽新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4259522561.shtml",
+  "summary": "",
+  "pub_time": "2026-12-26T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "f1d9e12f6cd52b502f3c58aacdebd7c1",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月27日内蒙古赤峰新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4241951038.shtml",
+  "summary": "",
+  "pub_time": "2026-12-26T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "7e8ed5b7670c5326d48f93884270974a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "粮油首页"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "2026年12月27日辽宁铁岭新季玉米价格行情",
+  "url": "http://www.chinagrain.cn/axfwnh/2026/12/27/4221227867.shtml",
+  "summary": "",
+  "pub_time": "2026-12-26T16:00:00Z",
+  "source": "粮油首页",
+  "_cn": true,
+  "dedup_key": "82eeb93219cd30b57685294071793743",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "粮油首页"
@@ -1071,44 +1402,6 @@
   "topic": "国内/金融政策",
   "tags": [
    "金融政策",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "黄金年内暴跌16%！华尔街齐声唱多：明年将迎新一轮飙升",
-  "url": "https://news.mysteel.com/a/26122614/C641DF50E14DD3C4.html",
-  "summary": "",
-  "pub_time": "2026-12-26T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "9fdf9500be692c648f471e222da57763",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "每日钢市：螺纹钢周跌16元，钢坯亏损增加，钢价反弹乏力",
-  "url": "https://news.mysteel.com/a/26122611/5B3E277FF3A52731.html",
-  "summary": "",
-  "pub_time": "2026-12-26T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "4de2200dfb6dae67616b1bccaeb66b1b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
