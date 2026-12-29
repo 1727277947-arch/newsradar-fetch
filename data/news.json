@@ -393,25 +393,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel周报：10大城市新房成交同比下降37.1%",
-  "url": "https://news.mysteel.com/a/26122910/1043481C53FA7BA2.html",
-  "summary": "",
-  "pub_time": "2026-12-29T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "3c40f8d094f493c0a8917dabea703c27",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "广发期货：硅铁区间5750-5950震荡",
   "url": "https://news.mysteel.com/a/26122910/4F2DB90673DE5C2C.html",
   "summary": "",
@@ -576,6 +557,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel周报：10大城市新房成交同比下降37.1%",
+  "url": "https://news.mysteel.com/a/26122910/A890E5C261433E9C.html",
+  "summary": "",
+  "pub_time": "2026-12-29T02:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3c40f8d094f493c0a8917dabea703c27",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -1072,32 +1072,6 @@
    "基本金属"
   ],
   "en_title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban"
- },
- {
-  "title": "尼日利亚和阿尔及利亚推进130亿美元的跨撒哈拉天然气管道建设",
-  "url": "",
-  "summary": "尼日利亚和阿尔及利亚的国有能源公司正在努力争取在 2027 年就拟议的跨撒哈拉天然气管道项目达成最终投资决定，预计耗资 130 亿美元。尼日利亚国家石油公司和阿尔及利亚国家石油公司正在推进早期建设工作，而尼日尔国家石油公司",
-  "pub_time": "2026-12-28T16:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "89c23babdac8d17a504c34b0763c82f0",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "天然气"
-  ],
-  "en_title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline"
  },
  {
   "title": "浮萍成为饲料中豆粕的潜在替代品",
