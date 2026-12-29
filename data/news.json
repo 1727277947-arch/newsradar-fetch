@@ -1,5 +1,69 @@
 [
  {
+  "title": "专家质疑特朗普关于古巴威胁美国炼油厂的说法",
+  "url": "",
+  "summary": "专家们质疑特朗普政府周一袭击古巴的理由，而民主党人则誓言在下周控制国会时限制美国总统的战争权力。白宫表示，周一对哈瓦那的早期精确打击旨在削弱",
+  "pub_time": "2026-12-29T09:45:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "05fb80d7f5217eb09b958afeb3f555f0",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries"
+ },
+ {
+  "title": "Mysteel晚餐：电炉吨钢亏损45元，澳巴铁矿港库下降",
+  "url": "https://news.mysteel.com/a/26122917/382CA04DF9333D4B.html",
+  "summary": "",
+  "pub_time": "2026-12-29T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "adda7abed36c5e761fb9680b3d7e3bed",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：印尼拟对部分矿企征收额外收益税，刚果（金）铜钴项目新进展",
+  "url": "https://news.mysteel.com/a/26122917/3F327F01F8B25F51.html",
+  "summary": "",
+  "pub_time": "2026-12-29T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "22fafe528d93acf2cff318abb235e8e2",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "尽管产量创下纪录，阿根廷仍将恢复石油进口",
   "url": "",
   "summary": "彭博社援引匿名人士的消息报道称，一家阿根廷炼油厂将于2月份接收一批35万桶的巴西塞尔希培州重质原油，这似乎表明在阿根廷国内产量下降之际，该国将重启重质原油进口。这批货物由Mercuria购买，该公司收购了",
@@ -36,6 +100,25 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "f1386417b74e7bf1cc716965cb387224",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel日报：黑色金属期货价格震荡下跌运行",
+  "url": "https://news.mysteel.com/a/26122916/B97A332CAD424071.html",
+  "summary": "",
+  "pub_time": "2026-12-29T08:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "31f834ba0a5f271cd4cbd0126e13ded0",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -159,7 +242,7 @@
  },
  {
   "title": "Mysteel：2026年建材行业年终盘点（大事记）",
-  "url": "https://news.mysteel.com/a/26122914/4DC5B8EC6725DB26.html",
+  "url": "https://news.mysteel.com/a/26122914/2EF2581C76CB0694.html",
   "summary": "",
   "pub_time": "2026-12-29T06:00:00Z",
   "source": "上海钢联Mysteel",
@@ -170,6 +253,25 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "印尼德信钢铁SAE线材SIRIM扩项取得证书",
+  "url": "https://news.mysteel.com/a/26122914/3ADFFC21CBE173DF.html",
+  "summary": "",
+  "pub_time": "2026-12-29T06:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "6a79d42f712ca37bfaed97cc02f7560d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -1495,25 +1597,6 @@
   "topic": "国内/产业经济",
   "tags": [
    "产业经济",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel调研：建筑业停工复工节奏稳定，资金与新开工承压",
-  "url": "https://news.mysteel.com/a/26122809/1C5D64D8F10C7785.html",
-  "summary": "",
-  "pub_time": "2026-12-28T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "c8cfe15fefc5aa4174c5b7d8236383dc",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
