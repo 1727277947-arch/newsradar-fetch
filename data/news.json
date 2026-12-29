@@ -1,5 +1,90 @@
 [
  {
+  "title": "霍尔木兹海峡遭遇新一轮油轮袭击，油价上涨",
+  "url": "",
+  "summary": "霍尔木兹海峡油轮遭遇两起新袭击，以及一架伊朗海军无人机因涉嫌试图在该海峡埋雷而被美军摧毁的报道，导致今日原油价格走高。截至撰写本文时，布伦特原油交易价格为每桶 91.21 美元，西欧原油价格为每桶 91.21 美元。",
+  "pub_time": "2026-12-29T06:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "383373ce74e3d143f1a73524b08bc180",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价",
+   "上涨"
+  ],
+  "en_title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz"
+ },
+ {
+  "title": "Mysteel：2026年建材行业年终盘点（大事记）",
+  "url": "https://news.mysteel.com/a/26122914/4DC5B8EC6725DB26.html",
+  "summary": "",
+  "pub_time": "2026-12-29T06:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "65703b086ec40f6a87372839eab6430c",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "广西向海经济：推广绿电‑制氢‑钢铁耦合模式，探索海洋碳汇价值转化",
+  "url": "https://news.mysteel.com/a/26122913/DE8BE16823B22643.html",
+  "summary": "",
+  "pub_time": "2026-12-29T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "95252a59187029ebe8f8565c0477a079",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "螺纹钢期货下跌，钢价偏弱震荡",
+  "url": "https://news.mysteel.com/a/26122912/67B498F63AFBE441.html",
+  "summary": "",
+  "pub_time": "2026-12-29T04:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "c1ec64f4256887ac4eced02649fbfe8e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "Mysteel午报：钢价局部下跌，焦煤期货跌逾2%",
   "url": "https://news.mysteel.com/a/26122911/C8B2FFA042C4F5D0.html",
   "summary": "",
@@ -39,7 +124,7 @@
  },
  {
   "title": "Mysteel：321家钢企完成超低排放改造公示",
-  "url": "https://news.mysteel.com/a/26122911/854504351F079A53.html",
+  "url": "https://news.mysteel.com/a/26122911/99E3BA450FCAC9DD.html",
   "summary": "",
   "pub_time": "2026-12-29T03:00:00Z",
   "source": "上海钢联Mysteel",
@@ -77,7 +162,7 @@
  },
  {
   "title": "Mysteel周报：10大城市新房成交同比下降37.1%",
-  "url": "https://news.mysteel.com/a/26122910/A0B19DB4C8787E65.html",
+  "url": "https://news.mysteel.com/a/26122910/1043481C53FA7BA2.html",
   "summary": "",
   "pub_time": "2026-12-29T02:00:00Z",
   "source": "上海钢联Mysteel",
@@ -292,44 +377,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "05c7a7997a87b8dd291530a93a54533d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "2026年日照港岚山港区南作业区铁矿石作业量同比提高15.9%",
-  "url": "https://news.mysteel.com/a/26122909/8D5AE2F2DED97D50.html",
-  "summary": "",
-  "pub_time": "2026-12-29T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "dceb08aec6daf5824ba8a7e11bc5903c",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "安徽省公示钢铁工业先进集体和先进个人拟推荐名单",
-  "url": "https://news.mysteel.com/a/26122909/6130849E51B8AEBF.html",
-  "summary": "",
-  "pub_time": "2026-12-29T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a0e6c056f2de07274a4d3ae4130bbf10",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -565,7 +612,7 @@
  },
  {
   "title": "Mysteel早读：2027年关税调整方案公布，山西炼焦煤矿山停产64座",
-  "url": "https://news.mysteel.com/a/26122907/E86E6AA56B4B36DE.html",
+  "url": "https://news.mysteel.com/a/26122907/F0325A30D9117232.html",
   "summary": "",
   "pub_time": "2026-12-28T23:00:00Z",
   "source": "上海钢联Mysteel",
@@ -970,34 +1017,6 @@
   "en_title": "Sponsored London Symposium video: New Found Gold aims to double Pine Cove capacity"
  },
  {
-  "title": "亚洲就 2027 年更优惠的石油供应协议进行讨价还价",
-  "url": "",
-  "summary": "参与谈判的匿名贸易商周一告诉彭博社，亚洲各地的炼油商仍在拖延与中东生产商签订的 2027 年石油供应协议，因为一些进口商希望合同条款能够使他们在取消货物或改变物流时免受处罚。达",
-  "pub_time": "2026-12-28T14:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "cc13d5d1287db3cb886f521b3c6463e2",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "走强",
-   "供应"
-  ],
-  "en_title": "Asia Bargains for Better Term Oil Supply Deals for 2027"
- },
- {
   "title": "黄金巨头 Navoi 耗资 7.3 亿美元启动 Muruntau 工厂",
   "url": "",
   "summary": "该投资旨在将 Navoi 的黄金年产量提高到 400 万盎司以上。到2030年。",
@@ -1063,7 +1082,7 @@
  },
  {
   "title": "Mysteel晚餐：春节前后建筑企业停工复工调研，山西煤矿停产64座",
-  "url": "https://news.mysteel.com/a/26122817/888B1EF1BC866947.html",
+  "url": "https://news.mysteel.com/a/26122817/EF22AB33B6D20E4B.html",
   "summary": "",
   "pub_time": "2026-12-28T09:00:00Z",
   "source": "上海钢联Mysteel",
