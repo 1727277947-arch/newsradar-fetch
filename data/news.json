@@ -1,5 +1,70 @@
 [
  {
+  "title": "由于美国原油产量的增加掩盖了胡塞武装的袭击，油价下跌",
+  "url": "",
+  "summary": "美国石油学会(American Petroleum Institute)最新的每周库存预估显示，周二库存量增加了850万桶，盖过了波斯湾油轮持续遭受的袭击，今天原油价格小幅走低。截至撰写本文时，布伦特原油交易价格为 88.5 美元",
+  "pub_time": "2026-12-30T06:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "91adc6c1a6639b67445a4f4d0f9004c7",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油",
+   "价"
+  ],
+  "en_title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks"
+ },
+ {
+  "title": "阿拉善盟沪蒙能源实业600万吨/年产焦化项目一期300万吨部分焦炭产能置换方案公告",
+  "url": "https://news.mysteel.com/a/26123013/FDB3C201BA23ECB9.html",
+  "summary": "",
+  "pub_time": "2026-12-30T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "a02cda42122fafd9c3e793f539d4b0e7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "天津市应急管理局赴钢铁企业开展年度检修作业专项指导",
+  "url": "https://news.mysteel.com/a/26123013/B190174F625D2649.html",
+  "summary": "",
+  "pub_time": "2026-12-30T05:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "2c34229574f407a26480c3f959bc805b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "螺纹钢期货下跌，钢价延续低位震荡",
   "url": "https://news.mysteel.com/a/26123012/D7C59BD396FAE8DE.html",
   "summary": "",
@@ -134,7 +199,7 @@
  },
  {
   "title": "Mysteel：五大建筑央企前11月新签合同总额超6万亿元",
-  "url": "https://news.mysteel.com/a/26123010/CCD6230C7602CA02.html",
+  "url": "https://news.mysteel.com/a/26123010/63DA19F39168E190.html",
   "summary": "",
   "pub_time": "2026-12-30T02:00:00Z",
   "source": "上海钢联Mysteel",
@@ -221,25 +286,6 @@
   "topic": "国内/财经",
   "tags": [
    "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "湖南华菱涟源钢铁危险废物自行利用项目生态环境影响评价文件拟进行审查公示",
-  "url": "https://news.mysteel.com/a/26123009/BFE47B98158605AE.html",
-  "summary": "",
-  "pub_time": "2026-12-30T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "fb3d8f25c52ba182396e3de14ef9008f",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -763,35 +809,6 @@
   "en_title": "Sherritt shares nearly double after US strikes Cuba"
  },
  {
-  "title": "随着石油产量的猛增，阿联酋经济将在 2027 年飙升 9.4%",
-  "url": "",
-  "summary": "阿联酋中央银行 CBUAE 在其季度经济评论中表示，由于石油产量增加和非石油活动加强，阿联酋经济预计在 2027 年增长 9.4%，从 2026 年预期实际 GDP 增长 1.3% 反弹。更强劲的 2027 年前景反映了预期",
-  "pub_time": "2026-12-29T15:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "672d9b1cf2417022317bda29cea41b86",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "大涨",
-   "跳涨",
-   "产量"
-  ],
-  "en_title": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps"
- },
- {
   "title": "芬内尔集团计划斥资 1 亿美元用于努纳武特地区淘金",
   "url": "",
   "summary": "Reunion Gold 创始人 David Fennell 计划通过反向收购 Avidian Gold (TSXV: AVG) 来公开其最新的风险投资项目，以探索......后 Fennell 集团计划斥资 1 亿美元进行努纳武特地区的淘金活动，该消息首先出现在《北方矿工》上。",
@@ -969,25 +986,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：2026年家电行业年终盘点（大事记）",
-  "url": "https://news.mysteel.com/a/26122911/3AAA82FB27422BF9.html",
-  "summary": "",
-  "pub_time": "2026-12-29T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "467bf42b9f376b79e0a36ddd0ccd78ff",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -1347,44 +1345,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel周报：建筑原材料价格监测（12.18-12.25）",
-  "url": "https://news.mysteel.com/a/26122814/6FC82ED56E52B585.html",
-  "summary": "",
-  "pub_time": "2026-12-28T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "3eb7cfb72ca1388a42d3f97840944884",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel 周报：机械制造业原材料价格监测（12.21-12.25）",
-  "url": "https://news.mysteel.com/a/26122813/50AC655311CF30EA.html",
-  "summary": "",
-  "pub_time": "2026-12-28T05:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5531e1578a4d7f261ff6ae3a532d17f2",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
    "中文",
    "国内",
    "上海钢联Mysteel"
