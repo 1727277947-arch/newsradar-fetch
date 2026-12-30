@@ -1,5 +1,51 @@
 [
  {
+  "title": "报告：2027年黄金均价将达4200美元，到2030年将有所回落",
+  "url": "",
+  "summary": "BMI分析师预测，随着全球经济在十年末复苏，黄金明年将开始走低。",
+  "pub_time": "2026-12-30T13:00:00Z",
+  "source": "Mining.com",
+  "_cat": "贵金属",
+  "dedup_key": "8547b1ab2d9fc2975cf892a0c0f12e8b",
+  "score": 84,
+  "priority": "P2",
+  "topic": "贵金属",
+  "tags": [
+   "贵金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "贵金属",
+   "黄金",
+   "价"
+  ],
+  "en_title": "Gold prices to average $4,200 in 2027, ease by 2030: report"
+ },
+ {
+  "title": "（年终特稿）年内金价大起大落 短期承压与长期配置价值并存",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
+  "summary": "中新社北京12月30日电 (陶思阅)今年黄金价格走势可谓跌宕起伏。回顾年初，国际现货黄金价格一路上行，一度突破每盎司5500美元，刷新历史高点；随后金价开始震荡走低，11月曾跌破每盎司3500美元",
+  "pub_time": "2026-12-30T12:54:47Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "2f79ff94444a9040800eb90044a0f90e",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "胡塞武装声称沙特能源设施遭到袭击，油轮被击中",
   "url": "",
   "summary": "伊朗支持的也门胡塞武装声称袭击了沙特阿拉伯的能源设施，并警告称，在持续的敌对行动和中东石油供应受到威胁的情况下，红海的所有沙特港口都可能成为“军事行动的战场”。胡塞武装袭击了两处能源储存设施",
@@ -77,25 +123,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "22de40e6ba1c9a83c72dc12705562a35",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "阿联酋环球铝业（EGA）恢复AlTaweelah冶炼厂全面生产",
-  "url": "https://news.mysteel.com/a/26123017/988B4553DB20F78E.html",
-  "summary": "",
-  "pub_time": "2026-12-30T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "36d25b33714a5aca816bfef4f4f9dac9",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -377,25 +404,6 @@
   "is_elite": false
  },
  {
-  "title": "天津市应急管理局赴钢铁企业开展年度检修作业专项指导",
-  "url": "https://news.mysteel.com/a/26123013/B190174F625D2649.html",
-  "summary": "",
-  "pub_time": "2026-12-30T05:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "2c34229574f407a26480c3f959bc805b",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "螺纹钢期货下跌，钢价延续低位震荡",
   "url": "https://news.mysteel.com/a/26123012/E83BABAAE514B2F7.html",
   "summary": "",
@@ -403,25 +411,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "4f54dc0548520d8bcd152a07885f1884",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "邢台钢铁转型升级搬迁改造项目产能置换方案核实情况说明",
-  "url": "https://news.mysteel.com/a/26123011/EC05E5BC4BCBB6BD.html",
-  "summary": "",
-  "pub_time": "2026-12-30T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "bab7571b63407ff603c788845a3eb2b8",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -1333,33 +1322,6 @@
    "铜"
   ],
   "en_title": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026"
- },
- {
-  "title": "浮萍成为饲料中豆粕的潜在替代品",
-  "url": "",
-  "summary": "",
-  "pub_time": "2026-12-28T16:02:00Z",
-  "source": "Grainnet",
-  "_cat": "农产品",
-  "dedup_key": "b194b18f3c63e5628394b6c8dee8a812",
-  "score": 84,
-  "priority": "P2",
-  "topic": "农产品",
-  "tags": [
-   "农产品",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "农产品",
-   "大豆",
-   "豆粕"
-  ],
-  "en_title": "Duckweed Emerges as Potential Alternative to Soybean Meal in Feed"
  },
  {
   "title": "刚果禁止钴出口，Virtus 筹集 4.75 亿美元",
