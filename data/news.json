@@ -1,5 +1,32 @@
 [
  {
+  "title": "欧洲天然气价格跌至八月以来最低水平",
+  "url": "",
+  "summary": "欧洲基准天然气价格周三跌至 8 月中旬以来的最低水平，原因是预计未来几天天气变暖，仅短暂寒流，加上美国液化天然气大量流入欧洲终端，缓解了供应担忧。 Dutch Title T 的前月价格",
+  "pub_time": "2026-12-30T13:30:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "cfbc3999f2adc715fdc4839184fd817b",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "天然气",
+   "价"
+  ],
+  "en_title": "Europe's Gas Prices Sink to Their Lowest Level Since August"
+ },
+ {
   "title": "报告：2027年黄金均价将达4200美元，到2030年将有所回落",
   "url": "",
   "summary": "BMI分析师预测，随着全球经济在十年末复苏，黄金明年将开始走低。",
@@ -117,7 +144,7 @@
  },
  {
   "title": "关键矿产日报：工信部批准10项稀土行业标准，力勤资源收购卡班加镍矿",
-  "url": "https://news.mysteel.com/a/26123017/7BF80B10DCD72B16.html",
+  "url": "https://news.mysteel.com/a/26123017/B752D23719434E40.html",
   "summary": "",
   "pub_time": "2026-12-30T09:00:00Z",
   "source": "上海钢联Mysteel",
@@ -373,25 +400,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "9221b6bf388c062a76233e2cf299ed83",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "阿拉善盟沪蒙能源实业600万吨/年产焦化项目一期300万吨部分焦炭产能置换方案公告",
-  "url": "https://news.mysteel.com/a/26123013/A7011A01C7EF1873.html",
-  "summary": "",
-  "pub_time": "2026-12-30T05:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a02cda42122fafd9c3e793f539d4b0e7",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -930,31 +938,6 @@
   "en_title": "What Comes Next for Cuba After the U.S. Strikes on Havana?"
  },
  {
-  "title": "修复世界电网的万亿美元竞赛",
-  "url": "",
-  "summary": "由于效率低下和升级投资不足，全球电网继续遭受传输损失，导致输送过程中出现巨大的电力损失。传输损耗是指电力在电网中传输时损失的电能，主要以热量的形式损失。这些损失",
-  "pub_time": "2026-12-29T18:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "基本金属",
-  "dedup_key": "968513fe3a9e75da22ce09efbf93f4fc",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "The Trillion-Dollar Race to Fix the World’s Power Grids"
- },
- {
   "title": "美国袭击古巴后，谢里特股价几乎翻倍",
   "url": "",
   "summary": "由于美国的制裁，这家加拿大矿商的 Moa 镍钴企业已闲置数月，多伦多交易周二才重新开放。",
@@ -1322,6 +1305,33 @@
    "铜"
   ],
   "en_title": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026"
+ },
+ {
+  "title": "浮萍成为饲料中豆粕的潜在替代品",
+  "url": "",
+  "summary": "",
+  "pub_time": "2026-12-28T16:02:00Z",
+  "source": "Grainnet",
+  "_cat": "农产品",
+  "dedup_key": "b194b18f3c63e5628394b6c8dee8a812",
+  "score": 84,
+  "priority": "P2",
+  "topic": "农产品",
+  "tags": [
+   "农产品",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "农产品",
+   "大豆",
+   "豆粕"
+  ],
+  "en_title": "Duckweed Emerges as Potential Alternative to Soybean Meal in Feed"
  },
  {
   "title": "刚果禁止钴出口，Virtus 筹集 4.75 亿美元",
