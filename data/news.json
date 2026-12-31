@@ -1,22 +1,155 @@
 [
  {
-  "title": "能源大县山西临县：到2030年煤炭年产能达3000万吨左右",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758166.shtml",
-  "summary": "记者 范丽芳)山西吕梁临县是能源大县，煤炭、煤层气、风光资源丰富。根据规划，到2030年，全县煤炭年产能达到3000万吨左右，生产矿井智能化改造实现全覆盖，非常规天然气年产能达到25亿立方米左右，风光发电装机达到1500MW左右",
-  "pub_time": "2026-12-31T12:16:41Z",
+  "title": "特朗普对精炼金属征收关税，纽约铜价飙升",
+  "url": "",
+  "summary": "周四，在唐纳德·特朗普总统对美国进口精炼金属征收 15% 的关税后，纽约和伦敦铜价飙升，结束了... 特朗普对精炼金属征收关税后纽约铜价飙升，首先出现在《北方矿商》上。",
+  "pub_time": "2026-12-31T18:30:56Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "9f70a5181ce3214f63bcc9e22fb6bb9f",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铜",
+   "金属"
+  ],
+  "en_title": "Copper soars in New York as Trump imposes tariff on refined metal"
+ },
+ {
+  "title": "随着能源危机加深，中亚吸引全球投资者",
+  "url": "",
+  "summary": "乌兹别克斯坦日益增长的国际形象与其许多公民在国内面临的经济困难形成鲜明对比。2026 年全年，国家电视台和社交媒体上充斥着总统沙夫卡特·米尔济约耶夫 (Shavkat Mirziyoev) 和他的长女赛伊达·米尔济约耶娃 (Saida Mirziyoeva) 讨好全球权力的画面。",
+  "pub_time": "2026-12-31T16:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "35a6d273fd07570339dd369f8438c036",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "能源"
+  ],
+  "en_title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens"
+ },
+ {
+  "title": "泰克资源利用土耳其矿山供应锗",
+  "url": "",
+  "summary": "泰克资源公司（多伦多证券交易所代码：TECK.A、TECK.B；纽约证券交易所代码：TECK）已签署一份为期三年的土耳其矿山含锗锌材料承购协议，因为加拿大...泰克资源公司利用土耳其矿山获取锗供应的消息首先出现在《北方矿工》上。",
+  "pub_time": "2026-12-31T15:51:33Z",
+  "source": "NorthernMiner",
+  "_cat": "基本金属",
+  "dedup_key": "0f640705e3a369b3b716d4517f88a515",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "供应"
+  ],
+  "en_title": "Teck taps Turkish mine for germanium supply"
+ },
+ {
+  "title": "特朗普对精炼金属征收关税，纽约铜价飙升",
+  "url": "",
+  "summary": "自由港麦克莫兰铜金公司和南方铜业的股价飙升，因为华盛顿还设定到 2028 年将关税提高一倍至 30%，美国的铜供应量已经达到一年。",
+  "pub_time": "2026-12-31T15:18:25Z",
+  "source": "Mining.com",
+  "_cat": "基本金属",
+  "dedup_key": "353fcb30be15ce5126c34aba6cfd0d1c",
+  "score": 84,
+  "priority": "P1",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "铜",
+   "金属",
+   "价"
+  ],
+  "en_title": "Copper price soars in New York as Trump imposes tariff on refined metal"
+ },
+ {
+  "title": "中国首个海洋油气装备制造“智能工厂”码头获批口岸对外开放",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758231.shtml",
+  "summary": "记者 周亚强)记者31日从中国海油旗下海洋石油工程股份有限公司(下称“海油工程”)获悉，其天津智能制造基地码头正式获批口岸对外开放。该基地是中国首个海洋油气装备制造“智能工厂”，码头开放后，大型海工装备出海通道进一步打通",
+  "pub_time": "2026-12-31T13:46:51Z",
   "source": "中国新闻网-财经",
   "_cn": true,
-  "dedup_key": "f7d2671b9c4fa78b43e2c95d90c85d8f",
+  "dedup_key": "cf6abd01ed8908f0444a4fc19efab10a",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/大宗商品",
+  "topic": "国内/财经",
   "tags": [
-   "大宗商品",
+   "财经",
    "中文",
    "国内",
    "中国新闻网-财经"
   ],
   "is_elite": false
+ },
+ {
+  "title": "矿工应对 2027 年地缘政治风险的新年决心",
+  "url": "",
+  "summary": "全球争夺关键矿产的竞赛使矿业公司比近代历史上任何时候都更接近政治权力走廊。",
+  "pub_time": "2026-12-31T12:57:00Z",
+  "source": "Mining.com",
+  "_cat": "基本金属",
+  "dedup_key": "3b848cc01864c97036a37418f7a74a2e",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡"
+  ],
+  "en_title": "New year’s resolutions for miners navigating geopolitical risk in 2027"
  },
  {
   "title": "石油战争溢价强势回归",
@@ -389,34 +522,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "随着特朗普对精炼金属征收关税，纽约铜价飙升超过18%",
-  "url": "",
-  "summary": "Freeport-McMoRan和南方铜业在隔夜交易中飙升，因为华盛顿也计划在2028年将关税提高一倍至30%，而美国已经储备了一年的铜供应量。",
-  "pub_time": "2026-12-31T06:18:25Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "49f1ee3fc35f41671281bc60b8d8054c",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜",
-   "金属",
-   "价"
-  ],
-  "en_title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal"
  },
  {
   "title": "2026年钢铁产能置换盘点",
@@ -1189,31 +1294,6 @@
   "en_title": "Gold prices to average $4,200 in 2027, ease by 2030: report"
  },
  {
-  "title": "胡塞武装声称沙特能源设施遭到袭击，油轮被击中",
-  "url": "",
-  "summary": "伊朗支持的也门胡塞武装声称袭击了沙特阿拉伯的能源设施，并警告称，在持续的敌对行动和中东石油供应受到威胁的情况下，红海的所有沙特港口都可能成为“军事行动的战场”。胡塞武装袭击了两处能源储存设施",
-  "pub_time": "2026-12-30T10:45:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "d584dd9666538e4e1432fe849af3f7c1",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源"
-  ],
-  "en_title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit"
- },
- {
   "title": "Mysteel晚餐：唐山钢坯亏损增加，中国钢材出口发运增长",
   "url": "https://news.mysteel.com/a/26123017/40CB0AC3D9664CC0.html",
   "summary": "",
@@ -1440,57 +1520,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "美国袭击古巴后，谢里特股价几乎翻倍",
-  "url": "",
-  "summary": "由于美国的制裁，这家加拿大矿商的 Moa 镍钴企业已闲置数月，多伦多交易周二才重新开放。",
-  "pub_time": "2026-12-29T15:55:42Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "5eff9e27b07c4b168c9de386b7fc83fa",
-  "score": 84,
-  "priority": "P2",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "罢工"
-  ],
-  "en_title": "Sherritt shares nearly double after US strikes Cuba"
- },
- {
-  "title": "芬内尔集团计划斥资 1 亿美元用于努纳武特地区淘金",
-  "url": "",
-  "summary": "Reunion Gold 创始人 David Fennell 计划通过反向收购 Avidian Gold (TSXV: AVG) 来公开其最新的风险投资项目，以探索......后 Fennell 集团计划斥资 1 亿美元进行努纳武特地区的淘金活动，该消息首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-29T15:02:11Z",
-  "source": "NorthernMiner",
-  "_cat": "贵金属",
-  "dedup_key": "09ec22fa50be26922cea4befd7c42b8f",
-  "score": 84,
-  "priority": "P2",
-  "topic": "贵金属",
-  "tags": [
-   "贵金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "贵金属",
-   "黄金"
-  ],
-  "en_title": "Fennell group eyes $100M for Nunavut gold hunt"
  }
 ]
