@@ -1,5 +1,31 @@
 [
  {
+  "title": "石油战争溢价强势回归",
+  "url": "",
+  "summary": "石油交易商本周有几个理由对原油投入战争溢价。直到周四，他们更有理由将其收回。美国对古巴的袭击短暂吸引了买家，油轮袭击使霍尔木兹海峡成为焦点，也门胡塞武装声称对沙特能源设施发动了新的袭击",
+  "pub_time": "2026-12-31T11:12:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "75f00cf3ac1846d140ebfb68df169ce6",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "Oil’s War Premium Returns With a Vengeance"
+ },
+ {
   "title": "欧洲对俄罗斯的新制裁揭示了更深层次的安全恐惧",
   "url": "",
   "summary": "两个关键要素构成了“五眼”安全联盟（美国、英国、加拿大、澳大利亚和新西兰）和欧盟 27 个成员国领导层对俄罗斯的核心观点。首先，对俄罗斯入侵独立国家的集体安全反应薄弱",
@@ -176,7 +202,7 @@
  },
  {
   "title": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税",
-  "url": "https://news.mysteel.com/a/26123117/6064AE37D56541B3.html",
+  "url": "https://news.mysteel.com/a/26123117/1E5C5676228D12DE.html",
   "summary": "",
   "pub_time": "2026-12-31T09:00:00Z",
   "source": "上海钢联Mysteel",
@@ -1167,32 +1193,6 @@
    "能源"
   ],
   "en_title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit"
- },
- {
-  "title": "伊朗称又有两艘油轮在霍尔木兹海峡附近发生爆炸",
-  "url": "",
-  "summary": "伊斯兰革命卫队（IRGC）海军表示，两艘未经伊朗授权而穿越霍尔木兹海峡的油轮于当地时间周三早些时候发生爆炸。其中一艘油轮在霍尔木兹海峡以东的阿曼穆桑达姆半岛附近爆炸，另一艘油轮在霍尔木兹海峡以东的阿曼穆桑达姆半岛附近爆炸。",
-  "pub_time": "2026-12-30T09:30:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "93842391ccd4e199cae7a2bd5b8250e9",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油"
-  ],
-  "en_title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz"
  },
  {
   "title": "Mysteel晚餐：唐山钢坯亏损增加，中国钢材出口发运增长",
