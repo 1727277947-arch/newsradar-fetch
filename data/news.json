@@ -1,5 +1,88 @@
 [
  {
+  "title": "埃克森美孚和雪佛龙如何改写伊拉克的石油未来",
+  "url": "",
+  "summary": "随着伊拉克推动 OPEC+ 将其配额提高到 590 万桶/日，同时追求到 2030 年至 2032 年实现 1000 万桶/日的长期国内产能目标，巴格达上周与美国石油巨头埃克森美孚和雪佛龙签署了协议，分别开发巨型 Majnoon 和 West Qurna 2 油田。",
+  "pub_time": "2026-12-31T00:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "74681de52ad6dd33c05f88fe4ab7db08",
+  "score": 84,
+  "priority": "P1",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "原油"
+  ],
+  "en_title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future"
+ },
+ {
+  "title": "金饰克价一天降20元 这类产品销量大增",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
+  "summary": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费",
+  "pub_time": "2026-12-30T23:30:45Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "5ebf9ee59f5b43f12ba0390f326825b1",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel早读：“国家队”坚定看好中国资本市场",
+  "url": "https://news.mysteel.com/a/26123107/339E3C66BEC8E4EB.html",
+  "summary": "",
+  "pub_time": "2026-12-30T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3aef28350b271d3e2aa2768e1fe20281",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel早读：“国家队”坚定看好中国资本市场，安徽钢厂春节停产调研",
+  "url": "https://news.mysteel.com/a/26123107/38FA9C3B50684E27.html",
+  "summary": "",
+  "pub_time": "2026-12-30T23:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "e3fa5aeb35e42e88184169b4cd33c34b",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "中国成立新的全球组织，挑战美国在人工智能领域的霸主地位",
   "url": "",
   "summary": "中国在2026年年底成立了一个旨在帮助北京在人工智能发展方面取得全球领先地位的组织。世界人工智能合作组织（WAICO）于去年7月正式成立，并于12月19日在上海召开了第一次全体会议，将……汇聚一堂。",
@@ -385,7 +468,7 @@
  },
  {
   "title": "Mysteel晚餐：唐山钢坯亏损增加，中国钢材出口发运增长",
-  "url": "https://news.mysteel.com/a/26123017/40CB0AC3D9664CC0.html",
+  "url": "https://news.mysteel.com/a/26123017/40D3EE8C4D2A4EDB.html",
   "summary": "",
   "pub_time": "2026-12-30T09:00:00Z",
   "source": "上海钢联Mysteel",
@@ -605,33 +688,6 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "由于美国原油产量的增加掩盖了胡塞武装的袭击，油价下跌",
-  "url": "",
-  "summary": "美国石油学会(American Petroleum Institute)最新的每周库存预估显示，周二库存量增加了850万桶，盖过了波斯湾油轮持续遭受的袭击，今天原油价格小幅走低。截至撰写本文时，布伦特原油交易价格为 88.5 美元",
-  "pub_time": "2026-12-30T06:00:00Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "91adc6c1a6639b67445a4f4d0f9004c7",
-  "score": 84,
-  "priority": "P1",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源",
-   "原油",
-   "价"
-  ],
-  "en_title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks"
  },
  {
   "title": "2026年钢铁行业大事记",
@@ -1336,50 +1392,5 @@
    "上海钢联Mysteel"
   ],
   "is_elite": false
- },
- {
-  "title": "贵研铂业：拟1.49亿元转让贵研黄金100%股权",
-  "url": "https://news.mysteel.com/a/26122908/83972C2DC0F391C8.html",
-  "summary": "",
-  "pub_time": "2026-12-29T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "8211b3a9936cfd48657f071c79a249d3",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "大挤压、火车抢劫和酸性测试：2026 年铜矿最受欢迎的故事",
-  "url": "",
-  "summary": "两项记录、熊市、阿塔卡马的土匪和丘基卡马塔的比尔·盖茨。然后圣地亚哥上空发生了泄漏事件。",
-  "pub_time": "2026-12-28T22:44:33Z",
-  "source": "Mining.com",
-  "_cat": "基本金属",
-  "dedup_key": "1717ff76c085ae5c82c666248411708f",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属",
-   "铜"
-  ],
-  "en_title": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026"
  }
 ]
