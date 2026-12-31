@@ -1,5 +1,81 @@
 [
  {
+  "title": "黑色期货早报：各品种涨跌不一，多机构料螺纹钢偏弱震荡",
+  "url": "https://news.mysteel.com/a/26123109/06FDBE08D369AAB2.html",
+  "summary": "",
+  "pub_time": "2026-12-31T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "4a2787a00150ae61fff91627342cfaa4",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "山东钢铁：董事会审议通过《关于型钢厂小型生产线升级改造项目立项的议案》等议案",
+  "url": "https://news.mysteel.com/a/26123109/F1D01A65A6E5E3E4.html",
+  "summary": "",
+  "pub_time": "2026-12-31T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "e0b3313df012992f3dcbb990a049551d",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "中州期货：焦煤中期供需趋于宽松，关注年后煤矿的实际复产进度",
+  "url": "https://news.mysteel.com/a/26123109/93FDBB651871FDDA.html",
+  "summary": "",
+  "pub_time": "2026-12-31T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "241e27838874f6febe469efd1d2960dc",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "AI数据中心开始“自带电力”！NRG斥资32亿美元在得州建天然气电厂",
+  "url": "https://news.mysteel.com/a/26123109/99B780A4B935F5D5.html",
+  "summary": "",
+  "pub_time": "2026-12-31T01:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "17843be3efd9f4420b3a8b1dc1c4418a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "埃克森美孚和雪佛龙如何改写伊拉克的石油未来",
   "url": "",
   "summary": "随着伊拉克推动 OPEC+ 将其配额提高到 590 万桶/日，同时追求到 2030 年至 2032 年实现 1000 万桶/日的长期国内产能目标，巴格达上周与美国石油巨头埃克森美孚和雪佛龙签署了协议，分别开发巨型 Majnoon 和 West Qurna 2 油田。",
@@ -117,25 +193,6 @@
    "中文",
    "国内",
    "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel早读：“国家队”坚定看好中国资本市场",
-  "url": "https://news.mysteel.com/a/26123107/339E3C66BEC8E4EB.html",
-  "summary": "",
-  "pub_time": "2026-12-30T23:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "3aef28350b271d3e2aa2768e1fe20281",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
   ],
   "is_elite": false
  },
@@ -419,25 +476,6 @@
   "en_title": "Fennell group eyes $69 million for Nunavut gold hunt"
  },
  {
-  "title": "6N氦气破垄断 山西兴县加快资源型经济转型",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757594.shtml",
-  "summary": "记者 范丽芳)12月30日，山西省吕梁市“开局起步‘十五五’”系列主题新闻发布会上，兴县亮出转型家底：全省唯一“铝土矿—氧化铝—电解铝—铝基新材料”全产业链落地成型，99.85%高纯铝液就地消纳；6N级超纯氦气打破国外数十年技术垄断",
-  "pub_time": "2026-12-30T14:34:27Z",
-  "source": "中国新闻网-财经",
-  "_cn": true,
-  "dedup_key": "7d13a603c79f0e9c2e303e10c03303e1",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "中国新闻网-财经"
-  ],
-  "is_elite": false
- },
- {
   "title": "欧洲天然气价格跌至八月以来最低水平",
   "url": "",
   "summary": "欧洲基准天然气价格周三跌至 8 月中旬以来的最低水平，原因是预计未来几天天气变暖，仅短暂寒流，加上美国液化天然气大量流入欧洲终端，缓解了供应担忧。 Dutch Title T 的前月价格",
@@ -709,25 +747,6 @@
   "is_elite": false
  },
  {
-  "title": "黑色持仓日报：铁矿石跌1.54%，国泰君安增持近6千手空单",
-  "url": "https://news.mysteel.com/a/26123015/69E94F8B4056AE34.html",
-  "summary": "",
-  "pub_time": "2026-12-30T07:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "413defd11cf853b515360790a3fabaeb",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "有色持仓日报：沪镍跌1.74%，中信期货减持超3.4千手空单",
   "url": "https://news.mysteel.com/a/26123015/D46F2DE3A8EE19DD.html",
   "summary": "",
@@ -740,6 +759,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "黑色持仓日报：铁矿石跌1.54%，国泰君安增持近6千手空单",
+  "url": "https://news.mysteel.com/a/26123015/F5D975F584D1DBE5.html",
+  "summary": "",
+  "pub_time": "2026-12-30T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "413defd11cf853b515360790a3fabaeb",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -766,25 +804,6 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：2026年钢铁行业年终盘点（大事记）",
-  "url": "https://news.mysteel.com/a/26123014/F848BFB2B8E3E7F8.html",
-  "summary": "",
-  "pub_time": "2026-12-30T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "9221b6bf388c062a76233e2cf299ed83",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "螺纹钢期货下跌，钢价延续低位震荡",
   "url": "https://news.mysteel.com/a/26123012/E83BABAAE514B2F7.html",
   "summary": "",
@@ -792,25 +811,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "4f54dc0548520d8bcd152a07885f1884",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "陕西省发改委公示铜川3个光伏绿电直连项目，总规模5万千瓦",
-  "url": "https://news.mysteel.com/a/26123011/F17C5DC3410FB078.html",
-  "summary": "",
-  "pub_time": "2026-12-30T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "5b2e4adebf23005ff198fe4d1c03e9e2",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -975,63 +975,6 @@
   "is_elite": false
  },
  {
-  "title": "瑞达期货：铂金租赁利率近期大幅上升",
-  "url": "https://news.mysteel.com/a/26123009/8BFD7D15E4747FE2.html",
-  "summary": "",
-  "pub_time": "2026-12-30T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "0f821071f6657106bf028878b2a08fc9",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/金融政策",
-  "tags": [
-   "金融政策",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "瑞达期货：隔夜，沪金主力合约跌1.24%",
-  "url": "https://news.mysteel.com/a/26123009/89DBD6F95F5C8A82.html",
-  "summary": "",
-  "pub_time": "2026-12-30T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "415779cb5af7b35d913cd2b245f2561d",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "广发期货：美元强势金银盘中急跌创月内新低",
-  "url": "https://news.mysteel.com/a/26123009/626297C8947C91C7.html",
-  "summary": "",
-  "pub_time": "2026-12-30T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "688f2f00022812c512d122aed4dc79bb",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "黑色期货早报：各品种涨跌不一，多机构料螺纹钢震荡运行",
   "url": "https://news.mysteel.com/a/26123009/A89456D8B817F1B7.html",
   "summary": "",
@@ -1096,25 +1039,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "c50e6f58f909a31247a36af273c4bc43",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel早读：2027年“国补”政策来了，广东电价改革将重塑钢企成本",
-  "url": "https://news.mysteel.com/a/26123007/C57838871626F6C7.html",
-  "summary": "",
-  "pub_time": "2026-12-29T23:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "0ccd3a8664d5fccf2717e811d2cd1b48",
   "score": 80,
   "priority": "P1",
   "topic": "国内/财经",
@@ -1202,44 +1126,6 @@
    "基本金属"
   ],
   "en_title": "London Symposium video: Mackey urges BC smelter"
- },
- {
-  "title": "Mysteel晚餐：电炉吨钢亏损45元，澳巴铁矿港库下降",
-  "url": "https://news.mysteel.com/a/26122917/382CA04DF9333D4B.html",
-  "summary": "",
-  "pub_time": "2026-12-29T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "adda7abed36c5e761fb9680b3d7e3bed",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "关键矿产日报：印尼拟对部分矿企征收额外收益税，刚果（金）铜钴项目新进展",
-  "url": "https://news.mysteel.com/a/26122917/323EA19D37F6DE5B.html",
-  "summary": "",
-  "pub_time": "2026-12-29T09:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "22fafe528d93acf2cff318abb235e8e2",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
  },
  {
   "title": "Mysteel日报：黑色金属期货价格震荡下跌运行",
@@ -1330,25 +1216,6 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel周报：10大城市新房成交同比下降37.1%",
-  "url": "https://news.mysteel.com/a/26122910/A890E5C261433E9C.html",
-  "summary": "",
-  "pub_time": "2026-12-29T02:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "3c40f8d094f493c0a8917dabea703c27",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
