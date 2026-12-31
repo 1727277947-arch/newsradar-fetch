@@ -1,37 +1,12 @@
 [
  {
-  "title": "贝克休斯2026年最后一份报告显示，美国钻井平台数维持在614座",
+  "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
   "url": "",
-  "summary": "根据贝克休斯周三发布的年度终期报告中的最新数据，在最近的报告期内，美国活跃的油气钻井平台总数保持不变。美国钻井总数仍为614口，比去年同期增加68口。",
-  "pub_time": "2026-12-31T07:53:00Z",
+  "summary": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 a barrel, while West Texas Intermediate gained $4.38, or 5.74%, to $80.74. The r",
+  "pub_time": "2026-12-31T09:28:00Z",
   "source": "Oilprice.com",
   "_cat": "能源",
-  "dedup_key": "c9aece0cd8e2592f8128291b3ccbb98d",
-  "score": 84,
-  "priority": "P2",
-  "topic": "能源",
-  "tags": [
-   "能源",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "能源"
-  ],
-  "en_title": "U.S. Rig Count Holds at 614 in Final Baker Hughes Report of 2026"
- },
- {
-  "title": "特朗普考虑对伊朗发动新一轮空袭，油价飙升4.5%",
-  "url": "",
-  "summary": "周四是2026年的最后一个交易日，有报道称美国总统唐纳德·特朗普正在考虑恢复对伊朗的大规模军事打击，受此影响，油价上涨逾4%。布伦特原油上涨3.57美元，涨幅为4.23%，至每桶87.89美元，而西德克萨斯中质原油上涨3.41美元，涨幅为4.47%，至79.77美元。",
-  "pub_time": "2026-12-31T07:47:19Z",
-  "source": "Oilprice.com",
-  "_cat": "能源",
-  "dedup_key": "6ddb04caedfb437797c4800b29051c60",
+  "dedup_key": "3a4f43efaab9cf128b415b6cf9e6e545",
   "score": 84,
   "priority": "P1",
   "topic": "能源",
@@ -51,26 +26,90 @@
    "跳涨",
    "罢工"
   ],
-  "en_title": "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes"
+  "en_title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes"
  },
  {
-  "title": "黑色持仓日报：国泰君安增持超6千手焦煤多单",
-  "url": "https://news.mysteel.com/a/26123115/AD37309DB04C1E84.html",
+  "title": "关键矿产日报：电解铝短期减产风险有限",
+  "url": "https://news.mysteel.com/a/26123117/3006CEBD6D80E54D.html",
   "summary": "",
-  "pub_time": "2026-12-31T07:00:00Z",
+  "pub_time": "2026-12-31T09:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "fa2c9d0762ecda2ed674364dad32ff69",
+  "dedup_key": "8b6266ddbb94959333c8d665f05125ed",
   "score": 80,
   "priority": "P1",
-  "topic": "国内/财经",
+  "topic": "国内/大宗商品",
   "tags": [
-   "财经",
+   "大宗商品",
    "中文",
    "国内",
    "上海钢联Mysteel"
   ],
   "is_elite": false
+ },
+ {
+  "title": "Mysteel：12月份16个钢铁项目开工、投产",
+  "url": "https://news.mysteel.com/a/26123117/1EC8477AD42ABC34.html",
+  "summary": "",
+  "pub_time": "2026-12-31T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "3f28067d51da7c95cc741fb73ab0cb5a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "关键矿产日报：电解铝短期减产风险有限，美国对精炼铜加征关税",
+  "url": "https://news.mysteel.com/a/26123117/6064AE37D56541B3.html",
+  "summary": "",
+  "pub_time": "2026-12-31T09:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "6af9d75c890c1edce8adfcb536830889",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "U.S. Rig Count Posts First Annual Gain Since 2022",
+  "url": "",
+  "summary": "根据贝克休斯周三发布的年度终期报告中的最新数据，在最近的报告期内，美国活跃的油气钻井平台总数保持不变。美国钻井总数仍为614口，比去年同期增加68口。",
+  "pub_time": "2026-12-31T07:53:00Z",
+  "source": "Oilprice.com",
+  "_cat": "能源",
+  "dedup_key": "6eb3540a955ae9915a9086da62efd166",
+  "score": 84,
+  "priority": "P2",
+  "topic": "能源",
+  "tags": [
+   "能源",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "能源",
+   "走强"
+  ],
+  "en_title": "U.S. Rig Count Posts First Annual Gain Since 2022"
  },
  {
   "title": "黑色持仓日报：焦煤涨1.64%，国泰君安增持超6千手多单",
@@ -92,8 +131,27 @@
   "is_elite": false
  },
  {
+  "title": "Mysteel：当出口变成“必选项” 2026年京津冀螺纹钢出口情况如何？",
+  "url": "https://news.mysteel.com/a/26123115/44A1F1810BB414A5.html",
+  "summary": "",
+  "pub_time": "2026-12-31T07:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "9368b47805383826b073f4a3424eb91a",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/贸易外经",
+  "tags": [
+   "贸易外经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "Mysteel：2026年房地产年终盘点（十大话题）",
-  "url": "https://news.mysteel.com/a/26123115/8A9EBA6384BBC546.html",
+  "url": "https://news.mysteel.com/a/26123115/A36879D33D6B20A7.html",
   "summary": "",
   "pub_time": "2026-12-31T07:00:00Z",
   "source": "上海钢联Mysteel",
@@ -111,13 +169,13 @@
   "is_elite": false
  },
  {
-  "title": "一图看懂丨2026商品期货冰火两重天：100万投入能赚多少？",
-  "url": "https://news.mysteel.com/a/26123115/640397231545554C.html",
+  "title": "汪建华：2027年1月钢铁市场仍有震荡下行的空间",
+  "url": "https://news.mysteel.com/a/26123115/246965DBF2DA071B.html",
   "summary": "",
   "pub_time": "2026-12-31T07:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "784a292468ec0a1533e088128ee4ea90",
+  "dedup_key": "94d2ca252d5c9f6a222217750991c802",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -130,13 +188,13 @@
   "is_elite": false
  },
  {
-  "title": "汪建华：2027年1月钢铁市场仍有震荡下行的空间",
-  "url": "https://news.mysteel.com/a/26123115/4E860C830B683473.html",
+  "title": "一图看懂丨2026商品期货冰火两重天：100万投入能赚多少？",
+  "url": "https://news.mysteel.com/a/26123115/AB7EADF00C682F3F.html",
   "summary": "",
   "pub_time": "2026-12-31T07:00:00Z",
   "source": "上海钢联Mysteel",
   "_cn": true,
-  "dedup_key": "94d2ca252d5c9f6a222217750991c802",
+  "dedup_key": "784a292468ec0a1533e088128ee4ea90",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
@@ -272,25 +330,6 @@
   "is_elite": false
  },
  {
-  "title": "DRAM供不应求！苹果愿向三星支付30%采购溢价",
-  "url": "https://news.mysteel.com/a/26123114/FA9B70024CCED2A9.html",
-  "summary": "",
-  "pub_time": "2026-12-31T06:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "aa5e81b5d2fc54d79d3fc596a1aedd68",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "螺纹钢期货反弹，节后钢价或涨跌有限",
   "url": "https://news.mysteel.com/a/26123112/C4AD7E5512C802E4.html",
   "summary": "",
@@ -348,27 +387,8 @@
   "is_elite": false
  },
  {
-  "title": "Mysteel：2026年基建行业年终盘点（十大话题）",
-  "url": "https://news.mysteel.com/a/26123111/EE1D9000031E9B1C.html",
-  "summary": "",
-  "pub_time": "2026-12-31T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "54afcd85d77e7661f75d23cd40af95c3",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/产业经济",
-  "tags": [
-   "产业经济",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
   "title": "Mysteel：2026年光伏行业年终盘点（大事记）",
-  "url": "https://news.mysteel.com/a/26123111/A39C1F3326AE0FEE.html",
+  "url": "https://news.mysteel.com/a/26123111/7A28F7E7254AAEDF.html",
   "summary": "",
   "pub_time": "2026-12-31T03:00:00Z",
   "source": "上海钢联Mysteel",
@@ -379,25 +399,6 @@
   "topic": "国内/产业经济",
   "tags": [
    "产业经济",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "Mysteel：12月河北省16个铁矿石项目获批",
-  "url": "https://news.mysteel.com/a/26123111/ACE222630BDC1BC2.html",
-  "summary": "",
-  "pub_time": "2026-12-31T03:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "47274709f5692cad4deef02d65ed7266",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/财经",
-  "tags": [
-   "财经",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -436,6 +437,25 @@
   "topic": "国内/大宗商品",
   "tags": [
    "大宗商品",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
+ },
+ {
+  "title": "Mysteel：2026年基建行业年终盘点（十大话题）",
+  "url": "https://news.mysteel.com/a/26123111/7B6CCB5D35F253C0.html",
+  "summary": "",
+  "pub_time": "2026-12-31T03:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "54afcd85d77e7661f75d23cd40af95c3",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/产业经济",
+  "tags": [
+   "产业经济",
    "中文",
    "国内",
    "上海钢联Mysteel"
@@ -602,25 +622,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "96e93619244aa55a6342f8da7d029a8e",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "AI数据中心开始“自带电力”！NRG斥资32亿美元在得州建天然气电厂",
-  "url": "https://news.mysteel.com/a/26123109/99B780A4B935F5D5.html",
-  "summary": "",
-  "pub_time": "2026-12-31T01:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "17843be3efd9f4420b3a8b1dc1c4418a",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
