@@ -1,5 +1,24 @@
 [
  {
+  "title": "能源大县山西临县：到2030年煤炭年产能达3000万吨左右",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758166.shtml",
+  "summary": "记者 范丽芳)山西吕梁临县是能源大县，煤炭、煤层气、风光资源丰富。根据规划，到2030年，全县煤炭年产能达到3000万吨左右，生产矿井智能化改造实现全覆盖，非常规天然气年产能达到25亿立方米左右，风光发电装机达到1500MW左右",
+  "pub_time": "2026-12-31T12:16:41Z",
+  "source": "中国新闻网-财经",
+  "_cn": true,
+  "dedup_key": "f7d2671b9c4fa78b43e2c95d90c85d8f",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/大宗商品",
+  "tags": [
+   "大宗商品",
+   "中文",
+   "国内",
+   "中国新闻网-财经"
+  ],
+  "is_elite": false
+ },
+ {
   "title": "石油战争溢价强势回归",
   "url": "",
   "summary": "石油交易商本周有几个理由对原油投入战争溢价。直到周四，他们更有理由将其收回。美国对古巴的袭击短暂吸引了买家，油轮袭击使霍尔木兹海峡成为焦点，也门胡塞武装声称对沙特能源设施发动了新的袭击",
@@ -183,7 +202,7 @@
  },
  {
   "title": "Mysteel：12月份16个钢铁项目开工、投产",
-  "url": "https://news.mysteel.com/a/26123117/1EC8477AD42ABC34.html",
+  "url": "https://news.mysteel.com/a/26123117/497CE89EEDE2FC1A.html",
   "summary": "",
   "pub_time": "2026-12-31T09:00:00Z",
   "source": "上海钢联Mysteel",
@@ -1473,30 +1492,5 @@
    "黄金"
   ],
   "en_title": "Fennell group eyes $100M for Nunavut gold hunt"
- },
- {
-  "title": "伦敦研讨会视频：Mackey 敦促 BC 冶炼厂",
-  "url": "",
-  "summary": "加拿大应该对不列颠哥伦比亚省海岸的铜冶炼厂开展可行性研究，以便能够向英国买家供应精炼金属……伦敦研讨会后视频：麦基敦促不列颠哥伦比亚省冶炼厂首先出现在《北方矿工》上。",
-  "pub_time": "2026-12-29T13:07:08Z",
-  "source": "NorthernMiner",
-  "_cat": "基本金属",
-  "dedup_key": "b9a084616d9f2089e91bf3a8ef164a3a",
-  "score": 84,
-  "priority": "P1",
-  "topic": "基本金属",
-  "tags": [
-   "基本金属",
-   "大宗商品",
-   "国外",
-   "中文翻译",
-   "无链接",
-   "关键字"
-  ],
-  "is_elite": false,
-  "keywords": [
-   "基本金属"
-  ],
-  "en_title": "London Symposium video: Mackey urges BC smelter"
  }
 ]
