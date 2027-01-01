@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T19:53:31",
+ "updated_at": "2027-01-01T20:08:41",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-31",
@@ -3846,6 +3846,60 @@
    "reason": "燃料油今开3531 vs 昨结3608，-2.13%偏强看多；打板分87(疑似打板候选)：涨4.85%/收高97%/放量1.94x/连涨1日；预测次日开盘≈3744.8，区间[3716.69, 3772.91]"
   },
   {
+   "symbol": "nf_TA0",
+   "name": "PTA",
+   "category": "化工",
+   "date": "2026-12-31",
+   "today_open": 5818.0,
+   "prev_close": 5894.0,
+   "gap_pct": -1.29,
+   "session": "day",
+   "has_night": false,
+   "direction": 1,
+   "label": "做多",
+   "strength": 3,
+   "mean_gap": -0.18,
+   "std_gap": 0.82,
+   "today_close": 6248.0,
+   "pred_next_open": 6217.154,
+   "pred_low": 6191.556,
+   "pred_high": 6242.752,
+   "limit_score": 85,
+   "board": "疑似打板候选",
+   "limit_ru": 6.01,
+   "limit_pos": 1.0,
+   "limit_vol": 1.71,
+   "limit_streak": 1,
+   "day_ma": [
+    5911.6,
+    5946.5,
+    6168.1
+   ],
+   "day_bias": "bear",
+   "atr": 128.14,
+   "sl_long_pct": 2.2,
+   "sl_short_pct": 2.2,
+   "hit_long": 0.217,
+   "hit_short": 0.2,
+   "stop_detail_long": {
+    "atr": 128.14,
+    "k": 1.0,
+    "stop": 5689.857,
+    "stop_pct": 2.2,
+    "hit_rate": 0.217,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 128.14,
+    "k": 1.0,
+    "stop": 5946.143,
+    "stop_pct": 2.2,
+    "hit_rate": 0.2,
+    "tested": 60
+   },
+   "reason": "PTA今开5818 vs 昨结5894，-1.29%偏强看多；打板分85(疑似打板候选)：涨6.01%/收高100%/放量1.71x/连涨1日；预测次日开盘≈6217.15，区间[6191.56, 6242.75]"
+  },
+  {
    "symbol": "nf_PX0",
    "name": "对二甲苯",
    "category": "化工",
@@ -3952,6 +4006,60 @@
     "tested": 60
    },
    "reason": "短纤今开7500 vs 昨结7596，-1.26%偏强看多；打板分78(疑似打板候选)：涨5.08%/收高100%/放量1.28x/连涨1日；预测次日开盘≈7937.54，区间[7908.24, 7966.84]"
+  },
+  {
+   "symbol": "nf_V0",
+   "name": "PVC",
+   "category": "化工",
+   "date": "2026-12-31",
+   "today_open": 5358.0,
+   "prev_close": 5322.0,
+   "gap_pct": 0.68,
+   "session": "day",
+   "has_night": false,
+   "direction": 1,
+   "label": "做多",
+   "strength": 3,
+   "mean_gap": 0.1,
+   "std_gap": 0.72,
+   "today_close": 5438.0,
+   "pred_next_open": 5476.405,
+   "pred_low": 5456.911,
+   "pred_high": 5495.899,
+   "limit_score": 76,
+   "board": "疑似打板候选",
+   "limit_ru": 2.18,
+   "limit_pos": 0.96,
+   "limit_vol": 1.64,
+   "limit_streak": 4,
+   "day_ma": [
+    5263.4,
+    5128.35,
+    5041.97
+   ],
+   "day_bias": "bull",
+   "atr": 95.86,
+   "sl_long_pct": 1.43,
+   "sl_short_pct": 1.43,
+   "hit_long": 0.25,
+   "hit_short": 0.25,
+   "stop_detail_long": {
+    "atr": 95.86,
+    "k": 0.8,
+    "stop": 5281.314,
+    "stop_pct": 1.43,
+    "hit_rate": 0.25,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 95.86,
+    "k": 0.8,
+    "stop": 5434.686,
+    "stop_pct": 1.43,
+    "hit_rate": 0.25,
+    "tested": 60
+   },
+   "reason": "PVC今开5358 vs 昨结5322，+0.68%偏强看多；打板分76(疑似打板候选)：涨2.18%/收高96%/放量1.64x/连涨4日；预测次日开盘≈5476.4，区间[5456.91, 5495.9]"
   },
   {
    "symbol": "nf_ZN0",
@@ -4330,6 +4438,60 @@
     "tested": 60
    },
    "reason": "塑料今开7824 vs 昨结7972，-1.86%偏强看多；打板分62(强势关注)：涨4.21%/收高100%/放量1.23x/连涨1日；预测次日开盘≈8206.77，区间[8113.18, 8300.35]"
+  },
+  {
+   "symbol": "nf_PP0",
+   "name": "聚丙烯",
+   "category": "化工",
+   "date": "2026-12-31",
+   "today_open": 8200.0,
+   "prev_close": 8388.0,
+   "gap_pct": -2.24,
+   "session": "day",
+   "has_night": false,
+   "direction": 1,
+   "label": "做多",
+   "strength": 3,
+   "mean_gap": -0.69,
+   "std_gap": 2.56,
+   "today_close": 8680.0,
+   "pred_next_open": 8547.253,
+   "pred_low": 8436.338,
+   "pred_high": 8658.168,
+   "limit_score": 59,
+   "board": "强势关注",
+   "limit_ru": 3.48,
+   "limit_pos": 1.0,
+   "limit_vol": 1.31,
+   "limit_streak": 1,
+   "day_ma": [
+    8554.2,
+    8885.85,
+    9221.13
+   ],
+   "day_bias": "bear",
+   "atr": 225.93,
+   "sl_long_pct": 2.76,
+   "sl_short_pct": 3.31,
+   "hit_long": 0.2,
+   "hit_short": 0.233,
+   "stop_detail_long": {
+    "atr": 225.93,
+    "k": 1.0,
+    "stop": 7974.071,
+    "stop_pct": 2.76,
+    "hit_rate": 0.2,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 225.93,
+    "k": 1.2,
+    "stop": 8471.114,
+    "stop_pct": 3.31,
+    "hit_rate": 0.233,
+    "tested": 60
+   },
+   "reason": "聚丙烯今开8200 vs 昨结8388，-2.24%偏强看多；打板分59(强势关注)：涨3.48%/收高100%/放量1.31x/连涨1日；预测次日开盘≈8547.25，区间[8436.34, 8658.17]"
   },
   {
    "symbol": "nf_SA0",
@@ -4816,6 +4978,60 @@
     "tested": 60
    },
    "reason": "豆二今开3739 vs 昨结3746，-0.19%偏强看多；打板分50(强势关注)：涨0.67%/收高97%/放量1.53x/连涨2日；预测次日开盘≈3766.28，区间[3762.42, 3770.13]"
+  },
+  {
+   "symbol": "nf_CJ0",
+   "name": "红枣",
+   "category": "农产品",
+   "date": "2026-12-31",
+   "today_open": 5050.0,
+   "prev_close": 4970.0,
+   "gap_pct": 1.61,
+   "session": "day",
+   "has_night": false,
+   "direction": 1,
+   "label": "做多",
+   "strength": 3,
+   "mean_gap": -0.09,
+   "std_gap": 0.35,
+   "today_close": 5080.0,
+   "pred_next_open": 5127.302,
+   "pred_low": 5118.362,
+   "pred_high": 5136.243,
+   "limit_score": 49,
+   "board": "一般/观望",
+   "limit_ru": 2.21,
+   "limit_pos": 0.66,
+   "limit_vol": 1.35,
+   "limit_streak": 2,
+   "day_ma": [
+    5022.0,
+    5287.0,
+    5932.33
+   ],
+   "day_bias": "bear",
+   "atr": 165.36,
+   "sl_long_pct": 3.27,
+   "sl_short_pct": 2.62,
+   "hit_long": 0.183,
+   "hit_short": 0.183,
+   "stop_detail_long": {
+    "atr": 165.36,
+    "k": 1.0,
+    "stop": 4884.643,
+    "stop_pct": 3.27,
+    "hit_rate": 0.183,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 165.36,
+    "k": 0.8,
+    "stop": 5182.286,
+    "stop_pct": 2.62,
+    "hit_rate": 0.183,
+    "tested": 60
+   },
+   "reason": "红枣今开5050 vs 昨结4970，+1.61%偏强看多；打板分49(一般/观望)：涨2.21%/收高66%/放量1.35x/连涨2日；预测次日开盘≈5127.3，区间[5118.36, 5136.24]"
   },
   {
    "symbol": "nf_FG0",
