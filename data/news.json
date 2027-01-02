@@ -1,5 +1,32 @@
 [
  {
+  "title": "美国制裁后，古巴的关键矿产受到严密审查",
+  "url": "",
+  "summary": "美国对古巴的打击行动使人们的目光聚焦于古巴与中国之间的关键矿产和能源贸易，分析人士质疑古巴的钴矿和镍矿储量是否在特朗普政府决定打击哈瓦那的一家海军造船厂和军事设施方面发挥了作用。美国总统",
+  "pub_time": "2027-01-01T23:00:00Z",
+  "source": "Oilprice.com",
+  "_cat": "基本金属",
+  "dedup_key": "648476d4f1d38da38a8f62a9f3d91d8f",
+  "score": 84,
+  "priority": "P2",
+  "topic": "基本金属",
+  "tags": [
+   "基本金属",
+   "大宗商品",
+   "国外",
+   "中文翻译",
+   "无链接",
+   "关键字"
+  ],
+  "is_elite": false,
+  "keywords": [
+   "基本金属",
+   "锡",
+   "罢工"
+  ],
+  "en_title": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike"
+ },
+ {
   "title": "墨西哥在多年的石油和天然气主导地位后，在可再生能源上投入了数十亿美元",
   "url": "",
   "summary": "墨西哥正在逐步扩大其可再生能源产能，但在过去几年主要专注于石油和天然气开发之后，这个拉丁美洲国家现在正在清洁能源方面追赶其他几个州",
@@ -69,6 +96,25 @@
    "贵金属"
   ],
   "en_title": "Opinion: Mining needs curiosity, not converts"
+ },
+ {
+  "title": "钢材下游周报：2027年“两新”政策调整，“十五五”将建改地下管网77万公里",
+  "url": "https://news.mysteel.com/a/27010123/D596D421D0F5B201.html",
+  "summary": "",
+  "pub_time": "2027-01-01T15:00:00Z",
+  "source": "上海钢联Mysteel",
+  "_cn": true,
+  "dedup_key": "cb36e93bab0f4d09d67eb178300b80a7",
+  "score": 80,
+  "priority": "P1",
+  "topic": "国内/财经",
+  "tags": [
+   "财经",
+   "中文",
+   "国内",
+   "上海钢联Mysteel"
+  ],
+  "is_elite": false
  },
  {
   "title": "伦敦研讨会视频：Durrett看到8000美元黄金",
@@ -1078,44 +1124,6 @@
   "source": "上海钢联Mysteel",
   "_cn": true,
   "dedup_key": "4a2787a00150ae61fff91627342cfaa4",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "3个5万千瓦光伏项目，陕西铜川绿电直连项目公示",
-  "url": "https://news.mysteel.com/a/26123108/1F621C6DA9EAD281.html",
-  "summary": "",
-  "pub_time": "2026-12-31T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "a33caac1bad7b81870c683da59a54209",
-  "score": 80,
-  "priority": "P1",
-  "topic": "国内/大宗商品",
-  "tags": [
-   "大宗商品",
-   "中文",
-   "国内",
-   "上海钢联Mysteel"
-  ],
-  "is_elite": false
- },
- {
-  "title": "​遵义—吉安天然气管道工程开工建设",
-  "url": "https://news.mysteel.com/a/26123108/0BAB0442D2F36308.html",
-  "summary": "",
-  "pub_time": "2026-12-31T00:00:00Z",
-  "source": "上海钢联Mysteel",
-  "_cn": true,
-  "dedup_key": "708e43a26f05b78e6e0c7241b94b5f32",
   "score": 80,
   "priority": "P1",
   "topic": "国内/大宗商品",
