@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T19:05:43",
+ "updated_at": "2027-01-02T19:27:11",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-31",
@@ -4006,6 +4006,60 @@
     "tested": 60
    },
    "reason": "短纤今开7500 vs 昨结7596，-1.26%偏强看多；打板分78(疑似打板候选)：涨5.08%/收高100%/放量1.28x/连涨1日；预测次日开盘≈7937.54，区间[7908.24, 7966.84]"
+  },
+  {
+   "symbol": "nf_V0",
+   "name": "PVC",
+   "category": "化工",
+   "date": "2026-12-31",
+   "today_open": 5358.0,
+   "prev_close": 5322.0,
+   "gap_pct": 0.68,
+   "session": "day",
+   "has_night": false,
+   "direction": 1,
+   "label": "做多",
+   "strength": 3,
+   "mean_gap": 0.1,
+   "std_gap": 0.72,
+   "today_close": 5438.0,
+   "pred_next_open": 5476.405,
+   "pred_low": 5456.911,
+   "pred_high": 5495.899,
+   "limit_score": 76,
+   "board": "疑似打板候选",
+   "limit_ru": 2.18,
+   "limit_pos": 0.96,
+   "limit_vol": 1.64,
+   "limit_streak": 4,
+   "day_ma": [
+    5263.4,
+    5128.35,
+    5041.97
+   ],
+   "day_bias": "bull",
+   "atr": 95.86,
+   "sl_long_pct": 1.43,
+   "sl_short_pct": 1.43,
+   "hit_long": 0.25,
+   "hit_short": 0.25,
+   "stop_detail_long": {
+    "atr": 95.86,
+    "k": 0.8,
+    "stop": 5281.314,
+    "stop_pct": 1.43,
+    "hit_rate": 0.25,
+    "tested": 60
+   },
+   "stop_detail_short": {
+    "atr": 95.86,
+    "k": 0.8,
+    "stop": 5434.686,
+    "stop_pct": 1.43,
+    "hit_rate": 0.25,
+    "tested": 60
+   },
+   "reason": "PVC今开5358 vs 昨结5322，+0.68%偏强看多；打板分76(疑似打板候选)：涨2.18%/收高96%/放量1.64x/连涨4日；预测次日开盘≈5476.4，区间[5456.91, 5495.9]"
   },
   {
    "symbol": "nf_ZN0",
