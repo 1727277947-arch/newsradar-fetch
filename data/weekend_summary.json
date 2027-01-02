@@ -1,26 +1,26 @@
 {
  "monday": "2027-01-04",
- "prepared_at": "2026-12-28T02:35:16",
+ "prepared_at": "2027-01-02T19:45:21",
  "cheap_highvol_top": [
   {
    "symbol": "FG0",
    "name": "玻璃",
    "unit": "元/吨",
-   "est_margin": 1826.0,
-   "future": 913.0,
-   "change_pct": -0.22,
-   "range_pct": 0.98,
-   "trend": "down",
+   "est_margin": 1858.0,
+   "future": 929.0,
+   "change_pct": 1.09,
+   "range_pct": 2.39,
+   "trend": "up",
    "category": "化工"
   },
   {
    "symbol": "SA0",
    "name": "纯碱",
    "unit": "元/吨",
-   "est_margin": 2068.0,
-   "future": 1034.0,
-   "change_pct": 0.29,
-   "range_pct": 1.36,
+   "est_margin": 2098.0,
+   "future": 1049.0,
+   "change_pct": 2.34,
+   "range_pct": 3.12,
    "trend": "up",
    "category": "化工"
   },
@@ -28,54 +28,54 @@
    "symbol": "C0",
    "name": "玉米",
    "unit": "元/吨",
-   "est_margin": 2151.0,
-   "future": 2151.0,
-   "change_pct": 0.37,
-   "range_pct": 0.42,
-   "trend": "up",
+   "est_margin": 2125.0,
+   "future": 2125.0,
+   "change_pct": -0.23,
+   "range_pct": 0.75,
+   "trend": "down",
    "category": "农产品"
   },
   {
    "symbol": "RM0",
    "name": "菜粕",
    "unit": "元/吨",
-   "est_margin": 2194.0,
-   "future": 2194.0,
-   "change_pct": 0.37,
-   "range_pct": 0.55,
-   "trend": "up",
+   "est_margin": 2127.0,
+   "future": 2127.0,
+   "change_pct": -0.84,
+   "range_pct": 0.89,
+   "trend": "down",
    "category": "农产品"
   },
   {
    "symbol": "CS0",
    "name": "玉米淀粉",
    "unit": "元/吨",
-   "est_margin": 2392.0,
-   "future": 2392.0,
-   "change_pct": 0.42,
-   "range_pct": 0.55,
-   "trend": "up",
+   "est_margin": 2351.0,
+   "future": 2351.0,
+   "change_pct": -0.68,
+   "range_pct": 0.84,
+   "trend": "down",
    "category": "农产品"
   },
   {
    "symbol": "CJ0",
    "name": "红枣",
    "unit": "元/吨",
-   "est_margin": 2555.0,
-   "future": 5110.0,
-   "change_pct": -1.26,
-   "range_pct": 1.55,
-   "trend": "down",
+   "est_margin": 2540.0,
+   "future": 5080.0,
+   "change_pct": 2.21,
+   "range_pct": 2.92,
+   "trend": "up",
    "category": "农产品"
   },
   {
    "symbol": "V0",
    "name": "PVC",
    "unit": "元/吨",
-   "est_margin": 2616.0,
-   "future": 5232.0,
-   "change_pct": 1.47,
-   "range_pct": 1.45,
+   "est_margin": 2719.0,
+   "future": 5438.0,
+   "change_pct": 2.18,
+   "range_pct": 2.54,
    "trend": "up",
    "category": "化工"
   },
@@ -83,10 +83,10 @@
    "symbol": "JD0",
    "name": "鸡蛋",
    "unit": "元/500千克",
-   "est_margin": 2863.0,
-   "future": 2863.0,
-   "change_pct": -0.1,
-   "range_pct": 1.4,
+   "est_margin": 2856.0,
+   "future": 2856.0,
+   "change_pct": -0.28,
+   "range_pct": 1.22,
    "trend": "down",
    "category": "农产品"
   },
@@ -94,10 +94,10 @@
    "symbol": "M0",
    "name": "豆粕",
    "unit": "元/吨",
-   "est_margin": 2918.0,
-   "future": 2918.0,
-   "change_pct": 0.03,
-   "range_pct": 0.41,
+   "est_margin": 2885.0,
+   "future": 2885.0,
+   "change_pct": 0.31,
+   "range_pct": 0.83,
    "trend": "up",
    "category": "农产品"
   },
@@ -105,41 +105,41 @@
    "symbol": "SF0",
    "name": "硅铁",
    "unit": "元/吨",
-   "est_margin": 2946.0,
-   "future": 5892.0,
-   "change_pct": -0.17,
-   "range_pct": 1.42,
-   "trend": "down",
-   "category": "黑色系"
-  },
-  {
-   "symbol": "SM0",
-   "name": "锰硅",
-   "unit": "元/吨",
-   "est_margin": 2956.0,
-   "future": 5912.0,
-   "change_pct": -0.24,
-   "range_pct": 0.91,
-   "trend": "down",
+   "est_margin": 2933.0,
+   "future": 5866.0,
+   "change_pct": 0.38,
+   "range_pct": 1.47,
+   "trend": "up",
    "category": "黑色系"
   },
   {
    "symbol": "TA0",
    "name": "PTA",
    "unit": "元/吨",
-   "est_margin": 2958.0,
-   "future": 5916.0,
-   "change_pct": -0.1,
-   "range_pct": 0.78,
-   "trend": "down",
+   "est_margin": 2947.0,
+   "future": 5894.0,
+   "change_pct": 0.0,
+   "range_pct": 7.67,
+   "trend": "flat",
    "category": "化工"
+  },
+  {
+   "symbol": "SM0",
+   "name": "锰硅",
+   "unit": "元/吨",
+   "est_margin": 2998.0,
+   "future": 5996.0,
+   "change_pct": 1.32,
+   "range_pct": 2.26,
+   "trend": "up",
+   "category": "黑色系"
   }
  ],
  "categories": [
   {
    "category": "化工",
    "count": 14,
-   "avg_change_pct": 0.029,
+   "avg_change_pct": 2.413,
    "names": [
     "玻璃",
     "纯碱",
@@ -148,13 +148,13 @@
     "甲醇",
     "尿素",
     "短纤",
-    "对二甲苯"
+    "塑料"
    ]
   },
   {
    "category": "农产品",
    "count": 18,
-   "avg_change_pct": -0.137,
+   "avg_change_pct": 0.204,
    "names": [
     "玉米",
     "菜粕",
@@ -162,14 +162,14 @@
     "红枣",
     "鸡蛋",
     "豆粕",
-    "花生",
-    "豆二"
+    "豆二",
+    "花生"
    ]
   },
   {
    "category": "黑色系",
    "count": 9,
-   "avg_change_pct": 0.316,
+   "avg_change_pct": 0.762,
    "names": [
     "硅铁",
     "锰硅",
@@ -184,7 +184,7 @@
   {
    "category": "能源",
    "count": 5,
-   "avg_change_pct": 1.948,
+   "avg_change_pct": 4.116,
    "names": [
     "燃料油",
     "沥青",
@@ -196,7 +196,7 @@
   {
    "category": "基本金属",
    "count": 8,
-   "avg_change_pct": -0.938,
+   "avg_change_pct": 2.265,
    "names": [
     "工业硅",
     "沪铅",
@@ -211,7 +211,7 @@
   {
    "category": "贵金属",
    "count": 2,
-   "avg_change_pct": 0.955,
+   "avg_change_pct": 1.185,
    "names": [
     "沪银",
     "沪金"
