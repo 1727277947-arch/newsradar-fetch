@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T19:45:21",
+ "updated_at": "2027-01-03T01:52:19",
  "spot_meta": {
   "policy": "stale_never_fill",
   "spot_page_used": "2026-12-31",
@@ -6760,7 +6760,10 @@
    "reason": "今日打板 · 方向做多 · 实时+1.45% / 波幅4.95% / 打板分50: 进场≈3235.43, 止损3143.86, 止盈3346.18",
    "tier": 1,
    "rank": 1,
-   "is_today": true
+   "is_today": true,
+   "contract_value": 32180.0,
+   "last_settle": 3172.0,
+   "change_pct": 1.45
   }
  ],
  "hf_pool": [
@@ -6772,7 +6775,7 @@
   }
  ],
  "daily_pick": {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "session": "morning",
   "ruleset": 3,
   "symbol": "MA0",
@@ -6830,71 +6833,11 @@
   "change_pct": 1.45
  },
  "afternoon_pick": {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "session": "afternoon",
   "ruleset": 3,
-  "symbol": "MA0",
-  "name": "甲醇",
-  "category": "化工",
-  "unit": "元/吨",
-  "price": 3218.0,
-  "direct": 1,
-  "dir_label": "做多",
-  "day_range_pct": 4.95,
-  "limit_score": 50,
-  "board": "强势关注",
-  "dual": {
-   "st": "break_a",
-   "ref": 3078.0
-  },
-  "plan": {
-   "dir": "long",
-   "dir_label": "做多",
-   "entry": 3235.428,
-   "entry_alt": null,
-   "entry_alt_kind": null,
-   "sl": 3130.857,
-   "tp": 3346.185,
-   "sl_pct": 2.71,
-   "rr": 2.0,
-   "basis": "afternoon_last",
-   "k": 1.0,
-   "hit_rate": 0.2,
-   "note": "午后重算·转强确认进多; 止损ATR自适应, 2R落袋; 进场后立刻反向即离场"
-  },
-  "real_open": 3078.0,
-  "day_bias": "bull",
-  "day_ma": [
-   3206.8,
-   3143.8,
-   3068.6
-  ],
-  "est_margin": 3218.0,
-  "hands_in_100k": 31,
-  "volume": 1034052,
-  "open_interest": 2660957,
-  "mode": "追强做多",
-  "anchor": 3218.0,
-  "tp": 3346.185,
-  "sl": 3130.857,
-  "pullback": null,
-  "src_conflict": false,
-  "board_score": 0.921,
-  "day_conflict": null,
-  "reason": "午后重算 · 方向做多 · 现价3218: 进场≈3235.43, 止损3130.86, 止盈3346.18",
-  "tier": 1,
-  "rank": 1,
-  "is_today": true,
-  "plan_basis": "afternoon_last",
-  "afternoon_meta": {
-   "basis_price": 3218.0,
-   "atr": 87.14,
-   "k": 1.0,
-   "hit_rate": 0.2
-  },
-  "contract_value": 32180.0,
-  "last_settle": 3172.0,
-  "change_pct": 1.45
+  "name": "",
+  "symbol": ""
  },
  "trading_rules": [
   {
